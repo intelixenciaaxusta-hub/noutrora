@@ -38,9 +38,10 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
         self.assertIn("Navegar con calma", self.home_text, "Falta a sección inferior Navegar con calma")
         self.assertIn("STORM_SLOT_COUNT = 6", self.home_text, "A cuadrícula central debe ter 6 espazos")
         self.assertIn('name="privacyLevel"', self.home_text, "Falta o selector de nivel de privacidade por tarxeta")
-        for opt_id in ("optAllowTracking", "optAllowAds", "optAllowCookiesBanner", "optAllowNotifications", "optAllowNoTranslate"):
-            self.assertIn(opt_id, self.home_text, f"Falta a opción configurable {opt_id} no modal da tarxeta")
-        self.assertIn("noutrora-site-policy", self.home_text, "Falta o evento de ponte cara a NoutroraHomeBridge")
+        for opt_id in ("modeCalmRadio", "modeStormRadio"):
+            self.assertIn(opt_id, self.home_text, f"Falta o selector de modo {opt_id} no modal da tarxeta")
+        self.assertIn("noutrora-open-storm", self.home_text, "Falta o evento noutrora-open-storm cara a NoutroraHomeBridge")
+        self.assertIn('data-noutrora-mode="storm"', self.home_text, "Falta o tema escuro para Modo Tormenta en home.html")
         self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeChild.sys.mjs").exists(), "Falta NoutroraHomeBridgeChild.sys.mjs")
         self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeParent.sys.mjs").exists(), "Falta NoutroraHomeBridgeParent.sys.mjs")
         self.assertIn("Perder o norte", self.home_text, "Falta a carta 01 · Perder o norte")

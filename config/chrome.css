@@ -147,14 +147,104 @@
     background-color: rgba(122, 158, 159, 0.20) !important;
   }
 
-  /* Ventanas privadas en Horizonte Nocturno '94 (#0F232E) */
+  /* Ventanas privadas e Modo Tormenta en Horizonte Nocturno '94 (#0F232E) / Abismo (#1B3644) */
   :root[privatebrowsingmode="temporary"] #titlebar,
   :root[privatebrowsingmode="temporary"] #TabsToolbar,
   :root[privatebrowsingmode="temporary"] #nav-bar,
-  :root[privatebrowsingmode="temporary"] #PersonalToolbar {
+  :root[privatebrowsingmode="temporary"] #PersonalToolbar,
+  :root[noutrora-mode="storm"] #titlebar,
+  :root[noutrora-mode="storm"] #TabsToolbar {
     background-color: var(--noutrora-horizonte94) !important;
     color: var(--noutrora-espuma) !important;
     --toolbarbutton-icon-fill: #FAF9F5 !important;
+  }
+
+  :root[noutrora-mode="storm"],
+  :root[noutrora-mode="storm"] #main-window,
+  :root[noutrora-mode="storm"] #navigator-toolbox {
+    --lwt-accent-color: #0F232E !important;
+    --lwt-text-color: #FAF9F5 !important;
+    --toolbar-bgcolor: #1B3644 !important;
+    --toolbar-color: #FAF9F5 !important;
+    --toolbar-field-background-color: #0F232E !important;
+    --toolbar-field-color: #FAF9F5 !important;
+    --toolbar-field-border-color: #7A9E9F !important;
+    --toolbar-field-focus-background-color: #0F232E !important;
+    --toolbar-field-focus-color: #FAF9F5 !important;
+    --toolbar-field-focus-border-color: #FAF9F5 !important;
+    --toolbarbutton-icon-fill: #FAF9F5 !important;
+    --tab-selected-bgcolor: #1B3644 !important;
+    --tab-selected-textcolor: #FAF9F5 !important;
+  }
+
+  :root[noutrora-mode="storm"] #nav-bar,
+  :root[noutrora-mode="storm"] #PersonalToolbar {
+    background-color: var(--noutrora-abismo) !important;
+    color: var(--noutrora-espuma) !important;
+    --toolbarbutton-icon-fill: #FAF9F5 !important;
+  }
+  :root[noutrora-mode="storm"] #navigator-toolbox {
+    border-bottom: 1px solid var(--noutrora-bruma) !important;
+  }
+  :root[noutrora-mode="storm"] .tabbrowser-tab {
+    color: var(--noutrora-espuma) !important;
+  }
+  :root[noutrora-mode="storm"] .tab-background[selected="true"] {
+    background-color: var(--noutrora-abismo) !important;
+    border: 1.5px solid var(--noutrora-bruma) !important;
+  }
+  :root[noutrora-mode="storm"] .tab-label[selected="true"] {
+    color: var(--noutrora-espuma) !important;
+  }
+  :root[noutrora-mode="storm"] #urlbar-background {
+    background-color: var(--noutrora-horizonte94) !important;
+    border-color: var(--noutrora-bruma) !important;
+    color: var(--noutrora-espuma) !important;
+  }
+  :root[noutrora-mode="storm"] #urlbar-input {
+    color: var(--noutrora-espuma) !important;
+  }
+  :root[noutrora-mode="storm"] #PlacesToolbarItems > .bookmark-item {
+    color: var(--noutrora-espuma) !important;
+  }
+  :root[noutrora-mode="storm"] #PlacesToolbarItems::before {
+    color: var(--noutrora-arena) !important;
+    border-right-color: rgba(122, 158, 159, 0.45) !important;
+  }
+
+  /* Botón «⚡ Tormenta» na barra superior e distintivo nas pestanas Tormenta */
+  #noutrora-storm-button {
+    -moz-box-align: center;
+    align-items: center !important;
+    border-radius: 10px !important;
+    border: 1.5px solid var(--noutrora-bruma) !important;
+    background-color: rgba(122, 158, 159, 0.14) !important;
+    color: var(--noutrora-abismo) !important;
+    padding: 0 10px !important;
+    margin-inline: 4px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+  }
+  #noutrora-storm-button > .toolbarbutton-icon {
+    display: none !important;
+  }
+  #noutrora-storm-button > .toolbarbutton-text {
+    display: flex !important;
+    padding-inline: 0 !important;
+  }
+  #noutrora-storm-button:hover {
+    background-color: rgba(122, 158, 159, 0.28) !important;
+  }
+  #noutrora-storm-button[active="true"],
+  :root[noutrora-mode="storm"] #noutrora-storm-button {
+    background-color: #D9822B !important;
+    border-color: #F4B860 !important;
+    color: #0F232E !important;
+  }
+  .tabbrowser-tab[noutrora-storm="true"] .tab-label::before {
+    content: "⚡ ";
+    color: #D9822B;
   }
 
   /* Sustitución de iconos de interfaz por la colección vectorial de Noutrora (24x24) */

@@ -67,6 +67,10 @@ class TestOverlayIntegrity(unittest.TestCase):
         src_cfg = (CONFIG_DIR / "noutrora.cfg").read_text(encoding="utf-8")
         self.assertIn("__noutroraBootOk", src_cfg, "config/noutrora.cfg debe expor __noutroraBootOk")
         self.assertIn("__NOUTRORA_CHROME_CSS__", src_cfg, "config/noutrora.cfg debe usar o marcador __NOUTRORA_CHROME_CSS__")
+        self.assertIn("noutrora-storm-button", src_cfg, "config/noutrora.cfg debe inxectar #noutrora-storm-button")
+        self.assertIn(':root[noutrora-mode="storm"]', css_text, "config/chrome.css debe definir o tema escuro para Modo Tormenta")
+        parent_actor = (CONFIG_DIR / "actors" / "NoutroraHomeBridgeParent.sys.mjs").read_text(encoding="utf-8")
+        self.assertIn("Noutrora:OpenStorm", parent_actor, "NoutroraHomeBridgeParent debe xestionar Noutrora:OpenStorm")
 
         compiled_cfg = ROOT / "base" / "firefox" / "noutrora.cfg"
         if compiled_cfg.exists():

@@ -23,7 +23,7 @@
     }
 
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:not([data-noutrora-mode="calm"]) {
         --espuma: #0F232E;
         --card-bg: #1B3644;
         --card-empty-bg: rgba(27, 54, 68, 0.48);
@@ -31,6 +31,15 @@
         --text-muted: #9AB8B9;
         --border-color: rgba(122, 158, 159, 0.38);
       }
+    }
+
+    :root[data-noutrora-mode="storm"] {
+      --espuma: #0F232E;
+      --card-bg: #1B3644;
+      --card-empty-bg: rgba(27, 54, 68, 0.56);
+      --text-main: #FAF9F5;
+      --text-muted: #9AB8B9;
+      --border-color: rgba(122, 158, 159, 0.42);
     }
 
     * {
@@ -62,9 +71,11 @@
 
     /* 1. Logotipo Principal Noutrora (con brújula en la 2.ª «o») */
     .brand-header {
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
     }
 
     .brand-wordmark {
@@ -78,9 +89,39 @@
     }
 
     @media (prefers-color-scheme: dark) {
-      .brand-wordmark {
+      :root:not([data-noutrora-mode="calm"]) .brand-wordmark {
         background-image: url("data:image/svg+xml;base64,__NOUTRORA_WORDMARK_DARK_BASE64__");
       }
+    }
+
+    :root[data-noutrora-mode="storm"] .brand-wordmark {
+      background-image: url("data:image/svg+xml;base64,__NOUTRORA_WORDMARK_DARK_BASE64__");
+    }
+
+    .mode-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-color);
+      background-color: var(--card-bg);
+      color: var(--text-main);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .mode-switch-btn:hover {
+      border-color: var(--bruma);
+      transform: translateY(-1px);
+    }
+
+    :root[data-noutrora-mode="storm"] .mode-switch-btn {
+      background-color: rgba(217, 130, 43, 0.16);
+      border-color: rgba(244, 184, 96, 0.55);
+      color: #F4B860;
     }
 
     /* 2. Barra de Búsqueda Atlántica */
@@ -100,6 +141,7 @@
       height: 20px;
       pointer-events: none;
       opacity: 0.85;
+      color: var(--text-main);
     }
 
     .search-input {
@@ -444,11 +486,17 @@
     }
 
     @media (prefers-color-scheme: dark) {
-      .card-privacy-pill.storm {
+      :root:not([data-noutrora-mode="calm"]) .card-privacy-pill.storm {
         color: #F4B860;
         background-color: rgba(244, 184, 96, 0.14);
         border-color: rgba(244, 184, 96, 0.35);
       }
+    }
+
+    :root[data-noutrora-mode="storm"] .card-privacy-pill.storm {
+      color: #F4B860;
+      background-color: rgba(244, 184, 96, 0.16);
+      border-color: rgba(244, 184, 96, 0.45);
     }
 
     /* 3b. Navegar con calma (Barra inferior compacta estilo atallos) */
@@ -697,9 +745,13 @@
     }
 
     @media (prefers-color-scheme: dark) {
-      .footer-donate-btn:hover {
+      :root:not([data-noutrora-mode="calm"]) .footer-donate-btn:hover {
         color: var(--espuma);
       }
+    }
+
+    :root[data-noutrora-mode="storm"] .footer-donate-btn:hover {
+      color: var(--text-main);
     }
 
     /* 5. Modales (Edición y Ficha Cultural/Marinera Noutrora) */
@@ -908,17 +960,20 @@
     <!-- Cabecera con el Logotipo Oficial Noutrora -->
     <header class="brand-header">
       <div class="brand-wordmark" role="img" aria-label="Noutrora"></div>
+      <button type="button" class="mode-switch-btn" id="stormModeToggleBtn" data-mode="calm">
+        🧭 Modo Calma · Activar Tormenta ⚡
+      </button>
     </header>
 
     <!-- Buscador o entrada de URL -->
     <form class="search-form" id="searchForm" action="https://duckduckgo.com/" method="GET" target="_self">
       <svg class="search-icon" viewBox="0 0 24 24" fill="none">
-        <circle cx="12" cy="12.5" r="8.5" stroke="#1B3644" stroke-width="1.8"/>
-        <line x1="12" y1="1.8" x2="12" y2="5.5" stroke="#1B3644" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="12" cy="12.5" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+        <line x1="12" y1="1.8" x2="12" y2="5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
         <line x1="12" y1="19.5" x2="12" y2="22" stroke="#7A9E9F" stroke-width="1.5" stroke-linecap="round"/>
         <line x1="2.5" y1="12.5" x2="5" y2="12.5" stroke="#7A9E9F" stroke-width="1.5" stroke-linecap="round"/>
         <line x1="19" y1="12.5" x2="21.5" y2="12.5" stroke="#7A9E9F" stroke-width="1.5" stroke-linecap="round"/>
-        <polygon points="12,6.2 14,12.5 12,11 10,12.5" fill="#1B3644" transform="rotate(24 12 12.5)"/>
+        <polygon points="12,6.2 14,12.5 12,11 10,12.5" fill="currentColor" transform="rotate(24 12 12.5)"/>
         <polygon points="12,18.8 13.8,12.5 12,14 10.2,12.5" fill="#7A9E9F" transform="rotate(24 12 12.5)"/>
       </svg>
       <input
@@ -966,45 +1021,20 @@
         <input type="text" id="cardUrlInput" class="field-input" placeholder="Ex. https://proton.me ou 192.168.1.10" required>
       </div>
       <div class="field-group" id="privacyFieldGroup">
-        <label class="field-label">Nivel de privacidade e excepcións para este dominio</label>
-        <div class="privacy-presets">
-          <button type="button" class="preset-btn" id="presetStormBtn">⚡ Todo Tormenta</button>
-          <button type="button" class="preset-btn" id="presetCalmBtn">🧭 Todo Calma</button>
-        </div>
+        <label class="field-label">Modo de navegación para esta tarxeta</label>
         <div class="privacy-options">
           <label class="privacy-option">
-            <input type="checkbox" id="optAllowTracking" name="privacyLevel" checked>
+            <input type="radio" id="modeCalmRadio" name="privacyLevel" value="calm" checked>
             <span>
-              <span class="privacy-option-title">Desactivar Escudo de Firefox (Rastrexo)</span>
-              <span class="privacy-option-desc">Permite rastrexadores e scripts externos necesarios para que a web non rompa.</span>
+              <span class="privacy-option-title">🧭 Modo Calma (Predeterminado)</span>
+              <span class="privacy-option-desc">Abre esta ligazón na pestana actual coas extensións e proteccións activas, en fondo claro.</span>
             </span>
           </label>
           <label class="privacy-option">
-            <input type="checkbox" id="optAllowAds" checked>
+            <input type="radio" id="modeStormRadio" name="privacyLevel" value="storm">
             <span>
-              <span class="privacy-option-title">Desactivar uBlock Origin (Anuncios e filtros)</span>
-              <span class="privacy-option-desc">Engade este dominio á lista branca de uBlock e recárgao ao instante.</span>
-            </span>
-          </label>
-          <label class="privacy-option">
-            <input type="checkbox" id="optAllowCookiesBanner" checked>
-            <span>
-              <span class="privacy-option-title">Desactivar filtro de carteis de cookies (IDCAC)</span>
-              <span class="privacy-option-desc">Amosa os avisos de cookies orixinais por se precisas aceptalos manualmente.</span>
-            </span>
-          </label>
-          <label class="privacy-option">
-            <input type="checkbox" id="optAllowNotifications">
-            <span>
-              <span class="privacy-option-title">Permitir notificacións do sitio</span>
-              <span class="privacy-option-desc">Autoriza avisos de escritorio desta páxina (ex. correo ou mensaxería).</span>
-            </span>
-          </label>
-          <label class="privacy-option">
-            <input type="checkbox" id="optAllowNoTranslate">
-            <span>
-              <span class="privacy-option-title">Desactivar tradución automática (TWP)</span>
-              <span class="privacy-option-desc">Non traduce automaticamente este dominio ao galego (útil en código ou apps).</span>
+              <span class="privacy-option-title">⚡ Pestana Tormenta (Firefox estándar)</span>
+              <span class="privacy-option-desc">Abre esta páxina en Modo Tormenta con fondo escuro e sen extensións nin bloqueos de Noutrora.</span>
             </span>
           </label>
         </div>
@@ -1469,89 +1499,62 @@
       document.getElementById("fichaModal").classList.remove("open");
     }
 
-    function normalizeSlotPolicy(item) {
-      if (!item) {
-        return {
-          allowTracking: true,
-          allowAds: true,
-          allowCookiesBanner: true,
-          allowNotifications: false,
-          allowNoTranslate: false
-        };
+    function isSlotStorm(item) {
+      if (!item) return false;
+      if (item.privacy === "storm") return true;
+      if (item.privacy === "calm") return false;
+      if (item.policy) {
+        return Boolean(item.policy.allowTracking || item.policy.allowAds || item.policy.allowCookiesBanner);
       }
-      if (item.policy) return item.policy;
-      const isCalm = item.privacy === "calm";
-      return {
-        allowTracking: !isCalm,
-        allowAds: !isCalm,
-        allowCookiesBanner: !isCalm,
-        allowNotifications: false,
-        allowNoTranslate: false
-      };
+      return false;
     }
 
-    function applySitePolicyToBrowser(url, policy) {
-      if (!url || !isValidHttpUrl(url)) return;
+    function openStormNavigation(url, inCurrentTab = true) {
       try {
         window.dispatchEvent(
-          new CustomEvent("noutrora-site-policy", {
-            detail: {
-              url,
-              allowTracking: Boolean(policy && policy.allowTracking),
-              allowAds: Boolean(policy && policy.allowAds),
-              allowCookiesBanner: Boolean(policy && policy.allowCookiesBanner),
-              allowNotifications: Boolean(policy && policy.allowNotifications),
-              allowNoTranslate: Boolean(policy && policy.allowNoTranslate)
-            }
+          new CustomEvent("noutrora-open-storm", {
+            detail: { url: url || "", inCurrentTab: Boolean(inCurrentTab) },
           })
         );
       } catch (_) {}
     }
 
-    window.addEventListener("noutrora-site-policy-result", (e) => {
-      const res = e.detail;
-      if (!res || !res.ok) return;
-      const footer = document.querySelector(".ocean-footer");
-      if (!footer) return;
-      let toast = document.getElementById("bridgeStatusToast");
-      if (!toast) {
-        toast = document.createElement("div");
-        toast.id = "bridgeStatusToast";
-        toast.style.cssText = "margin-top:8px;font-size:12px;color:var(--bruma);font-weight:600;";
-        footer.appendChild(toast);
+    function setPageModeUI(mode) {
+      const normalized = mode === "storm" ? "storm" : "calm";
+      document.documentElement.setAttribute("data-noutrora-mode", normalized);
+      const toggleBtn = document.getElementById("stormModeToggleBtn");
+      if (toggleBtn) {
+        toggleBtn.setAttribute("data-mode", normalized);
+        toggleBtn.textContent = normalized === "storm"
+          ? "⚡ Modo Tormenta activo · Volver a Calma 🧭"
+          : "🧭 Modo Calma · Activar Tormenta ⚡";
       }
-      toast.textContent = `✓ Excepcións aplicadas en tempo real para ${res.host}`;
-      setTimeout(() => {
-        if (toast) toast.textContent = "";
-      }, 4000);
-    });
-
-    function setModalPolicyCheckboxes(policy) {
-      document.getElementById("optAllowTracking").checked = Boolean(policy.allowTracking);
-      document.getElementById("optAllowAds").checked = Boolean(policy.allowAds);
-      document.getElementById("optAllowCookiesBanner").checked = Boolean(policy.allowCookiesBanner);
-      document.getElementById("optAllowNotifications").checked = Boolean(policy.allowNotifications);
-      document.getElementById("optAllowNoTranslate").checked = Boolean(policy.allowNoTranslate);
     }
 
-    document.getElementById("presetStormBtn").addEventListener("click", () => {
-      setModalPolicyCheckboxes({
-        allowTracking: true,
-        allowAds: true,
-        allowCookiesBanner: true,
-        allowNotifications: false,
-        allowNoTranslate: true
-      });
+    function syncInitialPageMode() {
+      const isStormQuery =
+        window.location.search.includes("mode=storm") ||
+        window.location.hash === "#tormenta";
+      setPageModeUI(isStormQuery ? "storm" : "calm");
+    }
+
+    window.addEventListener("noutrora-sync-mode", (e) => {
+      if (e && e.detail && e.detail.mode) {
+        setPageModeUI(e.detail.mode);
+      }
     });
 
-    document.getElementById("presetCalmBtn").addEventListener("click", () => {
-      setModalPolicyCheckboxes({
-        allowTracking: false,
-        allowAds: false,
-        allowCookiesBanner: false,
-        allowNotifications: false,
-        allowNoTranslate: false
-      });
+    document.getElementById("stormModeToggleBtn").addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-noutrora-mode") || "calm";
+      const next = current === "storm" ? "calm" : "storm";
+      setPageModeUI(next);
+      try {
+        window.dispatchEvent(
+          new CustomEvent("noutrora-toggle-mode", {
+            detail: { mode: next },
+          })
+        );
+      } catch (_) {}
     });
 
     function openEditModal(mode, labelText, slotIndex = 0) {
@@ -1563,7 +1566,9 @@
       if (mode === "tormenta_slot") {
         current = loadStormSlots()[slotIndex] || null;
         privacyGroup.style.display = "block";
-        setModalPolicyCheckboxes(normalizeSlotPolicy(current));
+        const stormSelected = isSlotStorm(current);
+        document.getElementById("modeCalmRadio").checked = !stormSelected;
+        document.getElementById("modeStormRadio").checked = stormSelected;
       } else {
         privacyGroup.style.display = "none";
       }
@@ -1615,26 +1620,14 @@
       filledCard.href = item.url;
       const host = extractHost(item.url);
       const initial = (item.title || host || "N").trim().charAt(0).toUpperCase();
-      const policy = normalizeSlotPolicy(item);
-      const openCount = [
-        policy.allowTracking,
-        policy.allowAds,
-        policy.allowCookiesBanner,
-        policy.allowNotifications,
-        policy.allowNoTranslate
-      ].filter(Boolean).length;
-      const isStorm = openCount > 0;
-      const pillLabel = openCount === 0
-        ? "🧭 Calma"
-        : openCount >= 3
-          ? "⚡ Tormenta"
-          : `⚡ ${openCount} aberto${openCount > 1 ? "s" : ""}`;
+      const isStorm = isSlotStorm(item);
+      const pillLabel = isStorm ? "⚡ Tormenta" : "🧭 Calma";
 
       filledCard.innerHTML = `
         <span class="card-slot-num">${slotCode}</span>
         <span class="card-privacy-pill ${isStorm ? "storm" : ""}">${pillLabel}</span>
         <div class="card-actions">
-          <button type="button" class="card-action-btn edit-btn" title="Editar atallo e privacidade">✎</button>
+          <button type="button" class="card-action-btn edit-btn" title="Editar atallo e modo">✎</button>
           <button type="button" class="card-action-btn clear-btn" title="Levar áncoras (baleirar)">×</button>
         </div>
         <div class="card-badge"></div>
@@ -1647,8 +1640,13 @@
       filledCard.querySelector(".card-title").textContent = item.title;
       filledCard.querySelector(".card-host").textContent = host;
 
-      filledCard.addEventListener("click", () => {
-        applySitePolicyToBrowser(item.url, policy);
+      filledCard.addEventListener("click", (e) => {
+        if (isStorm) {
+          e.preventDefault();
+          openStormNavigation(item.url, true);
+        } else {
+          window.dispatchEvent(new CustomEvent("noutrora-toggle-mode", { detail: { mode: "calm" } }));
+        }
       });
 
       filledCard.querySelector(".edit-btn").addEventListener("click", (e) => {
@@ -1659,18 +1657,7 @@
       filledCard.querySelector(".clear-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        const removedHost = extractHost(item.url);
         saveStormSlot(index, null);
-        const stillUsed = loadStormSlots().some((s) => s && extractHost(s.url) === removedHost);
-        if (!stillUsed) {
-          applySitePolicyToBrowser(item.url, {
-            allowTracking: false,
-            allowAds: false,
-            allowCookiesBanner: false,
-            allowNotifications: false,
-            allowNoTranslate: false
-          });
-        }
         renderGrid();
       });
       return filledCard;
@@ -1844,24 +1831,8 @@
         custom[activeEditMode].push({ title, url });
         saveCustomExplore(custom);
       } else if (activeEditMode === "tormenta_slot") {
-        const policy = {
-          allowTracking: document.getElementById("optAllowTracking").checked,
-          allowAds: document.getElementById("optAllowAds").checked,
-          allowCookiesBanner: document.getElementById("optAllowCookiesBanner").checked,
-          allowNotifications: document.getElementById("optAllowNotifications").checked,
-          allowNoTranslate: document.getElementById("optAllowNoTranslate").checked
-        };
-        const privacy = (
-          policy.allowTracking ||
-          policy.allowAds ||
-          policy.allowCookiesBanner ||
-          policy.allowNotifications ||
-          policy.allowNoTranslate
-        )
-          ? "storm"
-          : "calm";
-        saveStormSlot(activeSlotIndex, { title, url, privacy, policy });
-        applySitePolicyToBrowser(url, policy);
+        const privacy = document.getElementById("modeStormRadio").checked ? "storm" : "calm";
+        saveStormSlot(activeSlotIndex, { title, url, privacy });
       }
       closeEditModal();
       renderGrid();
@@ -1913,21 +1884,10 @@
       }
     });
 
-    function syncSavedStormSlotPolicies() {
-      try {
-        const slots = loadStormSlots();
-        for (const item of slots) {
-          if (item && item.url) {
-            applySitePolicyToBrowser(item.url, normalizeSlotPolicy(item));
-          }
-        }
-      } catch (_) {}
-    }
-
     // Inicializar Puerto Base
+    syncInitialPageMode();
     initDailyIndices();
     renderGrid();
-    syncSavedStormSlotPolicies();
     syncLiveCatalog();
   </script>
 </body>

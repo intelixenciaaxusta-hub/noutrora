@@ -114,8 +114,71 @@ async function reloadExtensionIfActive(extId) {
 
 export class NoutroraHomeBridgeParent extends JSWindowActorParent {
   async receiveMessage(message) {
-    if (message.name !== "Noutrora:ApplySitePolicy") return null;
     const payload = message.data || {};
+
+    if (message.name === "Noutrora:GetTabMode") {
+      try {
+        const browser = this.browsingContext?.top?.embedderElement;
+        const win = this.browsingContext?.topChromeWindow || browser?.ownerDocument?.defaultView;
+        const tab = win?.gBrowser?.getTabForBrowser(browser);
+        const isStorm = Boolean(tab && tab.getAttribute("noutrora-storm") === "true");
+        return { mode: isStorm ? "storm" : "calm" };
+      } catch (_) {
+        return { mode: "calm" };
+      }
+    }
+
+    if (message.name === "Noutrora:OpenStorm") {
+      try {
+        const browser = this.browsingContext?.top?.embedderElement;
+        const win = this.browsingContext?.topChromeWindow || browser?.ownerDocument?.defaultView;
+        const tab = win?.gBrowser?.getTabForBrowser(browser);
+        if (!win) return { ok: false, error: "no_window" };
+
+        if (payload.inCurrentTab && tab) {
+          if (typeof win.__noutroraSetTabStormMode === "function") {
+            await win.__noutroraSetTabStormMode(tab, true);
+          }
+          if (payload.url) {
+            try {
+              const targetUri = Services.io.newURI(payload.url);
+              if (targetUri.scheme === "http" || targetUri.scheme === "https") {
+                const principal = Services.scriptSecurityManager.createContentPrincipal(targetUri, {});
+                Services.perms.addFromPrincipal(principal, "trackingprotection", Services.perms.ALLOW_ACTION);
+                Services.perms.addFromPrincipal(principal, "cookie", Services.perms.ALLOW_ACTION);
+                Services.perms.addFromPrincipal(principal, "popup", Services.perms.ALLOW_ACTION);
+                browser.loadURI(targetUri, {
+                  triggeringPrincipal: Services.scriptSecurityManager.getSystemPrincipal(),
+                });
+              }
+            } catch (_) {}
+          }
+        } else if (typeof win.__noutroraOpenStormTab === "function") {
+          await win.__noutroraOpenStormTab(payload.url || "", false);
+        }
+        return { ok: true, mode: "storm" };
+      } catch (e) {
+        return { ok: false, error: String(e) };
+      }
+    }
+
+    if (message.name === "Noutrora:ToggleMode") {
+      try {
+        const browser = this.browsingContext?.top?.embedderElement;
+        const win = this.browsingContext?.topChromeWindow || browser?.ownerDocument?.defaultView;
+        const tab = win?.gBrowser?.getTabForBrowser(browser);
+        if (win && tab && typeof win.__noutroraSetTabStormMode === "function") {
+          const isStorm = payload.mode === "storm";
+          await win.__noutroraSetTabStormMode(tab, isStorm);
+          return { ok: true, mode: isStorm ? "storm" : "calm" };
+        }
+        return { ok: false, error: "no_tab" };
+      } catch (e) {
+        return { ok: false, error: String(e) };
+      }
+    }
+
+    if (message.name !== "Noutrora:ApplySitePolicy") return null;
     let uri;
     try {
       uri = Services.io.newURI(payload.url);
