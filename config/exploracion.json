@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "lang": "gl",
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-11-14",
   "perder_el_rumbo": [
     {
       "title": "Radio Garden — Emisoras do mundo en directo",
@@ -50,6 +50,42 @@
     {
       "title": "Every Noise at Once — Atlas de todos os xéneros musicais",
       "url": "https://everynoise.com"
+    },
+    {
+      "title": "WebSDR — Receptores de radio de onda curta en tempo real",
+      "url": "http://websdr.org"
+    },
+    {
+      "title": "Radio Aporee ::: Maps — Cartografía sonora aberta mundial",
+      "url": "https://aporee.org/maps/"
+    },
+    {
+      "title": "Locus Sonus Soundmap — Micrófonos en streaming continuo polo planeta",
+      "url": "https://locusonus.org/soundmap/"
+    },
+    {
+      "title": "Solar Protocol — O servidor que segue a luz do sol",
+      "url": "http://solarprotocol.net"
+    },
+    {
+      "title": "Cameron's World — Arqueoloxía visual de GeoCities",
+      "url": "https://cameronsworld.net"
+    },
+    {
+      "title": "Drive & Listen — Conducir por cidades sintonizando radios locais",
+      "url": "https://driveandlisten.app"
+    },
+    {
+      "title": "Tree.fm — Sons de bosques do planeta en calma",
+      "url": "https://www.tree.fm"
+    },
+    {
+      "title": "Webamp — O Winamp clásico vivo no navegador",
+      "url": "https://webamp.org"
+    },
+    {
+      "title": "Wiby — Buscador da web clásica sen algoritmos comerciais",
+      "url": "https://wiby.me"
     }
   ],
   "mundo_nuevo": [
@@ -104,6 +140,38 @@
     {
       "title": "Biblioteca Digital Hispánica — Cartas náuticas e manuscritos antigos",
       "url": "https://bdh.bne.es"
+    },
+    {
+      "title": "Monoskop — Biblioteca na sombra de vangardas e cultura dos medios",
+      "url": "https://monoskop.org"
+    },
+    {
+      "title": "Low-tech Magazine (Solar) — Revista solar sobre tecnoloxías esquecidas",
+      "url": "https://solar.lowtechmagazine.com"
+    },
+    {
+      "title": "Net Art Anthology (Rhizome) — Cen obras capitais da arte en internet",
+      "url": "https://anthology.rhizome.org"
+    },
+    {
+      "title": "Textfiles.com — O arquivo BBS e contracultura dixital de Jason Scott",
+      "url": "http://www.textfiles.com"
+    },
+    {
+      "title": "Museum of Obsolete Media — Catálogo físico da memoria tecnolóxica",
+      "url": "https://obsoletemedia.org"
+    },
+    {
+      "title": "Marginalia Search — O buscador da Small Web e páxinas persoais",
+      "url": "https://search.marginalia.nu"
+    },
+    {
+      "title": "16colo.rs — Arquivo vivo de arte ANSI e ASCII",
+      "url": "https://16colo.rs"
+    },
+    {
+      "title": "Arquivo Sonoro de Galicia (CCG) — Memoria acústica galega",
+      "url": "http://consellodacultura.gal/mediateca/"
     }
   ],
   "zambullirse": [
