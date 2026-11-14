@@ -84,6 +84,15 @@ class TestPoliciesAndPrivacy(unittest.TestCase):
                 f"A extensión {ext_id} debe usar normal_installed para garantir a liberdade do usuario",
             )
 
+    def test_default_bookmarks_only_noutrora(self):
+        """Os marcadores iniciais só deben incluír https://noutrora.es."""
+        bookmarks_path = CONFIG_DIR / "bookmarks.json"
+        self.assertTrue(bookmarks_path.exists(), "Falta config/bookmarks.json")
+        bookmarks = json.loads(bookmarks_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(bookmarks), 1, f"Só debe haber 1 marcador inicial, atopados: {bookmarks}")
+        self.assertEqual(bookmarks[0].get("URL"), "https://noutrora.es")
+        self.assertEqual(bookmarks[0].get("Title"), "Noutrora")
+
 
 
 if __name__ == "__main__":
