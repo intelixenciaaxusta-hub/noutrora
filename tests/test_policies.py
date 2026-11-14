@@ -73,6 +73,17 @@ class TestPoliciesAndPrivacy(unittest.TestCase):
         self.assertIn("AGENTS.md", package_web, "tar_filter debe excluír explicitamente AGENTS.md")
         self.assertIn("ti.uid = 0", package_web, "tar_filter debe normalizar UID a 0")
 
+    def test_extensions_normal_installed_user_freedom(self):
+        """As extensións de serie deben instalarse como normal_installed para que o usuario poida configuralas ou eliminalas."""
+        ext_settings = self.policies.get("ExtensionSettings", {})
+        self.assertTrue(ext_settings, "Falta ExtensionSettings en policies.template.json")
+        for ext_id, cfg in ext_settings.items():
+            self.assertEqual(
+                cfg.get("installation_mode"),
+                "normal_installed",
+                f"A extensión {ext_id} debe usar normal_installed para garantir a liberdade do usuario",
+            )
+
 
 
 if __name__ == "__main__":

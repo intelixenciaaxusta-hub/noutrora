@@ -34,11 +34,20 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
     def test_home_html_integrity(self):
         """home.html non debe conter restos rotos nin variables sen interpolar do build."""
         self.assertIn("Porto Base", self.home_text, "home.html debe facer referencia ao Porto Base")
+        self.assertIn("Navegar con tormenta", self.home_text, "Falta a sección central Navegar con tormenta")
+        self.assertIn("Navegar con calma", self.home_text, "Falta a sección inferior Navegar con calma")
+        self.assertIn("STORM_SLOT_COUNT = 6", self.home_text, "A cuadrícula central debe ter 6 espazos")
+        self.assertIn('name="privacyLevel"', self.home_text, "Falta o selector de nivel de privacidade por tarxeta")
+        for opt_id in ("optAllowTracking", "optAllowAds", "optAllowCookiesBanner", "optAllowNotifications", "optAllowNoTranslate"):
+            self.assertIn(opt_id, self.home_text, f"Falta a opción configurable {opt_id} no modal da tarxeta")
+        self.assertIn("noutrora-site-policy", self.home_text, "Falta o evento de ponte cara a NoutroraHomeBridge")
+        self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeChild.sys.mjs").exists(), "Falta NoutroraHomeBridgeChild.sys.mjs")
+        self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeParent.sys.mjs").exists(), "Falta NoutroraHomeBridgeParent.sys.mjs")
         self.assertIn("Perder o norte", self.home_text, "Falta a carta 01 · Perder o norte")
         self.assertIn("Terra á vista", self.home_text, "Falta a carta 02 · Terra á vista")
         self.assertIn("Mergullar", self.home_text, "Falta a carta 03 · Mergullar")
         self.assertIn("Atracar", self.home_text, "Falta a carta 05 · Atracar")
-        self.assertIn("Fondear", self.home_text, "Falta a carta 06 · Fondear")
+        self.assertIn("Fondear", self.home_text, "Falta o texto Fondear nas tarxetas baleiras")
 
 
     def test_search_form_native_navigation(self):

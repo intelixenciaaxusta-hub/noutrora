@@ -58,6 +58,16 @@ def setup_external_branding_overlay() -> None:
         if src.exists():
             shutil.copy2(src, content_dir / asset)
 
+    actors_dir = CONFIG_DIR / "actors"
+    if actors_dir.exists():
+        for actor_file in (
+            "NoutroraHomeBridgeChild.sys.mjs",
+            "NoutroraHomeBridgeParent.sys.mjs",
+        ):
+            actor_src = actors_dir / actor_file
+            if actor_src.exists():
+                shutil.copy2(actor_src, content_dir / actor_file)
+
     home_src = CONFIG_DIR / "home.html"
     if home_src.exists():
         exploracion_path = CONFIG_DIR / "exploracion.json"

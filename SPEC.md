@@ -16,16 +16,29 @@ Este documento define a arquitectura técnica, o modelo de datos cultural e o si
 
 ---
 
-## 2. Especificación do «Porto Base» (`config/home.html` — Cuadrícula `3×2`)
+## 2. Especificación do «Porto Base» (`config/home.html`)
 
-| Carta | Nome | Comportamento na Carta | Acción ao Premer |
+### A. Zona Central `3×2` — «Navegar con tormenta» (6 Tarxetas Persoais `+`)
+- **6 espazos baleiros iniciais cun `+` («Fondear»)** para que quen navega engada, edite ou baleire as súas páxinas habituais.
+- Funcionan como ligazóns normais de Firefox (`<a href="...">`).
+- Inclúen **5 interruptores reais por dominio** aplicables en tempo real dende a tarxeta mediante a ponte `NoutroraHomeBridge` (`JSWindowActor` en `config/noutrora.cfg` restrinxido ao Porto Base):
+  - **Escudo de Firefox (Tracking Protection):** Excepción nativa vía `Services.perms`.
+  - **uBlock Origin:** Lista branca en `storage.js` con recarga inmediata da extensión.
+  - **I Still Don't Care About Cookies:** Lista branca en `storage.js` con recarga inmediata.
+  - **Notificacións do sitio:** Permiso nativo vía `Services.perms`.
+  - **Translate Web Pages (TWP):** Lista `neverTranslateSites` en `storage.js` con recarga inmediata para non traducir ese dominio.
+  - Botóns rápidos: **«⚡ Todo Tormenta»** e **«🧭 Todo Calma»**.
+
+### B. Zona Inferior Compacta — «Navegar con calma» (Bitácora Cultural e Mariñeira)
+Fila horizontal centrada con iconas compactas (`64×64 px`) e título curto debaixo:
+
+| Carta | Nome | Comportamento | Acción ao Premer |
 | :--- | :--- | :--- | :--- |
-| **`01`** | **Perder o norte** | Botón de exploración creativa + botón `+` para engadir webs propias en local. | Abre ao chou unha experiencia interactiva, visual ou sonora da colección sen mapa. |
-| **`02`** | **Terra á vista** | Botón de exploración cultural + botón `+` para engadir webs propias en local. | Abre ao chou un ensaio, arquivo cultural ou artigo de música, cine ou literatura. |
-| **`03`** | **Mergullar** | Amosa o **Filme ou Serie do día** (título, ano e xénero) + botón de compás **«Cambiar punto cardinal»**. | Abre a **Ficha Cultural Noutrora** (modal limpo dentro do Porto Base) con cartel/imaxe, sinopse sen spoilers, nota do Capitán, botón **«Cambiar punto cardinal»** e botón **«Ler análise a fondo»**. |
-| **`04`** | **O Libro do día** | Amosa o **Libro do día** (título e autor) + botón de compás **«Cambiar punto cardinal»**. | Abre a **Ficha Literaria Noutrora** con portada/imaxe, historia da obra, por que lelo, botón **«Cambiar punto cardinal»** e ligazón a reseña ou fragmento. |
-| **`05`** | **Atracar** | Amosa na propia carta a **fotografía en miniatura do porto do día**, o seu nome, **localidade e provincia** (percorrendo en orde a Costa da Morte -> resto de Galicia -> Asturias -> Cantabria -> resto da costa). | Abre a **Ficha Mariñeira Noutrora** coa foto en grande, localidade, provincia, coordenadas, historia mariñeira do porto e opcións para navegar polos portos da costa. |
-| **`06`** | **Fondear** | O **Fondeadoiro persoal**: carta libre e editable polo navegante para gardar o seu enderezo habitual de uso diario. Cero publicidade e cero patrocinios. | Abre o enderezo configurado por quen navega. |
+| **`01`** | **Perder o norte** | Atallo compacto + botón `+` para engadir webs propias en local. | Abre ao chou unha experiencia interactiva, visual ou sonora da colección sen mapa. |
+| **`02`** | **Terra á vista** | Atallo compacto + botón `+` para engadir webs propias en local. | Abre ao chou un ensaio, arquivo cultural ou artigo de música, cine ou literatura. |
+| **`03`** | **Mergullar** | Amosa o **Filme ou Serie do día**. | Abre a **Ficha Cultural Noutrora** (modal limpo dentro do Porto Base) con sinopse sen spoilers, nota do Capitán e botón **«Mudar punto cardinal»**. |
+| **`04`** | **O Libro do día** | Amosa o **Libro do día**. | Abre a **Ficha Literaria Noutrora** con historia da obra, por que lelo e botón **«Mudar punto cardinal»**. |
+| **`05`** | **Atracar** | Amosa o **Porto do día** (Costa da Morte -> Galicia -> Asturias -> Cantabria -> resto da costa). | Abre a **Ficha Mariñeira Noutrora** coa localidade, provincia, coordenadas, historia mariñeira e navegación por portos. |
 
 ---
 

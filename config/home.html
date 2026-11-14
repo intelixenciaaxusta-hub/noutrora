@@ -397,6 +397,280 @@
       color: #FAF9F5;
     }
 
+    .section-heading {
+      width: 100%;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-heading-sub {
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      opacity: 0.85;
+    }
+
+    .card-privacy-pill {
+      position: absolute;
+      top: 9px;
+      right: 10px;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background-color: var(--card-empty-bg);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .dial-card.filled:hover .card-privacy-pill,
+    .dial-card.filled:focus-within .card-privacy-pill {
+      opacity: 0;
+    }
+
+    .card-privacy-pill.storm {
+      color: #9A5B13;
+      background-color: rgba(217, 130, 43, 0.12);
+      border-color: rgba(217, 130, 43, 0.35);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .card-privacy-pill.storm {
+        color: #F4B860;
+        background-color: rgba(244, 184, 96, 0.14);
+        border-color: rgba(244, 184, 96, 0.35);
+      }
+    }
+
+    /* 3b. Navegar con calma (Barra inferior compacta estilo atallos) */
+    .calm-section {
+      width: 100%;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .calm-section .section-heading {
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .calm-dock {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .calm-item {
+      width: 88px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      position: relative;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-family: inherit;
+      padding: 4px;
+      border-radius: 12px;
+      transition: transform 0.15s ease;
+      outline: none;
+    }
+
+    .calm-item:hover {
+      transform: translateY(-2px);
+    }
+
+    .calm-item:focus-visible .calm-icon-box {
+      outline: 2px solid var(--bruma);
+      outline-offset: 2px;
+    }
+
+    .calm-icon-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      background-color: var(--card-bg);
+      border: 1.5px solid var(--border-color);
+      box-shadow: 0 3px 10px rgba(27, 54, 68, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .calm-item:hover .calm-icon-box {
+      border-color: var(--bruma);
+      box-shadow: 0 6px 16px rgba(27, 54, 68, 0.14);
+    }
+
+    .calm-icon-box.dark {
+      background-color: var(--horizonte94);
+      border-color: var(--bruma);
+    }
+
+    .calm-icon-box.abismo {
+      background-color: var(--abismo);
+      border-color: var(--bruma);
+    }
+
+    .calm-title {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-main);
+      max-width: 84px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .calm-sub {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      max-width: 84px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+
+    .calm-mini-btn {
+      position: absolute;
+      top: 0;
+      right: 6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid var(--border-color);
+      background-color: var(--espuma);
+      color: var(--text-main);
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.15s ease, background-color 0.15s ease;
+      z-index: 2;
+    }
+
+    .calm-item:hover .calm-mini-btn,
+    .calm-item:focus-within .calm-mini-btn {
+      opacity: 1;
+    }
+
+    .calm-mini-btn:hover {
+      background-color: var(--bruma);
+      border-color: var(--bruma);
+      color: #FAF9F5;
+    }
+
+    /* Selector de privacidade no modal */
+    .privacy-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .privacy-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border-color);
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: var(--card-empty-bg);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .privacy-option:has(input:checked) {
+      border-color: var(--bruma);
+      background-color: var(--card-bg);
+    }
+
+    .privacy-option input {
+      margin-top: 3px;
+      accent-color: var(--abismo);
+    }
+
+    .privacy-option-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      display: block;
+    }
+
+    .privacy-option-desc {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .privacy-hint {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background-color: rgba(217, 130, 43, 0.1);
+      border: 1px solid rgba(217, 130, 43, 0.3);
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    .privacy-presets {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .preset-btn {
+      flex: 1;
+      padding: 7px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border-color);
+      background-color: var(--card-empty-bg);
+      color: var(--text-main);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--bruma);
+      background-color: var(--card-bg);
+    }
+
+    .privacy-option input[type="checkbox"] {
+      margin-top: 3px;
+      width: 15px;
+      height: 15px;
+      accent-color: var(--abismo);
+      flex-shrink: 0;
+    }
+
     /* 4. Pie sutil */
     .ocean-footer {
       font-size: 12px;
@@ -658,8 +932,20 @@
       >
     </form>
 
-    <!-- Cuadrícula 3x2 (As 6 Cartas do Porto Base) -->
-    <section class="speed-dial-grid" id="dialGrid" aria-label="Porto Base"></section>
+    <!-- Cuadrícula 3x2 (Navegar con tormenta: 6 tarxetas persoais configurables) -->
+    <div class="section-heading">
+      <span>⚡ Navegar con tormenta</span>
+      <span class="section-heading-sub">Os teus atallos persoais sen restricións</span>
+    </div>
+    <section class="speed-dial-grid" id="dialGrid" aria-label="Navegar con tormenta"></section>
+
+    <!-- Barra inferior compacta (Navegar con calma: A nosa bitácora cultural) -->
+    <section class="calm-section" aria-label="Navegar con calma">
+      <div class="section-heading">
+        <span>🧭 Navegar con calma</span>
+      </div>
+      <div class="calm-dock" id="calmDock"></div>
+    </section>
 
     <!-- Rodapé -->
     <footer class="ocean-footer">
@@ -667,7 +953,7 @@
     </footer>
   </main>
 
-  <!-- Modal para configurar Fondeadoiro persoal (Carta 06) ou engadir destino propio -->
+  <!-- Modal para configurar tarxeta de Navegar con tormenta ou engadir destino propio -->
   <div class="modal-overlay" id="editModal">
     <form class="modal-box" id="editForm">
       <h2 class="modal-title" id="modalHeading">Configurar Fondeadoiro persoal</h2>
@@ -678,6 +964,50 @@
       <div class="field-group">
         <label class="field-label" for="cardUrlInput">Enderezo web (URL)</label>
         <input type="text" id="cardUrlInput" class="field-input" placeholder="Ex. https://proton.me ou 192.168.1.10" required>
+      </div>
+      <div class="field-group" id="privacyFieldGroup">
+        <label class="field-label">Nivel de privacidade e excepcións para este dominio</label>
+        <div class="privacy-presets">
+          <button type="button" class="preset-btn" id="presetStormBtn">⚡ Todo Tormenta</button>
+          <button type="button" class="preset-btn" id="presetCalmBtn">🧭 Todo Calma</button>
+        </div>
+        <div class="privacy-options">
+          <label class="privacy-option">
+            <input type="checkbox" id="optAllowTracking" name="privacyLevel" checked>
+            <span>
+              <span class="privacy-option-title">Desactivar Escudo de Firefox (Rastrexo)</span>
+              <span class="privacy-option-desc">Permite rastrexadores e scripts externos necesarios para que a web non rompa.</span>
+            </span>
+          </label>
+          <label class="privacy-option">
+            <input type="checkbox" id="optAllowAds" checked>
+            <span>
+              <span class="privacy-option-title">Desactivar uBlock Origin (Anuncios e filtros)</span>
+              <span class="privacy-option-desc">Engade este dominio á lista branca de uBlock e recárgao ao instante.</span>
+            </span>
+          </label>
+          <label class="privacy-option">
+            <input type="checkbox" id="optAllowCookiesBanner" checked>
+            <span>
+              <span class="privacy-option-title">Desactivar filtro de carteis de cookies (IDCAC)</span>
+              <span class="privacy-option-desc">Amosa os avisos de cookies orixinais por se precisas aceptalos manualmente.</span>
+            </span>
+          </label>
+          <label class="privacy-option">
+            <input type="checkbox" id="optAllowNotifications">
+            <span>
+              <span class="privacy-option-title">Permitir notificacións do sitio</span>
+              <span class="privacy-option-desc">Autoriza avisos de escritorio desta páxina (ex. correo ou mensaxería).</span>
+            </span>
+          </label>
+          <label class="privacy-option">
+            <input type="checkbox" id="optAllowNoTranslate">
+            <span>
+              <span class="privacy-option-title">Desactivar tradución automática (TWP)</span>
+              <span class="privacy-option-desc">Non traduce automaticamente este dominio ao galego (útil en código ou apps).</span>
+            </span>
+          </label>
+        </div>
       </div>
       <div class="modal-buttons">
         <button type="button" class="btn btn-secondary" id="cancelBtn">Cancelar</button>
@@ -730,6 +1060,8 @@
 
   <script>
     const PERSONAL_STORAGE_KEY = "noutrora_fondeadero_v2";
+    const STORM_SLOTS_KEY = "noutrora_tormenta_slots_v1";
+    const STORM_SLOT_COUNT = 6;
     const EXPLORE_CUSTOM_KEY = "noutrora_explore_custom_v1";
     const LIVE_CATALOG_CACHE_KEY = "noutrora_live_catalog_v3_gl";
     const LIVE_CATALOG_URL = "https://noutrora.es/exploracion.json";
@@ -741,7 +1073,8 @@
     } catch (e) {}
 
     let catalog = BASE_EXPLORACION;
-    let activeEditMode = null; // "fondeadero" | "perder_o_norte" | "terra_a_vista"
+    let activeEditMode = null; // "tormenta_slot" | "perder_o_norte" | "terra_a_vista"
+    let activeSlotIndex = 0;
     let lastVisitedUrl = {
       perder_o_norte: "",
       terra_a_vista: "",
@@ -950,6 +1283,38 @@
       return null;
     }
 
+    function loadStormSlots() {
+      const slots = Array(STORM_SLOT_COUNT).fill(null);
+      try {
+        const raw = localStorage.getItem(STORM_SLOTS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            for (let i = 0; i < STORM_SLOT_COUNT; i++) {
+              if (parsed[i] && parsed[i].url) slots[i] = parsed[i];
+            }
+            return slots;
+          }
+        }
+        // Migración automática do antigo fondeadoiro único ao primeiro oco
+        const legacy = loadPersonalCard();
+        if (legacy && legacy.url) {
+          slots[0] = { title: legacy.title, url: legacy.url, privacy: "storm" };
+          localStorage.setItem(STORM_SLOTS_KEY, JSON.stringify(slots));
+        }
+      } catch (e) {}
+      return slots;
+    }
+
+    function saveStormSlot(index, cardObj) {
+      if (index < 0 || index >= STORM_SLOT_COUNT) return;
+      try {
+        const slots = loadStormSlots();
+        slots[index] = cardObj ? { ...cardObj } : null;
+        localStorage.setItem(STORM_SLOTS_KEY, JSON.stringify(slots));
+      } catch (e) {}
+    }
+
     function savePersonalCard(cardObj) {
       try {
         if (!cardObj) {
@@ -1104,9 +1469,105 @@
       document.getElementById("fichaModal").classList.remove("open");
     }
 
-    function openEditModal(mode, labelText) {
+    function normalizeSlotPolicy(item) {
+      if (!item) {
+        return {
+          allowTracking: true,
+          allowAds: true,
+          allowCookiesBanner: true,
+          allowNotifications: false,
+          allowNoTranslate: false
+        };
+      }
+      if (item.policy) return item.policy;
+      const isCalm = item.privacy === "calm";
+      return {
+        allowTracking: !isCalm,
+        allowAds: !isCalm,
+        allowCookiesBanner: !isCalm,
+        allowNotifications: false,
+        allowNoTranslate: false
+      };
+    }
+
+    function applySitePolicyToBrowser(url, policy) {
+      if (!url || !isValidHttpUrl(url)) return;
+      try {
+        window.dispatchEvent(
+          new CustomEvent("noutrora-site-policy", {
+            detail: {
+              url,
+              allowTracking: Boolean(policy && policy.allowTracking),
+              allowAds: Boolean(policy && policy.allowAds),
+              allowCookiesBanner: Boolean(policy && policy.allowCookiesBanner),
+              allowNotifications: Boolean(policy && policy.allowNotifications),
+              allowNoTranslate: Boolean(policy && policy.allowNoTranslate)
+            }
+          })
+        );
+      } catch (_) {}
+    }
+
+    window.addEventListener("noutrora-site-policy-result", (e) => {
+      const res = e.detail;
+      if (!res || !res.ok) return;
+      const footer = document.querySelector(".ocean-footer");
+      if (!footer) return;
+      let toast = document.getElementById("bridgeStatusToast");
+      if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "bridgeStatusToast";
+        toast.style.cssText = "margin-top:8px;font-size:12px;color:var(--bruma);font-weight:600;";
+        footer.appendChild(toast);
+      }
+      toast.textContent = `✓ Excepcións aplicadas en tempo real para ${res.host}`;
+      setTimeout(() => {
+        if (toast) toast.textContent = "";
+      }, 4000);
+    });
+
+    function setModalPolicyCheckboxes(policy) {
+      document.getElementById("optAllowTracking").checked = Boolean(policy.allowTracking);
+      document.getElementById("optAllowAds").checked = Boolean(policy.allowAds);
+      document.getElementById("optAllowCookiesBanner").checked = Boolean(policy.allowCookiesBanner);
+      document.getElementById("optAllowNotifications").checked = Boolean(policy.allowNotifications);
+      document.getElementById("optAllowNoTranslate").checked = Boolean(policy.allowNoTranslate);
+    }
+
+    document.getElementById("presetStormBtn").addEventListener("click", () => {
+      setModalPolicyCheckboxes({
+        allowTracking: true,
+        allowAds: true,
+        allowCookiesBanner: true,
+        allowNotifications: false,
+        allowNoTranslate: true
+      });
+    });
+
+    document.getElementById("presetCalmBtn").addEventListener("click", () => {
+      setModalPolicyCheckboxes({
+        allowTracking: false,
+        allowAds: false,
+        allowCookiesBanner: false,
+        allowNotifications: false,
+        allowNoTranslate: false
+      });
+    });
+
+    function openEditModal(mode, labelText, slotIndex = 0) {
       activeEditMode = mode;
-      const current = mode === "fondeadero" ? loadPersonalCard() : null;
+      activeSlotIndex = slotIndex;
+      const privacyGroup = document.getElementById("privacyFieldGroup");
+      let current = null;
+
+      if (mode === "tormenta_slot") {
+        current = loadStormSlots()[slotIndex] || null;
+        privacyGroup.style.display = "block";
+        setModalPolicyCheckboxes(normalizeSlotPolicy(current));
+      } else {
+        privacyGroup.style.display = "none";
+      }
+
       document.getElementById("modalHeading").textContent = labelText;
       document.getElementById("cardTitleInput").value = current ? current.title : "";
       document.getElementById("cardUrlInput").value = current ? current.url : "";
@@ -1131,20 +1592,20 @@
       });
     }
 
-    function buildPersonalCardElement() {
-      const item = loadPersonalCard();
+    function buildStormSlotElement(index, item) {
+      const slotCode = String(index + 1).padStart(2, "0");
 
       if (!item || !item.url) {
         const emptyCard = document.createElement("div");
         emptyCard.className = "dial-card empty";
         emptyCard.innerHTML = `
-          <span class="card-slot-num">06 · FONDEAR</span>
+          <span class="card-slot-num">${slotCode}</span>
           <div class="empty-plus">+</div>
           <span class="empty-label">Fondear</span>
         `;
-        makeCardAccessible(emptyCard, "06 · Fondear: Configurar porto persoal");
+        makeCardAccessible(emptyCard, `Fondear páxina persoal no espazo ${slotCode}`);
         emptyCard.addEventListener("click", () =>
-          openEditModal("fondeadero", "Configurar Fondear (Carta 06)")
+          openEditModal("tormenta_slot", `Engadir páxina (${slotCode})`, index)
         );
         return emptyCard;
       }
@@ -1154,11 +1615,26 @@
       filledCard.href = item.url;
       const host = extractHost(item.url);
       const initial = (item.title || host || "N").trim().charAt(0).toUpperCase();
+      const policy = normalizeSlotPolicy(item);
+      const openCount = [
+        policy.allowTracking,
+        policy.allowAds,
+        policy.allowCookiesBanner,
+        policy.allowNotifications,
+        policy.allowNoTranslate
+      ].filter(Boolean).length;
+      const isStorm = openCount > 0;
+      const pillLabel = openCount === 0
+        ? "🧭 Calma"
+        : openCount >= 3
+          ? "⚡ Tormenta"
+          : `⚡ ${openCount} aberto${openCount > 1 ? "s" : ""}`;
 
       filledCard.innerHTML = `
-        <span class="card-slot-num">06 · FONDEAR</span>
+        <span class="card-slot-num">${slotCode}</span>
+        <span class="card-privacy-pill ${isStorm ? "storm" : ""}">${pillLabel}</span>
         <div class="card-actions">
-          <button type="button" class="card-action-btn edit-btn" title="Editar Fondear">✎</button>
+          <button type="button" class="card-action-btn edit-btn" title="Editar atallo e privacidade">✎</button>
           <button type="button" class="card-action-btn clear-btn" title="Levar áncoras (baleirar)">×</button>
         </div>
         <div class="card-badge"></div>
@@ -1174,162 +1650,126 @@
       filledCard.querySelector(".edit-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        openEditModal("fondeadero", "Editar Fondear (Carta 06)");
+        openEditModal("tormenta_slot", `Editar atallo (${slotCode})`, index);
       });
       filledCard.querySelector(".clear-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        savePersonalCard(null);
+        const removedHost = extractHost(item.url);
+        saveStormSlot(index, null);
+        const stillUsed = loadStormSlots().some((s) => s && extractHost(s.url) === removedHost);
+        if (!stillUsed) {
+          applySitePolicyToBrowser(item.url, {
+            allowTracking: false,
+            allowAds: false,
+            allowCookiesBanner: false,
+            allowNotifications: false,
+            allowNoTranslate: false
+          });
+        }
         renderGrid();
       });
       return filledCard;
     }
 
-    function renderGrid() {
-      const grid = document.getElementById("dialGrid");
-      grid.innerHTML = "";
+    function renderCalmDock() {
+      const dock = document.getElementById("calmDock");
+      if (!dock) return;
+      dock.innerHTML = "";
 
-      const cardinalSvgIcon = `
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
-          <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/>
-          <polygon points="12,5.5 14,12 12,10.5 10,12" fill="currentColor" transform="rotate(24 12 12)"/>
-          <polygon points="12,18.5 13.8,12 12,13.5 10.2,12" fill="currentColor" opacity="0.6" transform="rotate(24 12 12)"/>
-        </svg>
-      `;
-
-      // --- 01 · PERDER O NORTE ---
+      // 01 · Perder o norte
       const rumboCount = getExplorePool("perder_o_norte").length;
-      const card01 = document.createElement("div");
-      card01.className = "dial-card explorer";
-      card01.title = "Preme para perder o norte cara a un recanto interactivo ou creativo";
-      card01.innerHTML = `
-        <span class="card-slot-num">01 · PERDER O NORTE</span>
-        <div class="card-actions">
-          <button type="button" class="card-action-btn add-rumbo-btn" title="Engadir destino a Perder o norte">+</button>
-        </div>
-        <div class="card-badge" style="background-color: #1B3644;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      const item01 = document.createElement("div");
+      item01.className = "calm-item";
+      item01.title = `Perder o norte · Inspiración sen mapa (${rumboCount} destinos)`;
+      item01.innerHTML = `
+        <button type="button" class="calm-mini-btn add-rumbo-btn" title="Engadir destino a Perder o norte">+</button>
+        <div class="calm-icon-box abismo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
             <circle cx="12" cy="12.5" r="8.5" stroke="#FAF9F5" stroke-width="1.8"/>
             <line x1="12" y1="1.8" x2="12" y2="5.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
             <polygon points="12,6.2 14,12.5 12,11 10,12.5" fill="#FAF9F5" transform="rotate(24 12 12.5)"/>
             <polygon points="12,18.8 13.8,12.5 12,14 10.2,12.5" fill="#7A9E9F" transform="rotate(24 12 12.5)"/>
           </svg>
         </div>
-        <div class="card-title">Perder o norte</div>
-        <div class="card-host">Inspiración sen mapa (${rumboCount} destinos)</div>
+        <div class="calm-title">Perder o norte</div>
       `;
-      makeCardAccessible(card01, "01 · Perder o norte: Inspiración sen mapa");
-      card01.addEventListener("click", () => launchRandomDestination("perder_o_norte"));
-      card01.querySelector(".add-rumbo-btn").addEventListener("click", (e) => {
+      makeCardAccessible(item01, "01 · Perder o norte: Inspiración sen mapa");
+      item01.addEventListener("click", () => launchRandomDestination("perder_o_norte"));
+      item01.querySelector(".add-rumbo-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
         openEditModal("perder_o_norte", "Engadir destino a «Perder o norte»");
       });
-      grid.appendChild(card01);
+      dock.appendChild(item01);
 
-      // --- 02 · TERRA Á VISTA ---
+      // 02 · Terra á vista
       const mundoCount = getExplorePool("terra_a_vista").length;
-      const card02 = document.createElement("div");
-      card02.className = "dial-card explorer-dark";
-      card02.title = "Preme para albiscar un ensaio, arquivo cultural, cinema ou música inesperada";
-      card02.innerHTML = `
-        <span class="card-slot-num">02 · TERRA Á VISTA</span>
-        <div class="card-actions">
-          <button type="button" class="card-action-btn add-mundo-btn" title="Engadir destino a Terra á vista">+</button>
-        </div>
-        <div class="card-badge" style="background-color: #1B3644; border: 1px solid #7A9E9F;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      const item02 = document.createElement("div");
+      item02.className = "calm-item";
+      item02.title = `Terra á vista · Cultura, Beat, Punk e Cinema (${mundoCount} rutas)`;
+      item02.innerHTML = `
+        <button type="button" class="calm-mini-btn add-mundo-btn" title="Engadir destino a Terra á vista">+</button>
+        <div class="calm-icon-box dark">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
             <polygon points="12,2.5 14.3,9.2 21.2,9.2 15.6,13.3 17.8,20.1 12,15.9 6.2,20.1 8.4,13.3 2.8,9.2 9.7,9.2" stroke="#FAF9F5" stroke-width="1.7" stroke-linejoin="round"/>
             <circle cx="12" cy="12" r="2" fill="#7A9E9F"/>
           </svg>
         </div>
-        <div class="card-title">Terra á vista</div>
-        <div class="card-host">Cultura, Beat, Punk e Cinema (${mundoCount} rutas)</div>
+        <div class="calm-title">Terra á vista</div>
       `;
-      makeCardAccessible(card02, "02 · Terra á vista: Cultura, Beat, Punk e Cinema");
-      card02.addEventListener("click", () => launchRandomDestination("terra_a_vista"));
-      card02.querySelector(".add-mundo-btn").addEventListener("click", (e) => {
+      makeCardAccessible(item02, "02 · Terra á vista: Cultura, Beat, Punk e Cinema");
+      item02.addEventListener("click", () => launchRandomDestination("terra_a_vista"));
+      item02.querySelector(".add-mundo-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
         openEditModal("terra_a_vista", "Engadir destino a «Terra á vista»");
       });
-      grid.appendChild(card02);
+      dock.appendChild(item02);
 
-      // --- 03 · MERGULLAR (Filme ou Serie do día + Mudar punto cardinal) ---
+      // 03 · Mergullar
       const movies = getCatalogList("mergullar");
       const todayMovie = movies[currentMovieIndex] || { title: "Halt and Catch Fire", year: "2014", kind: "Serie" };
-      const card03 = document.createElement("div");
-      card03.className = "dial-card cultural";
-      card03.title = "Preme para abrir a ficha de Mergullar (Cinema e Series)";
-      card03.innerHTML = `
-        <span class="card-slot-num">03 · MERGULLAR</span>
-        <div class="card-actions">
-          <button type="button" class="card-action-btn random-movie-btn" title="Mudar punto cardinal">${cardinalSvgIcon}</button>
-        </div>
-        <div class="card-badge" style="background-color: #1B3644;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      const item03 = document.createElement("div");
+      item03.className = "calm-item";
+      item03.title = `Mergullar: ${todayMovie.title}`;
+      item03.innerHTML = `
+        <div class="calm-icon-box abismo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
             <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#FAF9F5" stroke-width="1.8"/>
             <polygon points="10,9.5 15.5,12 10,14.5" fill="#7A9E9F"/>
           </svg>
         </div>
-        <div class="card-title"></div>
-        <div class="card-host"></div>
+        <div class="calm-title">Mergullar</div>
+        <div class="calm-sub"></div>
       `;
-      card03.querySelector(".card-title").textContent = todayMovie.title;
-      card03.querySelector(".card-host").textContent = `${todayMovie.kind || "Recomendación"} (${todayMovie.year || "Hoxe"})`;
-      makeCardAccessible(card03, `03 · Mergullar: ${todayMovie.title}`);
-      card03.addEventListener("click", () => openMovieFicha(currentMovieIndex));
-      card03.querySelector(".random-movie-btn").addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        if (movies.length > 0) {
-          let next = Math.floor(Math.random() * movies.length);
-          if (movies.length > 1 && next === currentMovieIndex) next = (next + 1) % movies.length;
-          currentMovieIndex = next;
-          renderGrid();
-          openMovieFicha(currentMovieIndex);
-        }
-      });
-      grid.appendChild(card03);
+      item03.querySelector(".calm-sub").textContent = todayMovie.title;
+      makeCardAccessible(item03, `03 · Mergullar: ${todayMovie.title}`);
+      item03.addEventListener("click", () => openMovieFicha(currentMovieIndex));
+      dock.appendChild(item03);
 
-      // --- 04 · O LIBRO DO DÍA ---
+      // 04 · O Libro do día
       const books = getCatalogList("libros");
       const todayBook = books[currentBookIndex] || { title: "No camiño", author: "Jack Kerouac" };
-      const card04 = document.createElement("div");
-      card04.className = "dial-card cultural";
-      card04.title = "Preme para abrir a ficha do Libro do día";
-      card04.innerHTML = `
-        <span class="card-slot-num">04 · O LIBRO DO DÍA</span>
-        <div class="card-actions">
-          <button type="button" class="card-action-btn random-book-btn" title="Mudar punto cardinal">${cardinalSvgIcon}</button>
-        </div>
-        <div class="card-badge" style="background-color: #1B3644;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      const item04 = document.createElement("div");
+      item04.className = "calm-item";
+      item04.title = `O Libro do día: ${todayBook.title}`;
+      item04.innerHTML = `
+        <div class="calm-icon-box abismo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
             <path d="M4 5.5C4 4.4 4.9 3.5 6 3.5H11.5V19.5H6C4.9 19.5 4 20.4 4 21.5V5.5Z" stroke="#FAF9F5" stroke-width="1.7" stroke-linejoin="round"/>
             <path d="M20 5.5C20 4.4 19.1 3.5 18 3.5H12.5V19.5H18C19.1 19.5 20 20.4 20 21.5V5.5Z" stroke="#7A9E9F" stroke-width="1.7" stroke-linejoin="round"/>
           </svg>
         </div>
-        <div class="card-title"></div>
-        <div class="card-host"></div>
+        <div class="calm-title">O Libro do día</div>
+        <div class="calm-sub"></div>
       `;
-      card04.querySelector(".card-title").textContent = todayBook.title;
-      card04.querySelector(".card-host").textContent = `${todayBook.author || ""}`;
-      makeCardAccessible(card04, `04 · O Libro do día: ${todayBook.title}`);
-      card04.addEventListener("click", () => openBookFicha(currentBookIndex));
-      card04.querySelector(".random-book-btn").addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        if (books.length > 0) {
-          let next = Math.floor(Math.random() * books.length);
-          if (books.length > 1 && next === currentBookIndex) next = (next + 1) % books.length;
-          currentBookIndex = next;
-          renderGrid();
-          openBookFicha(currentBookIndex);
-        }
-      });
-      grid.appendChild(card04);
+      item04.querySelector(".calm-sub").textContent = todayBook.title;
+      makeCardAccessible(item04, `04 · O Libro do día: ${todayBook.title}`);
+      item04.addEventListener("click", () => openBookFicha(currentBookIndex));
+      dock.appendChild(item04);
 
-      // --- 05 · ATRACAR (Porto do día comezando pola Costa da Morte) ---
+      // 05 · Atracar
       const ports = getCatalogList("portos");
       const todayPort = ports[currentPortIndex] || {
         day_order: 1,
@@ -1337,38 +1777,37 @@
         locality: "A Laracha",
         province: "A Coruña"
       };
-      const card05 = document.createElement("div");
-      card05.className = "dial-card port-card";
-      card05.title = "Preme para ver a fotografía e historia mariñeira do porto de hoxe";
-      card05.innerHTML = `
-        <div class="port-bg-layer"></div>
-        <div class="port-gradient-layer"></div>
-        <span class="card-slot-num">05 · ATRACAR · DÍA ${todayPort.day_order || currentPortIndex + 1}</span>
-        <div class="card-actions">
-          <button type="button" class="card-action-btn next-port-card-btn" title="Avanzar ao seguinte porto da costa">→</button>
+      const item05 = document.createElement("div");
+      item05.className = "calm-item";
+      item05.title = `Atracar: ${todayPort.name} (${todayPort.locality})`;
+      item05.innerHTML = `
+        <div class="calm-icon-box abismo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="5.5" r="2.2" stroke="#FAF9F5" stroke-width="1.7"/>
+            <line x1="12" y1="7.7" x2="12" y2="19.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="8" y1="10.5" x2="16" y2="10.5" stroke="#7A9E9F" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M5.5 14.5C5.5 18 8.4 20.5 12 20.5C15.6 20.5 18.5 18 18.5 14.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
         </div>
-        <div class="port-card-content">
-          <div class="port-card-title"></div>
-          <div class="port-card-meta"></div>
-        </div>
+        <div class="calm-title">Atracar</div>
+        <div class="calm-sub"></div>
       `;
-      card05.querySelector(".port-card-title").textContent = todayPort.name;
-      card05.querySelector(".port-card-meta").textContent = `⚓ ${todayPort.locality} (${todayPort.province})`;
-      makeCardAccessible(card05, `05 · Atracar: ${todayPort.name}`);
-      card05.addEventListener("click", () => openPortFicha(currentPortIndex));
-      card05.querySelector(".next-port-card-btn").addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        if (ports.length > 0) {
-          currentPortIndex = (currentPortIndex + 1) % ports.length;
-          renderGrid();
-          openPortFicha(currentPortIndex);
-        }
-      });
-      grid.appendChild(card05);
+      item05.querySelector(".calm-sub").textContent = todayPort.name;
+      makeCardAccessible(item05, `05 · Atracar: ${todayPort.name}`);
+      item05.addEventListener("click", () => openPortFicha(currentPortIndex));
+      dock.appendChild(item05);
+    }
 
-      // --- 06 · FONDEAR (Carta persoal única e limpa, sen publicidade) ---
-      grid.appendChild(buildPersonalCardElement());
+    function renderGrid() {
+      const grid = document.getElementById("dialGrid");
+      grid.innerHTML = "";
+      const slots = loadStormSlots();
+
+      for (let i = 0; i < STORM_SLOT_COUNT; i++) {
+        grid.appendChild(buildStormSlotElement(i, slots[i]));
+      }
+
+      renderCalmDock();
     }
 
     // Modal Doar a Noutrora
@@ -1400,8 +1839,25 @@
         if (!Array.isArray(custom[activeEditMode])) custom[activeEditMode] = [];
         custom[activeEditMode].push({ title, url });
         saveCustomExplore(custom);
-      } else if (activeEditMode === "fondeadero") {
-        savePersonalCard({ title, url });
+      } else if (activeEditMode === "tormenta_slot") {
+        const policy = {
+          allowTracking: document.getElementById("optAllowTracking").checked,
+          allowAds: document.getElementById("optAllowAds").checked,
+          allowCookiesBanner: document.getElementById("optAllowCookiesBanner").checked,
+          allowNotifications: document.getElementById("optAllowNotifications").checked,
+          allowNoTranslate: document.getElementById("optAllowNoTranslate").checked
+        };
+        const privacy = (
+          policy.allowTracking ||
+          policy.allowAds ||
+          policy.allowCookiesBanner ||
+          policy.allowNotifications ||
+          policy.allowNoTranslate
+        )
+          ? "storm"
+          : "calm";
+        saveStormSlot(activeSlotIndex, { title, url, privacy, policy });
+        applySitePolicyToBrowser(url, policy);
       }
       closeEditModal();
       renderGrid();

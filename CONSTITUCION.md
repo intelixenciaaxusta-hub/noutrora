@@ -22,13 +22,14 @@
 
 ### Lei 3 — Identidade Atlántica e Porto Base: Galego Íntegro e Cultura fronte ao Algoritmo
 1. **Lingua galega íntegra e innegociable:** A web oficial (`https://noutrora.es`), o Porto Base, a documentación pública e toda a interface propia do navegador desenvólvense integramente en **galego**, como homenaxe á nosa raíz mariñeira e compromiso firme de soberanía cultural.
-2. **O Porto Base (`3×2`):** Abrir o navegador ou unha nova pestana é un convite sereno á cultura, organizado nunha cuadrícula de **6 cartas** reais:
-   - **`01 · Perder o norte`** — Inspiración interactiva, mapas sonoros e recunchos creativos da rede sen mapa.
-   - **`02 · Terra á vista`** — Cultura inesperada, ensaios (*Jot Down*, *Public Domain Review*), Xeración Beat, historia do punk, música e cine.
-   - **`03 · Mergullar`** — O filme ou serie do día (con opción de *«Cambiar punto cardinal»*), presentado nunha ficha limpa sen spoilers.
-   - **`04 · O Libro do día`** — Recomendación literaria diaria (con opción de *«Cambiar punto cardinal»*), con ficha propia e historia da obra.
-   - **`05 · Atracar`** — Cada día o barco atraca nun porto real seguindo a costa paso a paso (comezando polos pequenos portos da **Costa da Morte**, logo o resto de Galicia, Asturias, Cantabria e toda a costa), con fotografía, localidade e ficha mariñeira no propio navegador.
-   - **`06 · Fondear`** — O fondeadoiro persoal: a casa libre e editable polo navegante co seu enderezo habitual.
+2. **O Porto Base («Navegar con tormenta» + «Navegar con calma»):** Abrir o navegador ou unha nova pestana combina a liberdade persoal cun convite sereno á cultura:
+   - **Zona central (`3×2` · «Navegar con tormenta»):** **6 tarxetas persoais baleiras (`+`)** para que quen navega fondee as súas páxinas de uso diario e escolla o nivel de privacidade por tarxeta (incluíndo o modo **Tormenta**, para navegar como en Firefox normal sen restricións cando unha web o require).
+   - **Zona inferior compacta («Navegar con calma»):** A nosa bitácora cultural e mariñeira en formato de atallos limpos:
+     - **`01 · Perder o norte`** — Inspiración interactiva, mapas sonoros e recunchos creativos da rede sen mapa.
+     - **`02 · Terra á vista`** — Cultura inesperada, ensaios (*Jot Down*, *Public Domain Review*), Xeración Beat, historia do punk, música e cine.
+     - **`03 · Mergullar`** — O filme ou serie do día (con opción de *«Cambiar punto cardinal»*), presentado nunha ficha limpa sen spoilers.
+     - **`04 · O Libro do día`** — Recomendación literaria diaria (con opción de *«Cambiar punto cardinal»*), con ficha propia e historia da obra.
+     - **`05 · Atracar`** — Cada día o barco atraca nun porto real seguindo a costa paso a paso (comezando polos pequenos portos da **Costa da Morte**, logo o resto de Galicia, Asturias, Cantabria e toda a costa), con fotografía, localidade e ficha mariñeira no propio navegador.
 
 ### Lei 4 — Sostibilidade e Independencia: Financiamento Unicamente por Doazóns
 Noutrora non se vende a ninguén, non admite publicidade nin depende de patrocinios:
