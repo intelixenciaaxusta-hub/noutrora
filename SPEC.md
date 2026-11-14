@@ -8,7 +8,7 @@ Este documento define a arquitectura técnica, o modelo de datos cultural e o si
 
 1. **Motor Base Intacto (`base/firefox/`):**
    - Motor Gecko oficial de Mozilla con `omni.ja` sen modificar para garantir o 100 % de compatibilidade bancaria, vídeo (DRM), velocidade e seguridade.
-2. **Capa de Soberanía e Privacidade (`config/noutrora.cfg` + `config/policies.template.json`):**
+2. **Capa de Soberanía e Privacidade (`config/noutrora.cfg` + `config/chrome.css` + `config/policies.template.json`):**
    - **Sen historial de páxinas (`places.history.enabled = false`):** Non almacena ningún rexistro das páxinas visitadas polo navegante.
    - **Sesións conservadas (`privacy.clearOnShutdown.cookies = false`):** Conserva as cookies de inicio de sesión lexítimas para evitar o «ruído psicolóxico» de volver autenticarse cada día.
    - **Extensións integradas de serie:** uBlock Origin fixado e activo dende o primeiro arranque (con listas anti-cookies reforzadas), I Still Don't Care About Cookies, SponsorBlock e Traduzir Páxinas Web (TWP) preconfigurado ao galego en segundo plano.
@@ -45,6 +45,8 @@ Fila horizontal centrada con iconas compactas (`64×64 px`) e título curto deba
 ## 3. Modelo de Datos do Catálogo Vivo (`config/exploracion.json` e `https://noutrora.es/exploracion.json`)
 
 O navegador inclúe `config/exploracion.json` de fábrica (para funcionar 100 % sen conexión) e ao abrir o Porto Base consulta de forma silenciosa e en só lectura `https://noutrora.es/exploracion.json`, gardando en caché local as novidades culturais que publique o Capitán.
+
+> **Compatibilidade de claves:** `config/exploracion.json` mantén as claves actuais (`perder_el_rumbo` / `perder_o_norte`, `mundo_nuevo` / `terra_a_vista`, `zambullirse` / `mergullar`, `libros`, `puertos` / `portos`) e `config/home.html` acepta ámbalas variantes.
 
 Estrutura do JSON:
 ```json
@@ -102,7 +104,7 @@ Estrutura do JSON:
 
 ---
 
-## 4. «O Caderno do Capitán» (`scripts/capitan.py` + Interfaz Visual)
+## 4. «O Caderno do Capitán» (`scripts/capitan.py` + Interfaz Visual) *(Planificado / En especificación)*
 
 Para que quen xestiona Noutrora poida actualizar todos os contidos sen ter que editar código nin JSON a man:
 - Ao executar `./capitan.sh` (ou `python3 scripts/capitan.py`), ábrese unha interface web local no propio navegador Noutrora.

@@ -3,6 +3,7 @@
 Executor unificado de probas técnicas de Noutrora.
 Garante que ningún cambio se suba nin se publique sen pasar a suite de probas.
 """
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -37,6 +38,19 @@ def run_all_tests() -> bool:
 
 
 if __name__ == "__main__":
+    real_mode = any(flag in sys.argv[1:] for flag in ("--real", "--browser"))
+    sys.argv = [sys.argv[0]] + [a for a in sys.argv[1:] if a not in ("--real", "--browser")]
+
     success = run_all_tests()
+    if success and real_mode:
+        firefox_bin = ROOT / "base" / "firefox" / "firefox"
+        if firefox_bin.exists():
+            print("\n🦊 Executando verificación real de Noutrora en Firefox headless...")
+            res = subprocess.run(
+                [sys.executable, str(ROOT / "scripts" / "inspect_browser.py"), "--check"]
+            )
+            sys.exit(res.returncode)
+        else:
+            print("⚠️ Motor base/firefox/firefox non atopado; omítese --real.")
     sys.exit(0 if success else 1)
 

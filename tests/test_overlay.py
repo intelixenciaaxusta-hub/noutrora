@@ -48,6 +48,32 @@ class TestOverlayIntegrity(unittest.TestCase):
             icon_file = icons_dir / icon
             self.assertTrue(icon_file.exists(), f"Falta o icono UI: {icon}")
 
+    def test_chrome_css_and_compiled_cfg_integrity(self):
+        """config/chrome.css, config/noutrora.cfg e o build compilado deben manter integridade e sen placeholders."""
+        chrome_css = CONFIG_DIR / "chrome.css"
+        self.assertTrue(chrome_css.exists(), "Falta config/chrome.css")
+        css_text = chrome_css.read_text(encoding="utf-8")
+        self.assertIn(
+            '@-moz-document url("chrome://browser/content/browser.xhtml")',
+            css_text,
+            "config/chrome.css debe conter as regras de browser.xhtml",
+        )
+        self.assertEqual(
+            css_text.count("{"),
+            css_text.count("}"),
+            "config/chrome.css ten chaves { } desbalanceadas",
+        )
+
+        src_cfg = (CONFIG_DIR / "noutrora.cfg").read_text(encoding="utf-8")
+        self.assertIn("__noutroraBootOk", src_cfg, "config/noutrora.cfg debe expor __noutroraBootOk")
+        self.assertIn("__NOUTRORA_CHROME_CSS__", src_cfg, "config/noutrora.cfg debe usar o marcador __NOUTRORA_CHROME_CSS__")
+
+        compiled_cfg = ROOT / "base" / "firefox" / "noutrora.cfg"
+        if compiled_cfg.exists():
+            compiled_text = compiled_cfg.read_text(encoding="utf-8")
+            self.assertNotIn("__NOUTRORA_", compiled_text, "Quedan marcadores __NOUTRORA_ sen substituír en base/firefox/noutrora.cfg")
+            self.assertNotIn("__ICON_", compiled_text, "Quedan marcadores __ICON_ sen substituír en base/firefox/noutrora.cfg")
+
 
 if __name__ == "__main__":
     unittest.main()

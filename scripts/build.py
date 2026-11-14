@@ -244,6 +244,9 @@ def build():
     shutil.copy2(CONFIG_DIR / "defaults" / "pref" / "autoconfig.js", pref_dir / "autoconfig.js")
 
     cfg_text = (CONFIG_DIR / "noutrora.cfg").read_text(encoding="utf-8")
+    css_path = CONFIG_DIR / "chrome.css"
+    css_text = css_path.read_text(encoding="utf-8") if css_path.exists() else ""
+
     replacements = {
         "__NOUTRORA_WORDMARK_BASE64__": b64_file(BRAND_DIR / "noutrora-wordmark.svg"),
         "__NOUTRORA_WORDMARK_DARK_BASE64__": b64_file(BRAND_DIR / "noutrora-wordmark-dark.svg"),
@@ -256,7 +259,15 @@ def build():
         "__ICON_MOSAIC94_B64__": b64_file(icons_src_dir / "noutrora-mosaic94.svg"),
     }
     for placeholder, b64_val in replacements.items():
+        css_text = css_text.replace(placeholder, b64_val)
         cfg_text = cfg_text.replace(placeholder, b64_val)
+
+    overlay_content = BASE_FIREFOX / "noutrora-overlay" / "content"
+    overlay_content.mkdir(parents=True, exist_ok=True)
+    (overlay_content / "chrome.css").write_text(css_text, encoding="utf-8")
+
+    css_js_safe = css_text.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
+    cfg_text = cfg_text.replace("__NOUTRORA_CHROME_CSS__", css_js_safe)
 
     (BASE_FIREFOX / "noutrora.cfg").write_text(cfg_text, encoding="utf-8")
 

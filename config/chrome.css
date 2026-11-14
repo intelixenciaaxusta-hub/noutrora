@@ -1,0 +1,438 @@
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  :root,
+  #main-window,
+  #navigator-toolbox {
+    --noutrora-abismo: #1B3644;
+    --noutrora-bruma: #7A9E9F;
+    --noutrora-arena: #D6D3C9;
+    --noutrora-espuma: #FAF9F5;
+    --noutrora-horizonte94: #0F232E;
+
+    /* Variables globales del tema de Firefox con la Paleta Océano Atlántico */
+    --lwt-accent-color: #D6D3C9 !important;
+    --lwt-text-color: #1B3644 !important;
+    --toolbar-bgcolor: #FAF9F5 !important;
+    --toolbar-color: #1B3644 !important;
+    --toolbar-field-background-color: #FFFFFF !important;
+    --toolbar-field-color: #1B3644 !important;
+    --toolbar-field-border-color: #D6D3C9 !important;
+    --toolbar-field-focus-background-color: #FFFFFF !important;
+    --toolbar-field-focus-color: #1B3644 !important;
+    --toolbar-field-focus-border-color: #7A9E9F !important;
+    --toolbarbutton-icon-fill: #1B3644 !important;
+    --toolbarbutton-icon-fill-attention: #7A9E9F !important;
+    --toolbarbutton-hover-background: rgba(122, 158, 159, 0.20) !important;
+    --toolbarbutton-active-background: rgba(122, 158, 159, 0.34) !important;
+    --toolbarbutton-border-radius: 10px !important;
+    --tab-border-radius: 10px !important;
+    --tab-selected-bgcolor: #FAF9F5 !important;
+    --tab-selected-textcolor: #1B3644 !important;
+    --urlbar-icon-border-radius: 8px !important;
+    --arrowpanel-background: #FAF9F5 !important;
+    --arrowpanel-color: #1B3644 !important;
+    --arrowpanel-border-color: #D6D3C9 !important;
+    --arrowpanel-border-radius: 10px !important;
+    --focus-outline-color: #7A9E9F !important;
+  }
+
+  /* Barra superior de pestañas en Arena de Bajamar (#D6D3C9) como en Figura 4 del Manual */
+  #titlebar,
+  #TabsToolbar {
+    background-color: var(--noutrora-arena) !important;
+    color: var(--noutrora-abismo) !important;
+  }
+
+  /* Barra de navegación y barra de marcadores en Espuma de Sal (#FAF9F5) */
+  #nav-bar,
+  #PersonalToolbar {
+    background-color: var(--noutrora-espuma) !important;
+    color: var(--noutrora-abismo) !important;
+  }
+  #navigator-toolbox {
+    border-bottom: 1px solid var(--noutrora-arena) !important;
+  }
+
+  /* Pestañas: inactivas serenas y activa en Espuma de Sal con borde Bruma Costera */
+  .tabbrowser-tab {
+    color: var(--noutrora-abismo) !important;
+  }
+  .tab-background {
+    border-radius: 10px !important;
+  }
+  .tab-background[selected="true"] {
+    background-color: var(--noutrora-espuma) !important;
+    border: 1.5px solid var(--noutrora-bruma) !important;
+    outline: none !important;
+    box-shadow: 0 1px 4px rgba(27, 54, 68, 0.08) !important;
+  }
+  .tab-label[selected="true"] {
+    color: var(--noutrora-abismo) !important;
+    font-weight: 600 !important;
+  }
+
+  /* Insignia tributo N'94 (Netscape 1994) en la esquina derecha de la barra de pestañas */
+  #TabsToolbar .titlebar-spacer[type="post-tabs"] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    width: auto !important;
+    min-width: 72px !important;
+    padding-inline-end: 8px !important;
+  }
+  #TabsToolbar .titlebar-spacer[type="post-tabs"]::after {
+    content: "N’94" !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    background-color: var(--noutrora-horizonte94) !important;
+    color: var(--noutrora-espuma) !important;
+    background-image: url("data:image/svg+xml;base64,__ICON_MOSAIC94_B64__") !important;
+    background-repeat: no-repeat !important;
+    background-size: 14px 14px !important;
+    background-position: 7px center !important;
+    padding: 3px 9px 3px 25px !important;
+    border-radius: 7px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+  }
+
+  /* Ocultar cartel 'No es seguro' en HTTP local */
+  #identity-box.notSecureText #identity-icon-label {
+    display: none !important;
+  }
+
+  /* Barra URL con bordes de 10px y foco en Bruma Costera (#7A9E9F) */
+  #urlbar-background {
+    background-color: #FFFFFF !important;
+    border-radius: 10px !important;
+    border: 1.5px solid var(--noutrora-arena) !important;
+    box-shadow: none !important;
+  }
+  #urlbar[focused="true"] > #urlbar-background,
+  #urlbar[open] > #urlbar-background {
+    border-color: var(--noutrora-bruma) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(122, 158, 159, 0.25) !important;
+  }
+  .urlbarView-row[selected] > .urlbarView-row-inner {
+    background-color: rgba(122, 158, 159, 0.24) !important;
+    color: var(--noutrora-abismo) !important;
+    border-radius: 8px !important;
+  }
+
+  /* Bitácora (barra personal) con insignia inicial y esquinas de 8px en color Abismo Atlántico */
+  #PlacesToolbarItems::before {
+    content: "Bitácora";
+    display: inline-flex;
+    align-items: center;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--noutrora-bruma);
+    background-image: url("data:image/svg+xml;base64,__ICON_BOOKMARK_B64__");
+    background-repeat: no-repeat;
+    background-size: 14px 14px;
+    background-position: 6px center;
+    padding: 2px 10px 2px 24px;
+    margin-inline-end: 6px;
+    border-right: 1px solid var(--noutrora-arena);
+  }
+  #PlacesToolbarItems > .bookmark-item {
+    color: var(--noutrora-abismo) !important;
+    border-radius: 8px !important;
+    padding-inline: 8px !important;
+  }
+  #PlacesToolbarItems > .bookmark-item:hover {
+    background-color: rgba(122, 158, 159, 0.20) !important;
+  }
+
+  /* Ventanas privadas en Horizonte Nocturno '94 (#0F232E) */
+  :root[privatebrowsingmode="temporary"] #titlebar,
+  :root[privatebrowsingmode="temporary"] #TabsToolbar,
+  :root[privatebrowsingmode="temporary"] #nav-bar,
+  :root[privatebrowsingmode="temporary"] #PersonalToolbar {
+    background-color: var(--noutrora-horizonte94) !important;
+    color: var(--noutrora-espuma) !important;
+    --toolbarbutton-icon-fill: #FAF9F5 !important;
+  }
+
+  /* Sustitución de iconos de interfaz por la colección vectorial de Noutrora (24x24) */
+  #home-button {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_HOME_B64__") !important;
+  }
+  #reload-button {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_RELOAD_B64__") !important;
+  }
+  #star-button {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_BOOKMARK_B64__") !important;
+  }
+  #downloads-button,
+  #downloads-indicator-anchor,
+  #downloads-indicator-icon {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_ANCHOR_B64__") !important;
+  }
+  #reader-mode-button,
+  #reader-mode-button > .urlbar-icon {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_ZEN_B64__") !important;
+  }
+  #tracking-protection-icon {
+    list-style-image: url("data:image/svg+xml;base64,__ICON_SHIELD_B64__") !important;
+  }
+  #firefox-view-button .toolbarbutton-icon,
+  #firefox-view-button {
+    list-style-image: url("chrome://noutrora-branding/content/noutrora.svg") !important;
+  }
+  .tab-icon-image:not([src]),
+  .tab-icon-image[src="chrome://branding/content/icon32.png"] {
+    content: url("data:image/svg+xml;base64,__ICON_HOME_B64__") !important;
+  }
+
+  /* Ocultar calquera botón de tradución na barra de enderezos e barra de navegación (cero ruído visual) */
+  #translations-button,
+  #pageAction-urlbar-_036a55b4-5e72-4d05-a06c-cba2dfcc134a_,
+  #page-action-buttons [actionid="_036a55b4-5e72-4d05-a06c-cba2dfcc134a_"],
+  #page-action-buttons [id*="translate"],
+  #page-action-buttons [id*="036a55b4"] {
+    display: none !important;
+  }
+
+  /* Ocultar elementos sen sentido na barra lateral (pestanas sincronizadas sen conta e IA comercial) */
+  #sidebar-button-syncedtabs,
+  [data-panel-id="syncedtabs"],
+  #sidebar-switcher-syncedtabs,
+  #sidebar-button-aichat,
+  [data-panel-id="aichat"] {
+    display: none !important;
+  }
+}
+
+/* Panel de Contrasinais e Xestor Contextual (Megalist) en Paleta Atlántica */
+@-moz-document url("chrome://global/content/megalist/megalist.html") {
+  :root {
+    --color-accent-primary: #1B3644 !important;
+    --color-accent-primary-hover: #7A9E9F !important;
+    --color-accent-primary-active: #0F232E !important;
+    --in-content-primary-button-background: #1B3644 !important;
+    --in-content-primary-button-background-hover: #7A9E9F !important;
+    --in-content-primary-button-text-color: #FAF9F5 !important;
+    --in-content-page-background: #FAF9F5 !important;
+  }
+  body {
+    background-color: #FAF9F5 !important;
+  }
+  .no-logins-card-heading {
+    visibility: hidden !important;
+    position: relative !important;
+    display: block !important;
+    min-height: 24px !important;
+  }
+  .no-logins-card-heading::before {
+    visibility: visible !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    content: "Garda os teus contrasinais nun lugar seguro" !important;
+    font-weight: 600 !important;
+    color: #1B3644 !important;
+  }
+  moz-button[type="primary"]::part(button),
+  moz-button.empty-state-import-from-browser::part(button) {
+    background-color: #1B3644 !important;
+    color: #FAF9F5 !important;
+    border: 1px solid #1B3644 !important;
+    border-radius: 10px !important;
+  }
+  moz-button[type="primary"]::part(button):hover,
+  moz-button.empty-state-import-from-browser::part(button):hover {
+    background-color: #7A9E9F !important;
+    border-color: #7A9E9F !important;
+  }
+  moz-button::part(button) {
+    border: 1.5px solid #1B3644 !important;
+    color: #1B3644 !important;
+    border-radius: 10px !important;
+    background-color: transparent !important;
+  }
+  moz-button::part(button):hover {
+    background-color: rgba(122, 158, 159, 0.15) !important;
+    border-color: #7A9E9F !important;
+    color: #1B3644 !important;
+  }
+}
+
+/* Panel de Historial na Barra Lateral en Paleta Atlántica */
+@-moz-document url("chrome://browser/content/sidebar/sidebar-history.html") {
+  :root {
+    --sidebar-box-background: #FAF9F5 !important;
+    --in-content-page-background: #FAF9F5 !important;
+  }
+  body {
+    background-color: #FAF9F5 !important;
+  }
+  fxview-empty-state::part(container) {
+    background-color: #FAF9F5 !important;
+  }
+  fxview-empty-state::part(header),
+  fxview-empty-state #header,
+  fxview-empty-state .header {
+    visibility: hidden !important;
+    position: relative !important;
+    display: block !important;
+    min-height: 24px !important;
+  }
+  fxview-empty-state::part(header)::before,
+  fxview-empty-state #header::before,
+  fxview-empty-state .header::before {
+    visibility: visible !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    content: "Navegación sen rastro" !important;
+    font-weight: 600 !important;
+    color: #1B3644 !important;
+  }
+  fxview-empty-state::part(description),
+  fxview-empty-state p,
+  fxview-empty-state .description {
+    visibility: hidden !important;
+    position: relative !important;
+    display: block !important;
+    min-height: 36px !important;
+  }
+  fxview-empty-state::part(description)::before,
+  fxview-empty-state p::before,
+  fxview-empty-state .description::before {
+    visibility: visible !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    content: "O historial está desactivado en Noutrora para protexer a túa intimidade. Non se garda ningún rexistro das páxinas visitadas." !important;
+    color: #7A9E9F !important;
+  }
+}
+
+/* Paleta Océano Atlántico en páginas internas (Ajustes, Complementos, Config) */
+@-moz-document url-prefix("about:preferences"), url-prefix("about:addons"), url-prefix("about:config"), url-prefix("about:support") {
+  :root {
+    --in-content-page-background: #FAF9F5 !important;
+    --in-content-page-color: #1B3644 !important;
+    --in-content-box-background: #FFFFFF !important;
+    --in-content-box-border-color: #D6D3C9 !important;
+    --in-content-primary-button-background: #1B3644 !important;
+    --in-content-primary-button-background-hover: #7A9E9F !important;
+    --in-content-primary-button-text-color: #FAF9F5 !important;
+    --in-content-accent-color: #7A9E9F !important;
+    --focus-outline-color: #7A9E9F !important;
+  }
+
+  /* Logo de Noutrora na sección de Navegador Predeterminado e cabeceiras de Axustes */
+  #isDefaultPane,
+  #isNotDefaultPane {
+    --promo-image-url: url("chrome://branding/content/about-logo.svg") !important;
+  }
+  moz-promo::part(image),
+  .promo-image,
+  #isDefaultPane image,
+  #isNotDefaultPane image {
+    content: url("chrome://branding/content/about-logo.svg") !important;
+    max-width: 64px !important;
+    max-height: 64px !important;
+  }
+}
+
+@-moz-document url("about:newtab"), url("about:home") {
+  :root,
+  body {
+    --newtab-background-color: #FAF9F5 !important;
+    --newtab-background-color-secondary: #FFFFFF !important;
+    --newtab-text-primary-color: #1B3644 !important;
+    --newtab-primary-action-background: #7A9E9F !important;
+    background-color: #FAF9F5 !important;
+    color: #1B3644 !important;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root,
+    body {
+      --newtab-background-color: #0F232E !important;
+      --newtab-background-color-secondary: #1B3644 !important;
+      --newtab-text-primary-color: #FAF9F5 !important;
+      background-color: #0F232E !important;
+      color: #FAF9F5 !important;
+    }
+  }
+
+  /* Logotipo principal: Síntesis de la brújula en la segunda «o» de Noutrora */
+  .logo-and-wordmark {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .logo-and-wordmark .logo {
+    display: none !important;
+  }
+  .logo-and-wordmark .wordmark {
+    background-image: url("data:image/svg+xml;base64,__NOUTRORA_WORDMARK_BASE64__") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    width: 320px !important;
+    height: 70px !important;
+    margin: 0 auto !important;
+  }
+  @media (prefers-color-scheme: dark) {
+    .logo-and-wordmark .wordmark {
+      background-image: url("data:image/svg+xml;base64,__NOUTRORA_WORDMARK_DARK_BASE64__") !important;
+    }
+  }
+  .logo-and-wordmark .wordmark::after {
+    content: none !important;
+  }
+
+  /* Barra de búsqueda en Nueva Pestaña con estética Atlántica (Figura 4 del Manual) */
+  .search-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+  .search-wrapper .search-inner-wrapper {
+    width: 100% !important;
+    max-width: 620px !important;
+    border-radius: 10px !important;
+  }
+  .search-wrapper .search-handoff-button,
+  .search-wrapper input {
+    border-radius: 10px !important;
+    border: 1.5px solid #D6D3C9 !important;
+    background-color: #FFFFFF !important;
+    color: #1B3644 !important;
+    box-shadow: 0 2px 8px rgba(27, 54, 68, 0.04) !important;
+    --newtab-search-icon: url("data:image/svg+xml;base64,__ICON_HOME_B64__") !important;
+  }
+  @media (prefers-color-scheme: dark) {
+    .search-wrapper .search-handoff-button,
+    .search-wrapper input {
+      background-color: #1B3644 !important;
+      border-color: #7A9E9F !important;
+      color: #FAF9F5 !important;
+    }
+  }
+  .search-wrapper .search-handoff-button:hover,
+  .search-wrapper .search-handoff-button:focus {
+    border-color: #7A9E9F !important;
+  }
+  .search-wrapper::after {
+    content: "Motor Gecko · Inspirado no Atlántico Norte e no espírito pioneiro de 1994";
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin-top: 16px !important;
+    font-size: 12.5px !important;
+    letter-spacing: 0.02em !important;
+    color: #7A9E9F !important;
+  }
+}
