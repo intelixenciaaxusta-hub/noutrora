@@ -24,7 +24,7 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
 
     def test_items_have_title_and_url(self):
         """Todos os elementos culturais deben ter polo menos título e URL válidos."""
-        for section in ("perder_el_rumbo", "mundo_nuevo", "zambullirse", "libros"):
+        for section in ("perder_el_rumbo", "mundo_nuevo", "zambullirse", "libros", "puertos"):
             for item in self.data[section]:
                 title = item.get("titulo") or item.get("title") or item.get("name")
                 url = item.get("url") or item.get("article_url") or item.get("more_url")
@@ -37,6 +37,7 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
         self.assertIn("Navegar con tormenta", self.home_text, "Falta a sección central Navegar con tormenta")
         self.assertIn("Navegar con calma", self.home_text, "Falta a sección inferior Navegar con calma")
         self.assertIn("STORM_SLOT_COUNT = 6", self.home_text, "A cuadrícula central debe ter 6 espazos")
+        self.assertIn('STORM_SLOTS_KEY = "noutrora_fondeadoiro_slots_v2"', self.home_text, "As 6 tarxetas centrais deben comezar baleiras por defecto")
         self.assertIn('name="privacyLevel"', self.home_text, "Falta o selector de nivel de privacidade por tarxeta")
         for opt_id in ("modeCalmRadio", "modeStormRadio"):
             self.assertIn(opt_id, self.home_text, f"Falta o selector de modo {opt_id} no modal da tarxeta")
@@ -44,10 +45,14 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
         self.assertIn('data-noutrora-mode="storm"', self.home_text, "Falta o tema escuro para Modo Tormenta en home.html")
         self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeChild.sys.mjs").exists(), "Falta NoutroraHomeBridgeChild.sys.mjs")
         self.assertTrue((CONFIG_DIR / "actors" / "NoutroraHomeBridgeParent.sys.mjs").exists(), "Falta NoutroraHomeBridgeParent.sys.mjs")
-        self.assertIn("Perder o norte", self.home_text, "Falta a carta 01 · Perder o norte")
-        self.assertIn("Terra á vista", self.home_text, "Falta a carta 02 · Terra á vista")
-        self.assertIn("Mergullar", self.home_text, "Falta a carta 03 · Mergullar")
-        self.assertIn("Atracar", self.home_text, "Falta a carta 05 · Atracar")
+        for label in ("Perder o norte", "Terra á vista", "Mergullar", "O Libro do día", "Atracar", "Índice"):
+            self.assertIn(label, self.home_text, f"Falta o marcador inferior {label}")
+        for cat in ("perder_o_norte", "terra_a_vista", "mergullar", "libros", "portos"):
+            self.assertIn(f'category: "{cat}"', self.home_text, f"Falta ligazón aleatoria directa para {cat}")
+        self.assertIn("calmIndexItem", self.home_text, "Falta o sexto marcador Índice")
+        self.assertIn("openIndexModal", self.home_text, "Falta a función openIndexModal() para o Índice")
+        self.assertIn("getItemUrl", self.home_text, "Falta getItemUrl() para enlazar directamente calquera categoría")
+        self.assertIn("launchRandomDestination(spec.category)", self.home_text, "Os cinco marcadores deben abrir destino aleatorio directo")
         self.assertIn("Fondear", self.home_text, "Falta o texto Fondear nas tarxetas baleiras")
 
 
