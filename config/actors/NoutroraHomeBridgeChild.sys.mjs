@@ -8,10 +8,13 @@ export class NoutroraHomeBridgeChild extends JSWindowActorChild {
     );
   }
 
-  _dispatchSyncMode(mode) {
+  _dispatchSyncMode(mode, translatorLang) {
     const win = this.contentWindow;
     if (!win) return;
     const payload = { mode: mode === "storm" ? "storm" : "calm" };
+    if (typeof translatorLang === "string" && translatorLang) {
+      payload.translatorLang = translatorLang;
+    }
     const cloned =
       typeof Cu !== "undefined" && Cu.cloneInto
         ? Cu.cloneInto(payload, win)
@@ -60,7 +63,7 @@ export class NoutroraHomeBridgeChild extends JSWindowActorChild {
       this.sendQuery("Noutrora:GetTabMode", {})
         .then((res) => {
           if (res && res.mode) {
-            this._dispatchSyncMode(res.mode);
+            this._dispatchSyncMode(res.mode, res.translatorLang);
           }
         })
         .catch(() => {});
@@ -85,6 +88,12 @@ export class NoutroraHomeBridgeChild extends JSWindowActorChild {
       this.sendQuery("Noutrora:ToggleMode", {
         mode: targetMode === "storm" ? "storm" : "calm",
       }).catch(() => {});
+      return;
+    }
+
+    if (event.type === "noutrora-set-translator-lang") {
+      const lang = typeof detail.lang === "string" ? detail.lang : "gl";
+      this.sendQuery("Noutrora:SetTranslatorLang", { lang }).catch(() => {});
       return;
     }
 

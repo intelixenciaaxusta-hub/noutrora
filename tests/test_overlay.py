@@ -48,6 +48,9 @@ class TestOverlayIntegrity(unittest.TestCase):
             icon_file = icons_dir / icon
             self.assertTrue(icon_file.exists(), f"Falta o icono UI: {icon}")
 
+        reload_svg = (icons_dir / "noutrora-reload.svg").read_text(encoding="utf-8")
+        self.assertIn("A 8 8", reload_svg, "noutrora-reload.svg debe usar a frecha circular para distinguirse de Calma")
+
     def test_chrome_css_and_compiled_cfg_integrity(self):
         """config/chrome.css, config/noutrora.cfg e o build compilado deben manter integridade e sen placeholders."""
         chrome_css = CONFIG_DIR / "chrome.css"
@@ -58,6 +61,7 @@ class TestOverlayIntegrity(unittest.TestCase):
             css_text,
             "config/chrome.css debe conter as regras de browser.xhtml",
         )
+        self.assertIn("#star-button-box", css_text, "config/chrome.css debe ocultar a estrela de marcadores na barra URL")
         self.assertEqual(
             css_text.count("{"),
             css_text.count("}"),
@@ -68,6 +72,7 @@ class TestOverlayIntegrity(unittest.TestCase):
         self.assertIn("__noutroraBootOk", src_cfg, "config/noutrora.cfg debe expor __noutroraBootOk")
         self.assertIn("__NOUTRORA_CHROME_CSS__", src_cfg, "config/noutrora.cfg debe usar o marcador __NOUTRORA_CHROME_CSS__")
         self.assertIn("noutrora-storm-button", src_cfg, "config/noutrora.cfg debe inxectar #noutrora-storm-button")
+        self.assertIn("noutrora-urlbar-switch", src_cfg, "config/noutrora.cfg debe integrar o conmutador na barra URL")
         self.assertIn(':root[noutrora-mode="storm"]', css_text, "config/chrome.css debe definir o tema escuro para Modo Tormenta")
         parent_actor = (CONFIG_DIR / "actors" / "NoutroraHomeBridgeParent.sys.mjs").read_text(encoding="utf-8")
         self.assertIn("Noutrora:OpenStorm", parent_actor, "NoutroraHomeBridgeParent debe xestionar Noutrora:OpenStorm")

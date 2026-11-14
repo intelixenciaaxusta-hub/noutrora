@@ -20,6 +20,10 @@
       --text-muted: #5E7E80;
       --border-color: #D6D3C9;
       --modal-backdrop: rgba(15, 35, 46, 0.62);
+      --calm-icon-bg: #CBDADE;
+      --calm-icon-border: #A3BDC2;
+      --calm-icon-stroke: #1B3644;
+      --calm-icon-accent: #4E7678;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -30,6 +34,10 @@
         --text-main: #FAF9F5;
         --text-muted: #9AB8B9;
         --border-color: rgba(122, 158, 159, 0.38);
+        --calm-icon-bg: rgba(122, 158, 159, 0.28);
+        --calm-icon-border: rgba(122, 158, 159, 0.55);
+        --calm-icon-stroke: #FAF9F5;
+        --calm-icon-accent: #9CC0C1;
       }
     }
 
@@ -40,6 +48,10 @@
       --text-main: #FAF9F5;
       --text-muted: #9AB8B9;
       --border-color: rgba(122, 158, 159, 0.42);
+      --calm-icon-bg: rgba(122, 158, 159, 0.28);
+      --calm-icon-border: rgba(122, 158, 159, 0.55);
+      --calm-icon-stroke: #FAF9F5;
+      --calm-icon-accent: #9CC0C1;
     }
 
     * {
@@ -98,30 +110,71 @@
       background-image: url("data:image/svg+xml;base64,__NOUTRORA_WORDMARK_DARK_BASE64__");
     }
 
-    .mode-switch-btn {
+    .lang-switch-wrap {
+      position: fixed;
+      top: 18px;
+      right: 24px;
+      z-index: 20;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
       border-radius: 999px;
       border: 1.5px solid var(--border-color);
       background-color: var(--card-bg);
-      color: var(--text-main);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+      color: var(--abismo);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    .mode-switch-btn:hover {
+    .lang-switch-wrap:hover,
+    .lang-switch-wrap:focus-within {
       border-color: var(--bruma);
-      transform: translateY(-1px);
     }
 
-    :root[data-noutrora-mode="storm"] .mode-switch-btn {
-      background-color: rgba(217, 130, 43, 0.16);
-      border-color: rgba(244, 184, 96, 0.55);
-      color: #F4B860;
+    .lang-switch-select {
+      appearance: none;
+      border: none;
+      background-color: transparent;
+      color: inherit;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 6px 28px 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .lang-switch-select option {
+      background-color: #FAF9F5;
+      color: #1B3644;
+    }
+
+    .lang-switch-chevron {
+      position: absolute;
+      right: 10px;
+      pointer-events: none;
+      color: var(--bruma);
+    }
+
+    :root[data-noutrora-mode="storm"] .lang-switch-wrap {
+      border-color: var(--bruma);
+      background-color: var(--card-bg);
+      color: #FAF9F5;
+    }
+
+    :root[data-noutrora-mode="storm"] .lang-switch-select option {
+      background-color: #0F232E;
+      color: #FAF9F5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-noutrora-mode="calm"]) .lang-switch-wrap {
+        color: #FAF9F5;
+      }
+      :root:not([data-noutrora-mode="calm"]) .lang-switch-select option {
+        background-color: #0F232E;
+        color: #FAF9F5;
+      }
     }
 
     /* 2. Barra de Búsqueda Atlántica */
@@ -480,26 +533,26 @@
     }
 
     .card-privacy-pill.storm {
-      color: #9A5B13;
-      background-color: rgba(217, 130, 43, 0.12);
-      border-color: rgba(217, 130, 43, 0.35);
+      color: var(--abismo);
+      background-color: rgba(122, 158, 159, 0.22);
+      border-color: var(--bruma);
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-noutrora-mode="calm"]) .card-privacy-pill.storm {
-        color: #F4B860;
-        background-color: rgba(244, 184, 96, 0.14);
-        border-color: rgba(244, 184, 96, 0.35);
+        color: #FAF9F5;
+        background-color: rgba(122, 158, 159, 0.28);
+        border-color: var(--bruma);
       }
     }
 
     :root[data-noutrora-mode="storm"] .card-privacy-pill.storm {
-      color: #F4B860;
-      background-color: rgba(244, 184, 96, 0.16);
-      border-color: rgba(244, 184, 96, 0.45);
+      color: #FAF9F5;
+      background-color: rgba(122, 158, 159, 0.28);
+      border-color: var(--bruma);
     }
 
-    /* 3b. Navegar con calma (Barra inferior compacta estilo atallos) */
+    /* 3b. Navega sen rumbo (Barra inferior compacta estilo atallos) */
     .calm-section {
       width: 100%;
       margin-bottom: 24px;
@@ -552,31 +605,28 @@
       width: 64px;
       height: 64px;
       border-radius: 14px;
-      background-color: var(--card-bg);
-      border: 1.5px solid var(--border-color);
-      box-shadow: 0 3px 10px rgba(27, 54, 68, 0.08);
+      background-color: var(--calm-icon-bg);
+      border: 1.5px solid var(--calm-icon-border);
+      color: var(--calm-icon-stroke);
+      box-shadow: 0 3px 10px rgba(27, 54, 68, 0.06);
       display: flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 8px;
       position: relative;
       overflow: hidden;
-      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
     }
 
     .calm-item:hover .calm-icon-box {
       border-color: var(--bruma);
-      box-shadow: 0 6px 16px rgba(27, 54, 68, 0.14);
+      box-shadow: 0 6px 16px rgba(27, 54, 68, 0.12);
     }
 
-    .calm-icon-box.dark {
-      background-color: var(--horizonte94);
-      border-color: var(--bruma);
-    }
-
+    .calm-icon-box.dark,
     .calm-icon-box.abismo {
-      background-color: var(--abismo);
-      border-color: var(--bruma);
+      background-color: var(--calm-icon-bg);
+      border-color: var(--calm-icon-border);
     }
 
     .calm-title {
@@ -680,8 +730,8 @@
       margin-top: 8px;
       padding: 9px 11px;
       border-radius: 8px;
-      background-color: rgba(217, 130, 43, 0.1);
-      border: 1px solid rgba(217, 130, 43, 0.3);
+      background-color: rgba(122, 158, 159, 0.14);
+      border: 1px solid rgba(122, 158, 159, 0.35);
       font-size: 11.5px;
       line-height: 1.45;
       color: var(--text-main);
@@ -1071,12 +1121,20 @@
 </head>
 <body>
   <main class="container">
-    <!-- Cabecera con el Logotipo Oficial Noutrora -->
+    <!-- Cabecera co despregable de idioma do tradutor arriba á dereita e logotipo Noutrora -->
     <header class="brand-header">
+      <div class="lang-switch-wrap" title="Idioma do tradutor">
+        <select class="lang-switch-select" id="translatorLangSelect" aria-label="Idioma do tradutor">
+          <option value="gl" selected>Galego</option>
+          <option value="eu">Euskera</option>
+          <option value="ca">Catalán</option>
+          <option value="es">Castelán</option>
+        </select>
+        <svg class="lang-switch-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
       <div class="brand-wordmark" role="img" aria-label="Noutrora"></div>
-      <button type="button" class="mode-switch-btn" id="stormModeToggleBtn" data-mode="calm">
-        🧭 Modo Calma · Activar Tormenta ⚡
-      </button>
     </header>
 
     <!-- Buscador o entrada de URL -->
@@ -1101,24 +1159,23 @@
       >
     </form>
 
-    <!-- Cuadrícula 3x2 (Navegar con tormenta: 6 tarxetas persoais configurables) -->
+    <!-- Cuadrícula 3x2 (Os teus atallos: 6 tarxetas persoais configurables) -->
     <div class="section-heading">
-      <span>⚡ Navegar con tormenta</span>
-      <span class="section-heading-sub">Os teus atallos persoais sen restricións</span>
+      <span>Os teus atallos</span>
     </div>
-    <section class="speed-dial-grid" id="dialGrid" aria-label="Navegar con tormenta"></section>
+    <section class="speed-dial-grid" id="dialGrid" aria-label="Os teus atallos"></section>
 
-    <!-- Barra inferior compacta (Navegar con calma: A nosa bitácora cultural) -->
-    <section class="calm-section" aria-label="Navegar con calma">
+    <!-- Barra inferior compacta (Navega sen rumbo: A nosa bitácora cultural) -->
+    <section class="calm-section" aria-label="Navega sen rumbo">
       <div class="section-heading">
-        <span>🧭 Navegar con calma</span>
+        <span>Navega sen rumbo</span>
       </div>
       <div class="calm-dock" id="calmDock"></div>
     </section>
 
     <!-- Rodapé -->
     <footer class="ocean-footer">
-      Motor Gecko · Sen historial nin rastrexo · Inspirado no Atlántico Norte e no espírito libre de 1994 · <button type="button" class="footer-donate-btn" id="donateBtn">Doar a Noutrora</button>
+      Motor Gecko · Sen historial nin rastrexo · Inspirado no Atlántico Norte e no espírito libre de 1994
     </footer>
   </main>
 
@@ -1140,14 +1197,14 @@
           <label class="privacy-option">
             <input type="radio" id="modeCalmRadio" name="privacyLevel" value="calm" checked>
             <span>
-              <span class="privacy-option-title">🧭 Modo Calma (Predeterminado)</span>
+              <span class="privacy-option-title">Modo Calma (Predeterminado)</span>
               <span class="privacy-option-desc">Abre esta ligazón na pestana actual coas extensións e proteccións activas, en fondo claro.</span>
             </span>
           </label>
           <label class="privacy-option">
             <input type="radio" id="modeStormRadio" name="privacyLevel" value="storm">
             <span>
-              <span class="privacy-option-title">⚡ Pestana Tormenta (Firefox estándar)</span>
+              <span class="privacy-option-title">Pestana Tormenta (Firefox estándar)</span>
               <span class="privacy-option-desc">Abre esta páxina en Modo Tormenta con fondo escuro e sen extensións nin bloqueos de Noutrora.</span>
             </span>
           </label>
@@ -1194,7 +1251,7 @@
         Ao igual que a Wikipedia, o proxecto sostense grazas ao tempo e ás achegas voluntarias de quen cre nunha rede libre e en galego.
       </p>
       <div style="background-color: var(--card-empty-bg); border: 1px solid var(--border-color); border-radius: 8px; padding: 14px; font-size: 13px; color: var(--text-muted); margin-bottom: 20px;">
-        🧭 <strong>Compromiso ético:</strong> Cero anuncios agora e sempre. As doazóns comunitarias activaranse nas vindeiras fases do proxecto. Grazas por navegar connosco.
+        <strong>Compromiso ético:</strong> Cero anuncios agora e sempre. As doazóns comunitarias activaranse nas vindeiras fases do proxecto. Grazas por navegar connosco.
       </div>
       <div class="modal-buttons">
         <button type="button" class="btn btn-primary" id="closeDonateBtn">Entendido</button>
@@ -1202,11 +1259,11 @@
     </div>
   </div>
 
-  <!-- Modal Índice completo das 5 categorías de Navegar con calma -->
+  <!-- Modal Índice completo das 5 categorías de Navega sen rumbo -->
   <div class="modal-overlay" id="indexModal">
     <div class="index-box">
       <div class="index-header">
-        <h2 class="modal-title">Índice · Navegar con calma</h2>
+        <h2 class="modal-title">Índice · Navega sen rumbo</h2>
         <span class="index-subtitle" id="indexTotalCount"></span>
       </div>
       <div class="index-body" id="indexModalBody"></div>
@@ -1609,7 +1666,7 @@
       document.getElementById("fichaTitle").textContent = `${item.title} (${item.year || ""})`;
       document.getElementById("fichaSubtitle").textContent = item.creator || "";
       document.getElementById("fichaSummary").textContent = item.summary || "";
-      document.getElementById("fichaCaptainNote").textContent = `🧭 Nota de Bitácora: ${item.captain_note || ""}`;
+      document.getElementById("fichaCaptainNote").textContent = `Nota de Bitácora: ${item.captain_note || ""}`;
 
       const link = document.getElementById("fichaActionLink");
       link.textContent = item.article_title || "Ler análise a fondo ↗";
@@ -1618,7 +1675,7 @@
       link.rel = "noopener noreferrer";
 
       const navGroup = document.getElementById("fichaNavGroup");
-      navGroup.innerHTML = `<button type="button" class="btn btn-secondary" id="randomMovieFichaBtn">🧭 Mudar punto cardinal</button>`;
+      navGroup.innerHTML = `<button type="button" class="btn btn-secondary" id="randomMovieFichaBtn">Mudar punto cardinal</button>`;
       document.getElementById("randomMovieFichaBtn").addEventListener("click", () => {
         let next = Math.floor(Math.random() * list.length);
         if (list.length > 1 && next === currentMovieIndex) next = (next + 1) % list.length;
@@ -1643,7 +1700,7 @@
       document.getElementById("fichaTitle").textContent = item.title;
       document.getElementById("fichaSubtitle").textContent = `${item.author || ""} · ${item.year || ""}`;
       document.getElementById("fichaSummary").textContent = item.summary || "";
-      document.getElementById("fichaCaptainNote").textContent = `📖 Nota de Bitácora: ${item.captain_note || ""}`;
+      document.getElementById("fichaCaptainNote").textContent = `Nota de Bitácora: ${item.captain_note || ""}`;
 
       const link = document.getElementById("fichaActionLink");
       link.textContent = item.article_title || "Explorar recensión e contexto ↗";
@@ -1652,7 +1709,7 @@
       link.rel = "noopener noreferrer";
 
       const navGroup = document.getElementById("fichaNavGroup");
-      navGroup.innerHTML = `<button type="button" class="btn btn-secondary" id="randomBookFichaBtn">🧭 Mudar punto cardinal</button>`;
+      navGroup.innerHTML = `<button type="button" class="btn btn-secondary" id="randomBookFichaBtn">Mudar punto cardinal</button>`;
       document.getElementById("randomBookFichaBtn").addEventListener("click", () => {
         let next = Math.floor(Math.random() * list.length);
         if (list.length > 1 && next === currentBookIndex) next = (next + 1) % list.length;
@@ -1677,10 +1734,10 @@
         `05 · ATRACAR · ESCALA #${port.day_order || currentPortIndex + 1} (${port.region || "Costa Atlántica"})`;
       document.getElementById("fichaTitle").textContent = port.name;
       document.getElementById("fichaSubtitle").textContent =
-        `📍 ${port.locality} (${port.province}) · Coordenadas: ${port.coords || ""}`;
+        `${port.locality} (${port.province}) · Coordenadas: ${port.coords || ""}`;
       document.getElementById("fichaSummary").textContent = port.history || "";
       document.getElementById("fichaCaptainNote").textContent =
-        `⚓ Caderno de Cabotaxe: Cada día Noutrora atraca nun porto distinto seguindo a liña de costa dende a Costa da Morte.`;
+        `Caderno de Cabotaxe: Cada día Noutrora atraca nun porto distinto seguindo a liña de costa dende a Costa da Morte.`;
 
       const link = document.getElementById("fichaActionLink");
       link.textContent = "Coñecer máis sobre este porto en Galipedia ↗";
@@ -1729,16 +1786,24 @@
       } catch (_) {}
     }
 
+    const TRANSLATOR_LANG_KEY = "noutrora_translator_lang";
+    const VALID_TRANSLATOR_LANGS = ["gl", "eu", "ca", "es"];
+
     function setPageModeUI(mode) {
       const normalized = mode === "storm" ? "storm" : "calm";
       document.documentElement.setAttribute("data-noutrora-mode", normalized);
-      const toggleBtn = document.getElementById("stormModeToggleBtn");
-      if (toggleBtn) {
-        toggleBtn.setAttribute("data-mode", normalized);
-        toggleBtn.textContent = normalized === "storm"
-          ? "⚡ Modo Tormenta activo · Volver a Calma 🧭"
-          : "🧭 Modo Calma · Activar Tormenta ⚡";
+    }
+
+    function setTranslatorLangUI(lang) {
+      const normalized = VALID_TRANSLATOR_LANGS.includes(lang) ? lang : "gl";
+      const select = document.getElementById("translatorLangSelect");
+      if (select && select.value !== normalized) {
+        select.value = normalized;
       }
+      try {
+        localStorage.setItem(TRANSLATOR_LANG_KEY, normalized);
+      } catch (_) {}
+      return normalized;
     }
 
     function syncInitialPageMode() {
@@ -1746,22 +1811,29 @@
         window.location.search.includes("mode=storm") ||
         window.location.hash === "#tormenta";
       setPageModeUI(isStormQuery ? "storm" : "calm");
+      try {
+        const storedLang = localStorage.getItem(TRANSLATOR_LANG_KEY);
+        if (storedLang) {
+          setTranslatorLangUI(storedLang);
+        }
+      } catch (_) {}
     }
 
     window.addEventListener("noutrora-sync-mode", (e) => {
       if (e && e.detail && e.detail.mode) {
         setPageModeUI(e.detail.mode);
       }
+      if (e && e.detail && e.detail.translatorLang) {
+        setTranslatorLangUI(e.detail.translatorLang);
+      }
     });
 
-    document.getElementById("stormModeToggleBtn").addEventListener("click", () => {
-      const current = document.documentElement.getAttribute("data-noutrora-mode") || "calm";
-      const next = current === "storm" ? "calm" : "storm";
-      setPageModeUI(next);
+    document.getElementById("translatorLangSelect").addEventListener("change", (e) => {
+      const lang = setTranslatorLangUI(e && e.target ? e.target.value : "gl");
       try {
         window.dispatchEvent(
-          new CustomEvent("noutrora-toggle-mode", {
-            detail: { mode: next },
+          new CustomEvent("noutrora-set-translator-lang", {
+            detail: { lang },
           })
         );
       } catch (_) {}
@@ -1831,7 +1903,7 @@
       const host = extractHost(item.url);
       const initial = (item.title || host || "N").trim().charAt(0).toUpperCase();
       const isStorm = isSlotStorm(item);
-      const pillLabel = isStorm ? "⚡ Tormenta" : "🧭 Calma";
+      const pillLabel = isStorm ? "Tormenta" : "Calma";
 
       filledCard.innerHTML = `
         <span class="card-slot-num">${slotCode}</span>
@@ -1922,10 +1994,10 @@
           addModalTitle: "Engadir destino a «Perder o norte»",
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="12.5" r="8.5" stroke="#FAF9F5" stroke-width="1.8"/>
-              <line x1="12" y1="1.8" x2="12" y2="5.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
-              <polygon points="12,6.2 14,12.5 12,11 10,12.5" fill="#FAF9F5" transform="rotate(24 12 12.5)"/>
-              <polygon points="12,18.8 13.8,12.5 12,14 10.2,12.5" fill="#7A9E9F" transform="rotate(24 12 12.5)"/>
+              <circle cx="12" cy="12.5" r="8.5" stroke="var(--calm-icon-stroke)" stroke-width="1.8"/>
+              <line x1="12" y1="1.8" x2="12" y2="5.5" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              <polygon points="12,6.2 14,12.5 12,11 10,12.5" fill="var(--calm-icon-stroke)" transform="rotate(24 12 12.5)"/>
+              <polygon points="12,18.8 13.8,12.5 12,14 10.2,12.5" fill="var(--calm-icon-accent)" transform="rotate(24 12 12.5)"/>
             </svg>`
         },
         {
@@ -1936,8 +2008,8 @@
           addModalTitle: "Engadir destino a «Terra á vista»",
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <polygon points="12,2.5 14.3,9.2 21.2,9.2 15.6,13.3 17.8,20.1 12,15.9 6.2,20.1 8.4,13.3 2.8,9.2 9.7,9.2" stroke="#FAF9F5" stroke-width="1.7" stroke-linejoin="round"/>
-              <circle cx="12" cy="12" r="2" fill="#7A9E9F"/>
+              <polygon points="12,2.5 14.3,9.2 21.2,9.2 15.6,13.3 17.8,20.1 12,15.9 6.2,20.1 8.4,13.3 2.8,9.2 9.7,9.2" stroke="var(--calm-icon-stroke)" stroke-width="1.7" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="2" fill="var(--calm-icon-accent)"/>
             </svg>`
         },
         {
@@ -1947,8 +2019,8 @@
           boxClass: "abismo",
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#FAF9F5" stroke-width="1.8"/>
-              <polygon points="10,9.5 15.5,12 10,14.5" fill="#7A9E9F"/>
+              <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="var(--calm-icon-stroke)" stroke-width="1.8"/>
+              <polygon points="10,9.5 15.5,12 10,14.5" fill="var(--calm-icon-accent)"/>
             </svg>`
         },
         {
@@ -1958,8 +2030,8 @@
           boxClass: "abismo",
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <path d="M4 5.5C4 4.4 4.9 3.5 6 3.5H11.5V19.5H6C4.9 19.5 4 20.4 4 21.5V5.5Z" stroke="#FAF9F5" stroke-width="1.7" stroke-linejoin="round"/>
-              <path d="M20 5.5C20 4.4 19.1 3.5 18 3.5H12.5V19.5H18C19.1 19.5 20 20.4 20 21.5V5.5Z" stroke="#7A9E9F" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M4 5.5C4 4.4 4.9 3.5 6 3.5H11.5V19.5H6C4.9 19.5 4 20.4 4 21.5V5.5Z" stroke="var(--calm-icon-stroke)" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M20 5.5C20 4.4 19.1 3.5 18 3.5H12.5V19.5H18C19.1 19.5 20 20.4 20 21.5V5.5Z" stroke="var(--calm-icon-accent)" stroke-width="1.7" stroke-linejoin="round"/>
             </svg>`
         },
         {
@@ -1969,10 +2041,10 @@
           boxClass: "abismo",
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="5.5" r="2.2" stroke="#FAF9F5" stroke-width="1.7"/>
-              <line x1="12" y1="7.7" x2="12" y2="19.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
-              <line x1="8" y1="10.5" x2="16" y2="10.5" stroke="#7A9E9F" stroke-width="1.7" stroke-linecap="round"/>
-              <path d="M5.5 14.5C5.5 18 8.4 20.5 12 20.5C15.6 20.5 18.5 18 18.5 14.5" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="5.5" r="2.2" stroke="var(--calm-icon-stroke)" stroke-width="1.7"/>
+              <line x1="12" y1="7.7" x2="12" y2="19.5" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="8" y1="10.5" x2="16" y2="10.5" stroke="var(--calm-icon-accent)" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M5.5 14.5C5.5 18 8.4 20.5 12 20.5C15.6 20.5 18.5 18 18.5 14.5" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
             </svg>`
         }
       ];
@@ -2005,12 +2077,12 @@
           ariaLabel: `06 · Índice: todas as ligazóns das cinco categorías`,
           svgMarkup: `
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-              <circle cx="5.5" cy="7" r="1.3" fill="#7A9E9F"/>
-              <line x1="9.5" y1="7" x2="19.5" y2="7" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
-              <circle cx="5.5" cy="12" r="1.3" fill="#7A9E9F"/>
-              <line x1="9.5" y1="12" x2="19.5" y2="12" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
-              <circle cx="5.5" cy="17" r="1.3" fill="#7A9E9F"/>
-              <line x1="9.5" y1="17" x2="19.5" y2="17" stroke="#FAF9F5" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="5.5" cy="7" r="1.3" fill="var(--calm-icon-accent)"/>
+              <line x1="9.5" y1="7" x2="19.5" y2="7" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="5.5" cy="12" r="1.3" fill="var(--calm-icon-accent)"/>
+              <line x1="9.5" y1="12" x2="19.5" y2="12" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="5.5" cy="17" r="1.3" fill="var(--calm-icon-accent)"/>
+              <line x1="9.5" y1="17" x2="19.5" y2="17" stroke="var(--calm-icon-stroke)" stroke-width="1.8" stroke-linecap="round"/>
             </svg>`,
           onActivate: () => openIndexModal()
         })
@@ -2031,15 +2103,26 @@
 
     // Modal Doar a Noutrora
     function closeDonateModal() {
-      document.getElementById("donateModal").classList.remove("open");
+      const donateModal = document.getElementById("donateModal");
+      if (donateModal) donateModal.classList.remove("open");
     }
-    document.getElementById("donateBtn").addEventListener("click", () => {
-      document.getElementById("donateModal").classList.add("open");
-    });
-    document.getElementById("closeDonateBtn").addEventListener("click", closeDonateModal);
-    document.getElementById("donateModal").addEventListener("click", (e) => {
-      if (e.target.id === "donateModal") closeDonateModal();
-    });
+    const donateBtn = document.getElementById("donateBtn");
+    if (donateBtn) {
+      donateBtn.addEventListener("click", () => {
+        const donateModal = document.getElementById("donateModal");
+        if (donateModal) donateModal.classList.add("open");
+      });
+    }
+    const closeDonateBtn = document.getElementById("closeDonateBtn");
+    if (closeDonateBtn) {
+      closeDonateBtn.addEventListener("click", closeDonateModal);
+    }
+    const donateModalEl = document.getElementById("donateModal");
+    if (donateModalEl) {
+      donateModalEl.addEventListener("click", (e) => {
+        if (e.target.id === "donateModal") closeDonateModal();
+      });
+    }
 
     // Guardar desde el modal de edición
     document.getElementById("editForm").addEventListener("submit", (e) => {

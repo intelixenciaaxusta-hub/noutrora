@@ -212,39 +212,58 @@
     border-right-color: rgba(122, 158, 159, 0.45) !important;
   }
 
-  /* Botón «⚡ Tormenta» na barra superior e distintivo nas pestanas Tormenta */
-  #noutrora-storm-button {
-    -moz-box-align: center;
-    align-items: center !important;
-    border-radius: 10px !important;
-    border: 1.5px solid var(--noutrora-bruma) !important;
-    background-color: rgba(122, 158, 159, 0.14) !important;
-    color: var(--noutrora-abismo) !important;
-    padding: 0 10px !important;
-    margin-inline: 4px !important;
-    font-size: 12px !important;
-    font-weight: 600 !important;
-    cursor: pointer !important;
-  }
-  #noutrora-storm-button > .toolbarbutton-icon {
+  /* Conmutador Calma / Tormenta integrado na barra de enderezos (substitúe a estrela) */
+  #star-button-box,
+  #star-button {
     display: none !important;
   }
-  #noutrora-storm-button > .toolbarbutton-text {
+  #page-action-buttons {
     display: flex !important;
-    padding-inline: 0 !important;
+    align-items: center !important;
   }
-  #noutrora-storm-button:hover {
-    background-color: rgba(122, 158, 159, 0.28) !important;
+  #noutrora-storm-button {
+    appearance: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    gap: 2px !important;
+    padding: 0 !important;
+    margin-inline: 2px 4px !important;
+    border: none !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    color: var(--noutrora-abismo) !important;
+    cursor: pointer !important;
+    user-select: none !important;
   }
-  #noutrora-storm-button[active="true"],
-  :root[noutrora-mode="storm"] #noutrora-storm-button {
-    background-color: #D9822B !important;
-    border-color: #F4B860 !important;
-    color: #0F232E !important;
+  #noutrora-storm-button .noutrora-urlbar-opt {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 22px !important;
+    border-radius: 999px !important;
+    color: var(--noutrora-abismo) !important;
+  }
+  #noutrora-storm-button .noutrora-urlbar-opt:hover {
+    background-color: rgba(122, 158, 159, 0.22) !important;
+  }
+  #noutrora-storm-button[data-mode="calm"] .noutrora-urlbar-opt[data-opt="calm"] {
+    background-color: #CBDADE !important;
+    color: var(--noutrora-abismo) !important;
+  }
+  :root[noutrora-mode="storm"] #noutrora-storm-button .noutrora-urlbar-opt[data-opt="calm"],
+  #noutrora-storm-button[data-mode="storm"] .noutrora-urlbar-opt[data-opt="calm"] {
+    color: #9AB8B9 !important;
+  }
+  :root[noutrora-mode="storm"] #noutrora-storm-button .noutrora-urlbar-opt[data-opt="storm"],
+  #noutrora-storm-button[data-mode="storm"] .noutrora-urlbar-opt[data-opt="storm"] {
+    background-color: var(--noutrora-bruma) !important;
+    color: var(--noutrora-horizonte94) !important;
   }
   .tabbrowser-tab[noutrora-storm="true"] .tab-label::before {
-    content: "⚡ ";
-    color: #D9822B;
+    content: "";
+    color: var(--noutrora-bruma);
   }
 
   /* Sustitución de iconos de interfaz por la colección vectorial de Noutrora (24x24) */
@@ -254,8 +273,8 @@
   #reload-button {
     list-style-image: url("data:image/svg+xml;base64,__ICON_RELOAD_B64__") !important;
   }
-  #star-button {
-    list-style-image: url("data:image/svg+xml;base64,__ICON_BOOKMARK_B64__") !important;
+  :root[noutrora-mode="storm"] #reload-button .toolbarbutton-icon {
+    filter: brightness(0) invert(0.95) !important;
   }
   #downloads-button,
   #downloads-indicator-anchor,

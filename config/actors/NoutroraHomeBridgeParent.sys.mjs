@@ -27,9 +27,9 @@ async function getExtKey(extId, key, defaultVal) {
   return defaultVal;
 }
 
-async function setExtKey(extId, key, value) {
+async function setExtKeys(extId, dataObj) {
   try {
-    await ExtensionStorage.set(extId, { [key]: value });
+    await ExtensionStorage.set(extId, dataObj);
     const jsonFile = await ExtensionStorage.getFile(extId);
     if (jsonFile && typeof jsonFile._save === "function") {
       await jsonFile._save();
@@ -40,6 +40,10 @@ async function setExtKey(extId, key, value) {
   } catch (_) {
     return false;
   }
+}
+
+async function setExtKey(extId, key, value) {
+  return setExtKeys(extId, { [key]: value });
 }
 
 async function updateUblockWhitelist(host, allowAds) {
@@ -84,8 +88,46 @@ async function updateIdcacWhitelist(host, allowCookiesBanner) {
   return setExtKey(extId, "whitelistedDomains", current);
 }
 
+const TWP_EXT_ID = "{036a55b4-5e72-4d05-a06c-cba2dfcc134a}";
+const VALID_TRANSLATOR_LANGS = ["gl", "eu", "ca", "es"];
+const TRANSLATOR_SOURCE_LANGS = [
+  "gl", "es", "en", "pt", "fr", "de", "it", "ca", "eu", "ja", "zh", "ru",
+];
+
+function getSavedTranslatorLang() {
+  try {
+    const raw = Services.prefs.getStringPref("extensions.noutrora.translatorLang", "gl");
+    if (VALID_TRANSLATOR_LANGS.includes(raw)) return raw;
+  } catch (_) {}
+  return "gl";
+}
+
+async function updateTwpTargetLanguage(lang) {
+  const normalized = VALID_TRANSLATOR_LANGS.includes(lang) ? lang : "gl";
+  try {
+    Services.prefs.setStringPref("extensions.noutrora.translatorLang", normalized);
+  } catch (_) {}
+
+  const targetLanguages = [
+    normalized,
+    ...["gl", "es", "en"].filter((l) => l !== normalized),
+  ].slice(0, 3);
+  const alwaysTranslateLangs = TRANSLATOR_SOURCE_LANGS.filter((l) => l !== normalized);
+
+  const ok = await setExtKeys(TWP_EXT_ID, {
+    targetLanguage: normalized,
+    targetLanguageTextTranslation: normalized,
+    targetLanguages,
+    alwaysTranslateLangs,
+  });
+  if (ok) {
+    await reloadExtensionIfActive(TWP_EXT_ID);
+  }
+  return { ok, lang: normalized };
+}
+
 async function updateTwpNeverTranslate(host, allowNoTranslate) {
-  const extId = "{036a55b4-5e72-4d05-a06c-cba2dfcc134a}";
+  const extId = TWP_EXT_ID;
   const currentRaw = await getExtKey(extId, "neverTranslateSites", []);
   const current = Array.isArray(currentRaw) ? currentRaw.slice() : [];
   const hasHost = current.includes(host);
@@ -117,14 +159,15 @@ export class NoutroraHomeBridgeParent extends JSWindowActorParent {
     const payload = message.data || {};
 
     if (message.name === "Noutrora:GetTabMode") {
+      const translatorLang = getSavedTranslatorLang();
       try {
         const browser = this.browsingContext?.top?.embedderElement;
         const win = this.browsingContext?.topChromeWindow || browser?.ownerDocument?.defaultView;
         const tab = win?.gBrowser?.getTabForBrowser(browser);
         const isStorm = Boolean(tab && tab.getAttribute("noutrora-storm") === "true");
-        return { mode: isStorm ? "storm" : "calm" };
+        return { mode: isStorm ? "storm" : "calm", translatorLang };
       } catch (_) {
-        return { mode: "calm" };
+        return { mode: "calm", translatorLang };
       }
     }
 
@@ -176,6 +219,10 @@ export class NoutroraHomeBridgeParent extends JSWindowActorParent {
       } catch (e) {
         return { ok: false, error: String(e) };
       }
+    }
+
+    if (message.name === "Noutrora:SetTranslatorLang") {
+      return updateTwpTargetLanguage(payload.lang);
     }
 
     if (message.name !== "Noutrora:ApplySitePolicy") return null;

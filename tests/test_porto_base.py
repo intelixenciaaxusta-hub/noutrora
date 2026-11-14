@@ -34,8 +34,16 @@ class TestPortoBaseAndCatalog(unittest.TestCase):
     def test_home_html_integrity(self):
         """home.html non debe conter restos rotos nin variables sen interpolar do build."""
         self.assertIn("Porto Base", self.home_text, "home.html debe facer referencia ao Porto Base")
-        self.assertIn("Navegar con tormenta", self.home_text, "Falta a sección central Navegar con tormenta")
-        self.assertIn("Navegar con calma", self.home_text, "Falta a sección inferior Navegar con calma")
+        self.assertIn("Os teus atallos", self.home_text, "Falta a sección central Os teus atallos")
+        self.assertIn("Navega sen rumbo", self.home_text, "Falta a sección inferior Navega sen rumbo")
+        self.assertNotIn("stormModeToggleBtn", self.home_text, "Non debe haber conmutador Calma/Tormenta en home.html")
+        self.assertIn('id="translatorLangSelect"', self.home_text, "Falta o despregable de idioma do tradutor en home.html")
+        for opt_val, opt_label in (("gl", "Galego"), ("eu", "Euskera"), ("ca", "Catalán"), ("es", "Castelán")):
+            self.assertIn(f'value="{opt_val}"', self.home_text, f"Falta a opción {opt_val} no despregable de idioma")
+            self.assertIn(opt_label, self.home_text, f"Falta a etiqueta {opt_label} no despregable de idioma")
+        self.assertIn("noutrora-set-translator-lang", self.home_text, "Falta o evento noutrora-set-translator-lang en home.html")
+        for yellow_hex in ("#D9822B", "#F4B860", "#9A5B13"):
+            self.assertNotIn(yellow_hex, self.home_text, f"Non debe haber cores amarelas/alaranxadas en home.html ({yellow_hex})")
         self.assertIn("STORM_SLOT_COUNT = 6", self.home_text, "A cuadrícula central debe ter 6 espazos")
         self.assertIn('STORM_SLOTS_KEY = "noutrora_fondeadoiro_slots_v2"', self.home_text, "As 6 tarxetas centrais deben comezar baleiras por defecto")
         self.assertIn('name="privacyLevel"', self.home_text, "Falta o selector de nivel de privacidade por tarxeta")
