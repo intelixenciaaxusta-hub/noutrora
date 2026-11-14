@@ -1,60 +1,52 @@
 const { AddonManager } = ChromeUtils.importESModule(
   "resource://gre/modules/AddonManager.sys.mjs"
 );
+const { ExtensionStorage } = ChromeUtils.importESModule(
+  "resource://gre/modules/ExtensionStorage.sys.mjs"
+);
 
-function getProfileStorageFile(extId) {
-  const file = Services.dirsvc.get("ProfD", Ci.nsIFile);
-  file.append("browser-extension-data");
-  file.append(extId);
-  if (!file.exists()) {
-    file.create(Ci.nsIFile.DIRECTORY_TYPE, 0o755);
+function unwrapValue(val) {
+  if (
+    val &&
+    typeof val === "object" &&
+    typeof Cu !== "undefined" &&
+    Cu.getClassName(val, true) === "StructuredCloneHolder"
+  ) {
+    return val.deserialize(globalThis);
   }
-  file.append("storage.js");
-  return file;
+  return val;
 }
 
-function readJsonFile(file) {
-  if (!file.exists()) return {};
+async function getExtKey(extId, key, defaultVal) {
   try {
-    const fstream = Cc["@mozilla.org/network/file-input-stream;1"].createInstance(
-      Ci.nsIFileInputStream
-    );
-    const cstream = Cc["@mozilla.org/intl/converter-input-stream;1"].createInstance(
-      Ci.nsIConverterInputStream
-    );
-    fstream.init(file, -1, 0, 0);
-    cstream.init(fstream, "UTF-8", 0, 0);
-    let data = "";
-    const str = {};
-    while (cstream.readString(0xffffffff, str) !== 0) {
-      data += str.value;
+    const res = await ExtensionStorage.get(extId, [key]);
+    if (res && Object.prototype.hasOwnProperty.call(res, key) && res[key] !== undefined) {
+      return unwrapValue(res[key]);
     }
-    cstream.close();
-    return data.trim() ? JSON.parse(data) : {};
+  } catch (_) {}
+  return defaultVal;
+}
+
+async function setExtKey(extId, key, value) {
+  try {
+    await ExtensionStorage.set(extId, { [key]: value });
+    const jsonFile = await ExtensionStorage.getFile(extId);
+    if (jsonFile && typeof jsonFile._save === "function") {
+      await jsonFile._save();
+    } else if (jsonFile && typeof jsonFile.saveSoon === "function") {
+      jsonFile.saveSoon();
+    }
+    return true;
   } catch (_) {
-    return {};
+    return false;
   }
 }
 
-function writeJsonFile(file, obj) {
-  const foStream = Cc["@mozilla.org/network/file-output-stream;1"].createInstance(
-    Ci.nsIFileOutputStream
-  );
-  foStream.init(file, 0x02 | 0x08 | 0x20, 0o644, 0);
-  const converter = Cc["@mozilla.org/intl/converter-output-stream;1"].createInstance(
-    Ci.nsIConverterOutputStream
-  );
-  converter.init(foStream, "UTF-8");
-  converter.writeString(JSON.stringify(obj));
-  converter.close();
-}
-
-function updateUblockWhitelist(host, allowAds) {
+async function updateUblockWhitelist(host, allowAds) {
   const extId = "uBlock0@raymondhill.net";
-  const file = getProfileStorageFile(extId);
-  const data = readJsonFile(file);
-  const currentRaw = typeof data.netWhitelist === "string" ? data.netWhitelist : "";
-  const lines = currentRaw
+  const currentRaw = await getExtKey(extId, "netWhitelist", "");
+  const rawStr = typeof currentRaw === "string" ? currentRaw : "";
+  const lines = rawStr
     .split(/\r?\n/)
     .map((l) => l.trim())
     .filter(Boolean);
@@ -70,18 +62,13 @@ function updateUblockWhitelist(host, allowAds) {
     return false;
   }
 
-  data.netWhitelist = lines.join("\n");
-  writeJsonFile(file, data);
-  return true;
+  return setExtKey(extId, "netWhitelist", lines.join("\n"));
 }
 
-function updateIdcacWhitelist(host, allowCookiesBanner) {
+async function updateIdcacWhitelist(host, allowCookiesBanner) {
   const extId = "idcac-pub@guus.ninja";
-  const file = getProfileStorageFile(extId);
-  const data = readJsonFile(file);
-  const current = Array.isArray(data.whitelistedDomains)
-    ? data.whitelistedDomains.slice()
-    : [];
+  const currentRaw = await getExtKey(extId, "whitelistedDomains", []);
+  const current = Array.isArray(currentRaw) ? currentRaw.slice() : [];
   const hasHost = current.includes(host);
 
   if (allowCookiesBanner && !hasHost) {
@@ -94,18 +81,13 @@ function updateIdcacWhitelist(host, allowCookiesBanner) {
     return false;
   }
 
-  data.whitelistedDomains = current;
-  writeJsonFile(file, data);
-  return true;
+  return setExtKey(extId, "whitelistedDomains", current);
 }
 
-function updateTwpNeverTranslate(host, allowNoTranslate) {
+async function updateTwpNeverTranslate(host, allowNoTranslate) {
   const extId = "{036a55b4-5e72-4d05-a06c-cba2dfcc134a}";
-  const file = getProfileStorageFile(extId);
-  const data = readJsonFile(file);
-  const current = Array.isArray(data.neverTranslateSites)
-    ? data.neverTranslateSites.slice()
-    : [];
+  const currentRaw = await getExtKey(extId, "neverTranslateSites", []);
+  const current = Array.isArray(currentRaw) ? currentRaw.slice() : [];
   const hasHost = current.includes(host);
 
   if (allowNoTranslate && !hasHost) {
@@ -118,9 +100,7 @@ function updateTwpNeverTranslate(host, allowNoTranslate) {
     return false;
   }
 
-  data.neverTranslateSites = current;
-  writeJsonFile(file, data);
-  return true;
+  return setExtKey(extId, "neverTranslateSites", current);
 }
 
 async function reloadExtensionIfActive(extId) {
@@ -149,15 +129,36 @@ export class NoutroraHomeBridgeParent extends JSWindowActorParent {
     const host = uri.host;
     const principal = Services.scriptSecurityManager.createContentPrincipal(uri, {});
 
-    // 1. Escudo de Firefox (Tracking Protection)
+    // 1. Escudo de Firefox (Tracking Protection) + Cookies + Popups en modo aberto
     if (payload.allowTracking) {
       Services.perms.addFromPrincipal(
         principal,
         "trackingprotection",
         Services.perms.ALLOW_ACTION
       );
+      Services.perms.addFromPrincipal(
+        principal,
+        "cookie",
+        Services.perms.ALLOW_ACTION
+      );
+      Services.perms.addFromPrincipal(
+        principal,
+        "popup",
+        Services.perms.ALLOW_ACTION
+      );
     } else {
       Services.perms.removeFromPrincipal(principal, "trackingprotection");
+      Services.perms.removeFromPrincipal(principal, "popup");
+    }
+
+    if (payload.allowCookiesBanner) {
+      Services.perms.addFromPrincipal(
+        principal,
+        "cookie",
+        Services.perms.ALLOW_ACTION
+      );
+    } else if (!payload.allowTracking) {
+      Services.perms.removeFromPrincipal(principal, "cookie");
     }
 
     // 2. Notificacións do sitio
@@ -171,20 +172,20 @@ export class NoutroraHomeBridgeParent extends JSWindowActorParent {
       Services.perms.removeFromPrincipal(principal, "desktop-notification");
     }
 
-    // 3. uBlock Origin
-    const ublockChanged = updateUblockWhitelist(host, payload.allowAds);
+    // 3. uBlock Origin (vía ExtensionStorage en memoria + disco)
+    const ublockChanged = await updateUblockWhitelist(host, payload.allowAds);
     if (ublockChanged) {
       await reloadExtensionIfActive("uBlock0@raymondhill.net");
     }
 
     // 4. I Still Don't Care About Cookies
-    const idcacChanged = updateIdcacWhitelist(host, payload.allowCookiesBanner);
+    const idcacChanged = await updateIdcacWhitelist(host, payload.allowCookiesBanner);
     if (idcacChanged) {
       await reloadExtensionIfActive("idcac-pub@guus.ninja");
     }
 
     // 5. Translate Web Pages (TWP)
-    const twpChanged = updateTwpNeverTranslate(host, payload.allowNoTranslate);
+    const twpChanged = await updateTwpNeverTranslate(host, payload.allowNoTranslate);
     if (twpChanged) {
       await reloadExtensionIfActive("{036a55b4-5e72-4d05-a06c-cba2dfcc134a}");
     }
@@ -192,4 +193,3 @@ export class NoutroraHomeBridgeParent extends JSWindowActorParent {
     return { ok: true, host };
   }
 }
-

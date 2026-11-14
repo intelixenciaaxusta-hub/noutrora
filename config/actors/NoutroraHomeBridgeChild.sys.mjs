@@ -22,9 +22,13 @@ export class NoutroraHomeBridgeChild extends JSWindowActorChild {
       .then((res) => {
         const win = this.contentWindow;
         if (win) {
+          const cloned =
+            typeof Cu !== "undefined" && Cu.cloneInto
+              ? Cu.cloneInto(res, win)
+              : res;
           win.dispatchEvent(
             new win.CustomEvent("noutrora-site-policy-result", {
-              detail: win.structuredClone ? win.structuredClone(res) : res,
+              detail: cloned,
             })
           );
         }
@@ -32,4 +36,3 @@ export class NoutroraHomeBridgeChild extends JSWindowActorChild {
       .catch(() => {});
   }
 }
-

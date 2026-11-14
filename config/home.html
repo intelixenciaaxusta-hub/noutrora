@@ -1647,6 +1647,10 @@
       filledCard.querySelector(".card-title").textContent = item.title;
       filledCard.querySelector(".card-host").textContent = host;
 
+      filledCard.addEventListener("click", () => {
+        applySitePolicyToBrowser(item.url, policy);
+      });
+
       filledCard.querySelector(".edit-btn").addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
@@ -1909,9 +1913,21 @@
       }
     });
 
+    function syncSavedStormSlotPolicies() {
+      try {
+        const slots = loadStormSlots();
+        for (const item of slots) {
+          if (item && item.url) {
+            applySitePolicyToBrowser(item.url, normalizeSlotPolicy(item));
+          }
+        }
+      } catch (_) {}
+    }
+
     // Inicializar Puerto Base
     initDailyIndices();
     renderGrid();
+    syncSavedStormSlotPolicies();
     syncLiveCatalog();
   </script>
 </body>
