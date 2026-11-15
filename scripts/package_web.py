@@ -28,6 +28,7 @@ INCLUDED_PATHS = [
     "SPEC.md",
     "CATALOGO.md",
     "README.md",
+    "LICENSE",
     "decalogo.md",
     "formadeserepensar.md",
     "run.sh",
@@ -425,10 +426,13 @@ def build_web_package() -> None:
                 rel = full.relative_to(WEB_DIST).as_posix()
                 zf.write(full, arcname=rel)
 
-    deb_kb = deb_path.stat().st_size / 1024
     print("✅ Paquete Web Noutrora v2.0 listo para a súa publicación pública:")
     print(f"   - Carpeta local xerada: dist/noutrora.es/")
-    print(f"   - Instalador nativo Linux (.deb dobre clic): downloads/noutrora_2.0_all.deb ({deb_kb:.1f} KB)")
+    if deb_path.exists():
+        deb_kb = deb_path.stat().st_size / 1024
+        print(f"   - Instalador nativo Linux (.deb dobre clic): downloads/noutrora_2.0_all.deb ({deb_kb:.1f} KB)")
+    else:
+        print("   - Instalador nativo Linux (.deb): omitido (dpkg-deb non dispoñible)")
     print(f"   - Catálogo Cultural Vivo incluído: exploracion.json")
 
 

@@ -154,8 +154,31 @@ async function reloadExtensionIfActive(extId) {
   } catch (_) {}
 }
 
+function isTrustedHomeContext(actor) {
+  try {
+    const docUri = actor?.browsingContext?.currentWindowGlobal?.documentURI;
+    if (!docUri) return false;
+    const actualSpec = docUri.specIgnoringRef.split("?")[0];
+    if (actualSpec === "chrome://noutrora-branding/content/home.html") {
+      return true;
+    }
+    const resProto = Services.io
+      .getProtocolHandler("resource")
+      .QueryInterface(Ci.nsIResProtocolHandler);
+    const resolved = resProto.resolveURI(
+      Services.io.newURI("resource://noutrora-overlay/home.html")
+    );
+    return actualSpec === resolved.split("#")[0].split("?")[0];
+  } catch (_) {
+    return false;
+  }
+}
+
 export class NoutroraHomeBridgeParent extends JSWindowActorParent {
   async receiveMessage(message) {
+    if (!isTrustedHomeContext(this)) {
+      return { ok: false, error: "untrusted_origin" };
+    }
     const payload = message.data || {};
 
     if (message.name === "Noutrora:GetTabMode") {
