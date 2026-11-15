@@ -11,6 +11,7 @@
     "AutofillAddressEnabled": false,
     "AutofillCreditCardEnabled": false,
     "OfferToSaveLogins": false,
+    "PrimaryPassword": true,
     "Homepage": {
       "Locked": false,
       "StartPage": "homepage-locked"

@@ -24,6 +24,13 @@ class TestPoliciesAndPrivacy(unittest.TestCase):
         self.assertTrue(self.policies.get("DisableFirefoxAccounts"), "Firefox Accounts debe estar desactivado")
         self.assertFalse(self.policies.get("OfferToSaveLogins"), "Non debe pedir gardar contrasinais no navegador")
 
+    def test_primary_password_policy_enabled(self):
+        """A política PrimaryPassword debe estar activada para esixir Contrasinal Principal."""
+        self.assertTrue(
+            self.policies.get("PrimaryPassword"),
+            "PrimaryPassword debe estar a true en policies.template.json",
+        )
+
     def test_places_history_disabled_in_cfg(self):
         """A navegación non debe gardar historial (places.history.enabled = false)."""
         self.assertIn(

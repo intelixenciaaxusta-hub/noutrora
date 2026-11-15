@@ -545,3 +545,25 @@
     color: #7A9E9F !important;
   }
 }
+
+/* Diálogo modal do Contrasinal Principal: ancho compacto e texto responsive */
+@-moz-document url("chrome://mozapps/content/preferences/changemp.xhtml") {
+  dialog#changemp {
+    width: 460px !important;
+    max-width: 92vw !important;
+    box-sizing: border-box !important;
+  }
+  dialog#changemp description,
+  dialog#changemp label,
+  dialog#changemp .header {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    max-width: 100% !important;
+  }
+  dialog#changemp moz-input-password,
+  dialog#changemp progress#pwmeter,
+  dialog#changemp .container {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
