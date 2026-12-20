@@ -1,0 +1,12 @@
+TÍTULO: Misofonía: fenomenología, comorbilidad y demografía en una muestra amplia.
+AUTORES: Jager I, de Koning P, Bost T, Denys D, Vulink N.
+REVISTA: PLOS ONE (2020)
+PMCID: PMC7159231 | PMID: 32294104 | DOI: 10.1371/journal.pone.0231390
+LICENCIA: CC BY (Europe PMC Core Record / Resumen estructurado)
+
+RESUMEN:
+Objetivo: Analizar una muestra amplia con datos clínicos detallados de sujetos con misofonía con el fin de determinar la naturaleza psiquiátrica, somática y psicológica de la afección.
+Métodos: Este estudio observacional de 779 sujetos con sospecha de misofonía se llevó a cabo entre enero de 2013 y mayo de 2017 en la consulta externa de los Amsterdam University Medical Centers, sede AMC, Países Bajos. Examinamos los diagnósticos del DSM-IV, los resultados de la exploración somática (cribado general y pruebas auditivas) y 17 cuestionarios psicológicos (p. ej., SCL-90-R, WHOQoL).
+Resultados: El diagnóstico de misofonía se confirmó en 575 de 779 sujetos remitidos (74%). En la muestra de sujetos con misofonía (edad media, 34.17 [DE = 12.22] años; 399 mujeres [69%]), 148 (26%) sujetos presentaban rasgos comórbidos de trastorno de la personalidad obsesivo-compulsiva, 58 (10%) trastornos del estado de ánimo, 31 (5%) trastorno por déficit de atención (con hiperactividad) y 14 (3%) condiciones del espectro autista. El dos por ciento refirió tinnitus y el 1% hiperacusia. En un subgrupo aleatorio de 109 sujetos realizamos una audiometría y encontramos pérdida auditiva unilateral en 3 de ellos (3%). La exploración neurológica clínica y los análisis de sangre adicionales no mostraron anomalías. Las pruebas psicológicas revelaron perfeccionismo (97% CPQ>25) y neuroticismo (estanino 7 en el NEO-PI-R). La calidad de vida estaba gravemente deteriorada y se asoció con la gravedad de la misofonía (rs (184) = -.34 p < .001).
+Limitaciones: Este fue un estudio unicéntrico, lo que conlleva un posible sesgo de selección y de confirmación, dado que se utilizaron los criterios del AMC.
+Conclusiones: Este estudio con 575 sujetos constituye la muestra de misofonía más amplia descrita hasta la fecha. Con base en estos resultados, proponemos un conjunto de criterios revisados útiles para diagnosticar la misofonía como un trastorno psiquiátrico.

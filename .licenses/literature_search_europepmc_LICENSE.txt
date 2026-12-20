@@ -1,0 +1,2 @@
+Notification shown to user on 2026-12-19T22:36:00+01:00:
+Please check the terms of service at https://europepmc.org/ and always check the specific license of any papers retrieved by the literature-search-europepmc skill for any restrictions.

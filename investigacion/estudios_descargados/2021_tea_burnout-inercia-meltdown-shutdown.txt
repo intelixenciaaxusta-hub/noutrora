@@ -1,0 +1,379 @@
+# Lo que desearía que supieras: perspectivas de jóvenes autistas sobre el *burnout*, la inercia, el *meltdown* y el *shutdown*
+
+## Resumen
+
+Introducción: El *burnout*, la inercia, el *meltdown* y el *shutdown* (BIMS) se han identificado como partes importantes de la vida de algunas personas autistas. Este estudio se basa en nuestro trabajo previo, que ofreció descripciones académicas iniciales de estos fenómenos a partir de las perspectivas de adultos autistas. Objetivos: Este estudio tuvo como objetivo explorar el conocimiento y las perspectivas únicas de ocho niños y jóvenes autistas para ampliar y refinar nuestra descripción previa del *burnout*, la inercia y el *meltdown*, incorporando una exploración adicional del *shutdown*. También nos propusimos explorar cómo estos jóvenes afrontan estos fenómenos y qué hacen las personas de su entorno que mejora o empeora la situación, con la esperanza de recabar conocimientos para diseñar mejores apoyos. Métodos: Se realizaron entrevistas individuales a ocho niños y jóvenes, quienes compartieron su experiencia con los BIMS. Para adaptarse a las fortalezas comunicativas individuales de los niños y jóvenes, adoptamos un enfoque flexible en las entrevistas, permitiendo sistemas aumentativos de comunicación y el uso de imágenes visuales como apoyo a las entrevistas verbales, según fuera necesario. Llevamos a cabo un análisis temático reflexivo e inductivo mediante un proceso iterativo de codificación, cotejo, revisión y mapeo de temas. Hallazgos: Nuestro análisis ha identificado que estos jóvenes describen los BIMS como una experiencia multifacética que involucra componentes emocionales, cognitivos y físicos. Además, estas experiencias multifacéticas suelen ser malinterpretadas por los adultos neurotípicos, lo que contribuye a un apoyo inadecuado en el manejo de los BIMS. De las cuatro experiencias, estos jóvenes identificaron los *meltdowns* como las más frecuentes. Conclusión: Al obtener perspectivas de primera mano, hemos identificado hallazgos novedosos sobre los BIMS y desarrollado una comprensión más holística de estos fenómenos. Las descripciones de estos jóvenes sobre las estrategias de apoyo para los BIMS destacan la importancia de la compasión y la colaboración por parte de los adultos de confianza. Este nuevo conocimiento sentará las bases sobre cómo apoyar mejor a los niños y jóvenes autistas. Se requiere más investigación para desarrollar una comprensión de los BIMS, especialmente respecto a cómo los experimentan los niños y jóvenes. Las investigaciones futuras deberían aprovechar las perspectivas y el conocimiento experiencial de los niños y jóvenes autistas para codiseñar herramientas de apoyo para los BIMS.
+
+## Introducción
+
+Las personas autistas que participan en el discurso público en redes sociales destacan el *burnout*, la inercia, el *meltdown* y el *shutdown* (BIMS) como partes importantes de sus vidas (Welch et al., 2020b; Buckle et al., 2021; Higgins et al., 2021). A pesar de la alta frecuencia y la profunda importancia expresadas por las personas autistas (Welch et al., 2020b; Buckle et al., 2021; Higgins et al., 2021), existe muy poca exploración de estos fenómenos en la literatura clínica. La literatura carece especialmente de exploraciones empíricas de estos fenómenos desde las perspectivas de las propias personas autistas. Para algunas excepciones notables, véanse Raymaker et al. (2020), así como Higgins et al. (2021) para exploraciones sobre el *burnout*, Buckle et al. (2021) para un examen de la inercia, y el trabajo de Belek (2018), que explora el *meltdown* y el *shutdown*. A pesar de la solidez de este trabajo inicial, la exploración académica de los BIMS ha sido preliminar y estos constructos aún no están claramente definidos, delimitados ni consensuados. Nuestro propio trabajo sobre los BIMS ha puesto algunos de estos fenómenos en conocimiento de la literatura académica y ofrece apenas una descripción inicial y algo tentativa de ellos, pero deja abierta la necesidad de una exploración más profunda y amplia de las experiencias y la comprensión que tienen las personas autistas sobre los fenómenos BIMS. Asimismo, nuestras búsquedas en la literatura no han arrojado ninguna exploración empírica de estos fenómenos desde las perspectivas de niños y jóvenes. La Tabla 1 muestra una descripción de los fenómenos BIMS según el estado actual de la evidencia.
+
+Definiciones operativas de las manifestaciones del *burnout*, la inercia, el *meltdown* y el *shutdown* (BIMS) según lo descrito por informantes autistas de investigaciones previas.
+
+La falta de estudio formal de estos fenómenos se traduce en una falta de estrategias útiles para apoyar a los niños y jóvenes autistas con experiencias de BIMS. Las dificultades con la autorregulación (que consideramos un elemento importante de los BIMS) se identifican como una barrera principal para el éxito escolar de los niños y jóvenes autistas (Ghanouni et al., 2019). Se necesita un sistema de apoyo o enfoque de intervención que pueda guiar a los niños y jóvenes autistas, así como a los adultos importantes en sus vidas, para manejar eficazmente los BIMS de maneras que preserven la dignidad del joven, atiendan sus necesidades individuales, reconozcan sus fortalezas y se fundamenten en un marco de neurodiversidad (Milton y Moon, 2012; Leadbitter et al., 2021; Pearson y Rose, 2021). También se necesitan nuevos sistemas de apoyo y enfoques de intervención que favorezcan una comunicación respetuosa y la colaboración entre los jóvenes autistas y sus educadores (Brownlow et al., 2021).
+
+Nuestro trabajo previo (Welch et al., 2020b) comenzó a abordar estas inquietudes generando una descripción académica inicial del *burnout*, la inercia y el *meltdown* basada en la perspectiva interna autista (véase la Tabla 1 para descripciones breves). Sin embargo, este trabajo anterior no exploró el *shutdown*. Además, este trabajo se basó en el análisis de entradas de blog y no permitió indagar más en conceptos relevantes de los BIMS, como sí puede lograrse mediante entrevistas. Por último, nuestro trabajo previo no exploró las experiencias de niños y jóvenes autistas, por lo que no se sabe cómo o si los niños experimentan los BIMS, ni si pueden experimentarlos de manera diferente, ni cuál es la mejor forma de apoyarlos.
+
+Emprendimos este estudio para ampliar nuestro trabajo previo, desarrollar nuevo conocimiento sobre si algunos niños y jóvenes autistas experimentan los BIMS y cómo lo hacen, y aprovechar su experiencia, conocimiento y perspectivas para explorar estrategias de manejo de los BIMS, sentando así las bases para diseñar apoyos e intervenciones informados desde la experiencia propia. En este estudio, abordamos las siguientes preguntas:
+
+¿Cómo comprenden y describen estos niños autistas las experiencias de *burnout*, inercia, *meltdown* y *shutdown* (BIMS)?
+
+¿Qué pueden enseñarnos sus experiencias y perspectivas sobre cómo apoyar a los niños y jóvenes autistas que experimentan los BIMS?
+
+## Materiales y métodos
+
+## Contexto del estudio más amplio
+
+Este estudio se enmarca en una investigación multifase más amplia. El estudio mayor se denomina proyecto *Relax Recharge Ready* (RRR) y emplea una metodología de codiseño para comprender mejor los BIMS y generar herramientas de apoyo para los BIMS que han sido diseñadas por y para personas autistas. Tanto este estudio como el estudio más amplio operan dentro de un paradigma constructivista, en el que reconocemos que cada elemento de esta investigación está influido por las experiencias subjetivas y los supuestos que aportamos al trabajo (Annells, 1996). Este artículo informa sobre el análisis de un subconjunto de datos generados dentro del estudio más amplio, específicamente, los datos generados con nuestro grupo de partes interesadas de niños y jóvenes (de 8 a 18 años). El primer autor (Phung) está particularmente interesado en el desarrollo infantil y adolescente y asumió el liderazgo en la realización de un análisis temático de los datos generados con los participantes niños y jóvenes del proyecto RRR.
+
+## Consideraciones éticas
+
+Diversas consideraciones éticas para la investigación se vuelven especialmente críticas para la investigación que involucra a niños (Crane y Broome, 2017). De suma importancia es la consideración de la diferencia de poder entre el investigador (un adulto) y el participante (un niño o joven) (Crane y Broome, 2017). Los niños y jóvenes autistas, en particular, pueden iniciar el proceso de investigación con experiencias previas de desempoderamiento al interactuar con adultos neurotípicos (Lonbay et al., 2021). Con esto en mente, obtuvimos el consentimiento informado tanto de los padres como de los niños o jóvenes antes de cada entrevista. Esto incluyó una conversación explícita sobre las razones por las que un niño o joven podría desear dar por terminada la sesión, así como las formas de indicar su preferencia de hacerlo. También nos preocupaba que un niño o joven pudiera experimentar estrés o malestar durante una entrevista, dado que esta sería una experiencia desconocida con una persona desconocida y centrada en un tema que puede evocar vergüenza y pesar. Al comienzo de cada entrevista se creó un plan para abordar y limitar el posible malestar que pudiera surgir durante la entrevista. Cada entrevista comenzó con preguntas como «¿hay alguna señal a la que pueda estar atento para saber que te estás estresando y podrías necesitar tomarte un descanso?», «si necesitas ayuda, ¿a quién puedes llamar?» y «¿hay algo de lo que te encante hablar que te haga sentir relajado si te sientes un poco estresado?». Este plan proporcionó una guía para que el entrevistador observara señales de que el niño o joven estaba angustiado y supiera qué hacer en ese escenario. Los padres estuvieron presentes mientras se abordaban las preguntas del plan de seguridad, pero no tuvieron que permanecer durante toda la entrevista a menos que el participante lo solicitara. De los ocho participantes, 1 participante solicitó que uno de sus padres estuviera presente durante toda la entrevista. A pesar de los riesgos de involucrar a niños y jóvenes autistas en la investigación, creemos que, en última instancia, es más ético incluirlos en el proceso (con medidas implementadas para minimizar el potencial de daño) que excluirlos de una investigación que tiene el potencial de impactar sus vidas.
+
+Este estudio recibió la aprobación ética a través del Bloorview Research Institute Ethics Review Board y del Health Sciences Research Ethics Board de la University of Toronto.
+
+## Participantes
+
+El subconjunto de participantes infantiles y juveniles incluyó a ocho niños y jóvenes autistas. Se requería que los jóvenes contaran con un diagnóstico formal de autismo, fueran conscientes de su diagnóstico (para evitar daños al informar accidentalmente a un niño o joven sobre su diagnóstico durante el proceso de investigación), tuvieran entre 8 y 18 años de edad (mediana = 14) y pudieran comunicarse en inglés, ya sea de forma verbal o mediante un sistema de comunicación no verbal. Además, se esperaba que los niños y jóvenes fueran capaces de hablar sobre los conceptos BIMS (de forma verbal o por otro medio), según la evaluación de su progenitor. Los datos demográficos se recopilaron mediante un formulario que los padres completaron antes de todas las entrevistas. Según los datos demográficos recopilados, los participantes provenían de familias de nivel socioeconómico medio a alto y de ascendencia caucásica o europea. De los ocho participantes, cinco fueron reportados como de sexo masculino y tres como de sexo femenino. Asimismo, se informó que todos los participantes tenían un diagnóstico adicional: ya sea trastorno por déficit de atención e hiperactividad (TDAH), trastorno de ansiedad y/o una dificultad de aprendizaje no especificada. Ningún participante utilizó métodos alternativos de comunicación. Algunos participantes señalaron que en ese momento estaban tomando medicación y/o recibiendo terapia o intervención. Los participantes fueron reclutados tanto de forma interna como externa a la organización. Contactamos a personas de la base de datos de nuestra organización sobre niños y jóvenes interesados en participar en investigaciones (mediante llamada telefónica a los padres). También enviamos un correo electrónico informativo a través de la lista proporcionada por una entidad comunitaria colaboradora. Además, desde el departamento de relaciones con los medios de nuestra organización se publicó un tuit en el que se describía el estudio y se incluía la información de contacto del investigador principal.
+
+## Posicionalidad de los investigadores
+
+Nuestro equipo de investigación está compuesto por una educadora de la primera infancia y estudiante de terapia ocupacional (Phung), un pediatra del desarrollo e investigador en autismo (Penner), una coinvestigadora autista (Pirlot) y un terapeuta ocupacional y científico de la ocupación (Welch). Nuestras diversas trayectorias influyen en todo lo relativo a este trabajo, desde su concepción hasta su ejecución y la presentación de sus resultados (Annells, 1996). Nuestra inmersión en la ciencia de la ocupación y la terapia ocupacional nos ha hecho especialmente sensibles a los elementos de los relatos de los jóvenes que se relacionan con sus ocupaciones cotidianas, así como a la naturaleza basada en la actividad de las estrategias que los jóvenes mencionan. A pesar de la insistencia en que la terapia ocupacional se opone al «modelo médico» (Townsend y Polatajko, 2013), reconocemos que hemos estado influenciados por marcos médicos. Cabe destacar de manera particular que el investigador principal (Welch) abordó inicialmente los fenómenos BIMS desde una perspectiva de «regulación de la activación» (*arousal regulation*), la cual posteriormente se reveló reduccionista en comparación con las descripciones ofrecidas por los jóvenes en este estudio. Otro miembro del equipo investigador (Penner) proviene del ámbito médico y cuenta con experiencia clínica y de investigación en el diagnóstico del autismo, así como en enfoques multidisciplinarios de conductas complejas. La primera autora (Phung) llevó a cabo el análisis y, por lo tanto, sus perspectivas y su posicionalidad revisten especial importancia. Phung abordó este estudio valorando el bienestar socioemocional en el desarrollo durante la primera infancia, en particular el papel del profesorado para fomentar y nutrir este ámbito. Además, Phung inició este estudio partiendo de la comprensión de que los niños poseen conocimiento y discernimiento sobre el mundo que los rodea. No obstante, la primera autora era consciente de la suposición previa de que los niños autistas podrían no ser capaces de demostrar las mismas habilidades metacognitivas que los niños neurotípicos. A medida que avanzó este estudio, dicha suposición evolucionó hacia una mayor valoración de las formas únicas en que los niños y jóvenes autistas comparten su comprensión y percepción. Por último, otra investigadora (Pirlot) tiene formación en sociología, así como experiencia facilitando un grupo de apoyo para personas autistas cuyas vivencias incluyen los fenómenos BIMS. También es una defensora de los derechos de las personas autistas que utilizó su posición única para orientar la investigación, poniendo especial énfasis en garantizar que los intereses autistas estuvieran representados.
+
+Como equipo, hemos abordado esta investigación con la premisa compartida de que el autismo conlleva perspectivas y fortalezas únicas, y que también puede implicar desafíos individualizados, especialmente frente a factores discapacitantes en el entorno.
+
+## Generación de datos
+
+Las entrevistas fueron realizadas por el autor sénior (Welch). Cada niño o joven completó dos entrevistas de entre 25 y 45 minutos de duración. Nos comprometimos a potenciar al máximo las fortalezas comunicativas únicas de cada niño o joven y adoptamos un enfoque flexible en el proceso de entrevista, tal como sugieren Teachman y Gibson (2013). Las entrevistas se llevaron a cabo a través de Zoom y los jóvenes tuvieron la opción de mantener sus cámaras encendidas o apagadas para aumentar su comodidad durante las entrevistas. En consonancia con los objetivos del estudio, las preguntas de la entrevista se centraron en los fenómenos BIMS, indagando sobre las experiencias de los participantes con cada uno de ellos. En ocasiones se utilizaron imágenes visuales para suscitar detalles y descripciones adicionales, mediante una técnica que había sido probada de manera informal por Welch. Las imágenes visuales se obtuvieron mediante una búsqueda en «Google Imágenes» basada en las preguntas de la entrevista y mostraban a niños y adolescentes en estados de BIMS, según la percepción o interpretación de quien entrevistaba. De los ocho jóvenes, se utilizaron imágenes visuales con tres de ellos. Los participantes identificaron imágenes relevantes que aparecían en la búsqueda y el entrevistador indagó para comprender mejor por qué los participantes seleccionaban dichas imágenes; véase la Tabla 2 para una descripción. Las entrevistas fueron grabadas en audio y transcritas profesionalmente, con la excepción de una entrevista que se transcribió mediante Zoom (subtítulos en directo). Las transcripciones fueron anonimizadas y almacenadas en un servidor seguro.
+
+Descripción del uso de imágenes visuales para apoyar las entrevistas.
+
+## Análisis de datos
+
+Dos miembros del equipo de investigación (Phung y Welch) se reunieron semanalmente para analizar el proceso analítico. Se utilizó un análisis inductivo reflexivo para facilitar una comprensión holística de estas perspectivas desde dentro (*insider perspectives*). Un rasgo distintivo del análisis inductivo es el proceso de generar códigos a partir de las interpretaciones de los datos, en lugar de superponer una lista de códigos generada antes de leer los datos (Braun y Clarke, 2006, 2020). El análisis siguió las directrices señaladas por Braun y Clarke (2006, 2020). En primer lugar, se realizó una lectura abierta de los datos acompañada de la redacción de memorandos analíticos (*analytic memoing*) para documentar las reacciones ante el conjunto de datos (Braun y Clarke, 2006). El proceso de lectura abierta nos permitió mantener una mente receptiva ante nuevas relaciones en los datos. La elaboración de memorandos analíticos (realizada en todas las etapas de la investigación) facilitó la toma de conciencia sobre nuestras suposiciones previas acerca de cómo creíamos comprender los fenómenos BIMS (Braun y Clarke, 2020).
+
+Mediante una segunda lectura de los datos, se generaron los códigos iniciales utilizando Microsoft Word y Excel. Posteriormente, los códigos se organizaron recopilando los extractos de datos relevantes y los temas potenciales (Braun y Clarke, 2006). Se crearon mapas temáticos con el fin de representar visualmente los datos y desarrollar una mejor comprensión de las relaciones entre ellos (Braun y Clarke, 2006).
+
+Los temas iniciales se refinaron en función de dos criterios: homogeneidad interna y homogeneidad externa (Braun y Clarke, 2006). Los temas candidatos se revisaron para asegurar que los extractos recopilados reflejaran patrones coherentes (Braun y Clarke, 2006). Una vez refinados los temas candidatos, se creó una serie de mapas temáticos que fueron refinados sucesivamente. Observamos que los nombres que utilizábamos para los fenómenos BIMS no eran empleados por lo general por los jóvenes, con la excepción de *meltdown*, por lo que renombramos BIMS utilizando el lenguaje de los niños y jóvenes y solo empleamos la terminología BIMS cuando resultó aplicable (véase la Tabla 3 para una traducción de BIMS al lenguaje de los niños y jóvenes). Decidimos deliberadamente presentar los temas en primera persona para mantener la naturaleza humanística de estas narrativas. También observamos que los niños y jóvenes empleaban analogías para describir sus experiencias con BIMS. Este fue un punto clave en el proceso analítico y decidimos integrar las analogías de los jóvenes para ayudar a estructurar nuestro análisis. Asimismo, se revisó nuevamente el conjunto de datos para garantizar que el mapa temático reflejara las narrativas de los jóvenes (Braun y Clarke, 2006). A continuación, se identificaron y definieron los temas finales (véase la Figura 1).
+
+Renombramiento de los fenómenos BIMS utilizando el lenguaje de los niños y jóvenes autistas.
+
+El texto entre comillas representa citas textuales directas de las entrevistas.
+
+## Medidas para garantizar el rigor
+
+Braun y Clarke (2020) proporcionan una lista de verificación de 15 puntos y una herramienta de evaluación que se utilizó para guiar la calidad de este análisis de datos. Nuestro estudio sitúa en primer plano las perspectivas autistas desde dentro. Esto se ha reflejado al adaptar nuestro lenguaje para hacerlo coincidir con el de los participantes, generar códigos de forma espontánea a partir de las narrativas y aplicar el proceso iterativo de elaboración de memorandos analíticos (Braun y Clarke, 2006; Nowell et al., 2017). Esto concuerda con la naturaleza del análisis temático reflexivo, ya que hemos desarrollado significado y aprendizajes a través del conjunto de relatos compartidos en combinación con nuestras posicionalidades únicas (Braun y Clarke, 2020).
+
+Nuestro análisis, representado mediante un mapa temático, ofrece una representación visual de las relaciones que identificamos entre temas, subtemas y códigos (Braun y Clarke, 2020). Revisamos las etapas iniciales de codificación y las notas reflexivas que describían nuestra comprensión temprana de cada tema antes de realizar omisiones. También evaluamos cuidadosamente las relaciones entre los extractos seleccionados y los temas identificados para asegurarnos de que estuvieran vinculados de manera coherente (Braun y Clarke, 2006; Nowell et al., 2017). Los memorandos analíticos resultaron especialmente útiles para hacer seguimiento de la justificación de los códigos y temas identificados (Nowell et al., 2017). Para garantizar la fiabilidad y la confirmabilidad (Nowell et al., 2017), se creó una pista de auditoría en la que se conservaron las grabaciones de audio, las transcripciones literales, la documentación del proceso de codificación y de identificación de temas y subtemas, así como los memorandos y reflexiones analíticas.
+
+## Hallazgos
+
+## Tema general: Lo que desearía que supieras
+
+Durante las entrevistas, los niños/jóvenes autistas compartieron sus experiencias con BIMS, incluido lo que BIMS significa para ellos, cómo experimentan BIMS y las estrategias útiles/poco útiles que han implementado para afrontarlo. Se construyó un tema general: Lo que desearía que supieras. En el caso de estos niños y jóvenes, enfatizaron la importancia de que los adultos escuchen activamente sus relatos para comprender mejor sus experiencias con BIMS. Reconocen que las personas neurotípicas pueden experimentar BIMS hasta cierto punto; sin embargo, en el caso de estos niños/jóvenes autistas, reconocen que lo experimentan de manera diferente. Dentro de este tema general hay dos temas: (1) Siento con todo mi ser y (2) Cómo puedes ayudar cuando “me siento fuera de control”. Estos dos temas se componen a su vez de subtemas que están representados mediante códigos (véase la Figura 1).
+
+## Tema 1: Siento con todo mi ser
+
+Los participantes de este estudio proporcionaron relatos descriptivos de sus experiencias al tener *meltdowns* o “sentirse fuera de control”. Sin embargo, al hablar de *burnout*, inercia y *shutdown*, solo algunos participantes identificaron que los experimentan. Quienes proporcionaron descripciones de *burnout*, inercia y *shutdown* utilizaron descripciones superpuestas y sinónimas al referirse a cada fenómeno. Para mantener la coherencia con los relatos de los niños y jóvenes, el *burnout*, la inercia y el *shutdown* se agruparon utilizando el lenguaje de los participantes: “sentirse agotado” para el *burnout* y “sentirse congelado” para el *shutdown* y la inercia.
+
+Los niños y jóvenes utilizaron analogías para representar sus experiencias de “sentirse fuera de control” y sentirse “agotados y/o congelados”. Estas analogías ponen de manifiesto que los fenómenos mencionados son experiencias multifacéticas que incluyen componentes emocionales, físicos y cognitivos. Estos componentes multifacéticos se representan a través de tres códigos: *en mi cuerpo*, *en mi mente* y *en mi corazón*. Los fragmentos de las entrevistas que describían sensaciones físicas, reacciones corporales o conductas se codificaron como *en mi cuerpo*, y los fragmentos que destacaban el procesamiento cognitivo, los pensamientos o las creencias se codificaron como *en mi mente*. Las respuestas que enfatizaban una experiencia emocional, como sentirse abrumado o impotente, o sentir frustración o vergüenza, se codificaron como *en mi corazón*. En conjunto, estos componentes multifacéticos ilustran cómo estos fenómenos son experiencias que abarcan todo el ser de los niños/jóvenes.
+
+## Subtema 1: A menudo me “siento fuera de control” (*meltdowns*)
+
+Un niño/joven (NJ) presentó la siguiente analogía para “sentirse fuera de control” (*meltdowns*):
+
+“Eres un pasajero en un viaje de destrucción… y es como golpear un montón de cosas.” – NJ 6
+
+En mi cuerpo: Los participantes describen la experiencia física de “sentirse fuera de control” como un conjunto de reacciones corporales intensas que recuerdan a una respuesta fisiológica de lucha o huida. Describen que sus cuerpos experimentan lo siguiente:
+
+“Se me pone la vista borrosa” – NJ 6
+
+“Se me tensan los músculos y empiezo a sentir calor.” – NJ 3
+
+“Se me calientan las mejillas.” – NJ 4
+
+“Se me pone el pelo de punta.” – NJ 4
+
+“Se me encogen los hombros.” – NJ 2
+
+“Sí, empecé a gritar y, como, cosas así, y luego como… sí, estaba como gritando y gritando y gritando mucho.” – NJ 2
+
+“La cara se me pone un poco roja.” – NJ 3
+
+“Respiro rápido.” – NJ 2
+
+“Mi vista está un poco más restringida, como que solo podría ver realmente la habitación en la que estoy y nada más.” – NJ 6
+
+“Como que me agarro la cabeza por el estrés.” – NJ 1
+
+NJ 8: Se siente como si tuviera un poco más de poder.
+
+Entrevistador (E): Oh. ¿Es algo que puedes sentir en tus músculos?
+
+NJ 8: Sí. [ininteligible] te da un subidón de adrenalina.
+
+En mi mente: Los pensamientos que surgen durante estas experiencias físicas ilustran aún más el simbolismo del pasajero en la analogía. Las descripciones cognitivas de los participantes evocan ideas de “sentirse fuera de control”:
+
+“Es como si mi subconsciente siguiera fuera de mi control.” – NJ 1
+
+“… obligándome a mantener la calma.” – NJ 1
+
+“Es como visión de túnel.” – NJ 5
+
+“Realmente no recuerdo muy bien lo que pasa, suele ser un poco borroso.” – NJ 5
+
+“Sentirme fuera de control.” – NJ 5
+
+“Como cuando estoy estresado, como que me detengo y me estreso muchísimo mientras intento no tener un estallido. O de hecho logro mantener la calma” – NJ 1
+
+“Cuando estoy en un *meltdown* no es fácil salir de él y no tengo el control total, como que no estoy pensando con claridad.” – NJ 5
+
+“Un subproducto de mi estrés.” – NJ 1
+
+En mi corazón: Junto con las fuertes reacciones corporales y la “visión de túnel”, los participantes también hicieron hincapié en las emociones intensas asociadas con “sentirse fuera de control”. La aparición de estos componentes refleja una intrusión en sus tareas cotidianas. Señalaron que, a pesar de sus esfuerzos por mantener la compostura, las emociones intensas pueden acumularse y provocar estrés y frustración, así como sentimientos generales de impotencia y una menor motivación para participar en otras actividades. Los participantes afirmaron:
+
+“Lo que pasa cuando intento estar tranquilo es que el estrés simplemente sigue acumulándose; eso es lo que suele pasar con cualquier cosa, siempre que intento contener algún tipo de emoción o lo que sea, simplemente se sigue acumulando; normalmente con el estrés o el enojo es cuando más ocurre, que simplemente sigue aumentando.” – NJ 1
+
+“Es como si no hubiera otros pensamientos más que solo enojo.” – NJ 6
+
+“Sientes una emoción diferente cada vez que termina un *meltdown*, dependiendo de por qué empezó.” – NJ 7
+
+“Ha llegado al punto en que estoy tan desmotivado que ni siquiera puedo hacer las cosas que quiero hacer.” – NJ 1
+
+[Mirando imágenes generadas por Google Imágenes]
+
+E: Hmm, ¿qué tipo de imagen debería buscar?
+
+NJ 7: De enojo.
+
+… Tiene esa cara, tiene esa cara, solo imagina que, como, 10 000 [ininteligible] solo haz que esa cara parezca más enojada.
+
+## Subtema 2: A veces me siento agotado y/o congelado (*burnout*, inercia y *shutdown*)
+
+En mi cuerpo: Al hablar de sus experiencias al sentirse “agotados” y estar en un estado de tipo “congelado”, los participantes describieron manifestaciones físicas similares para cada uno. Un joven presentó la siguiente analogía para sentirse agotado (*burnout*):
+
+“Puedes tener esta masa muy, muy grande y está muy dura y tensa” – NJ 3
+
+La analogía de este participante representa el esfuerzo físico de amasar un trozo de masa tenso y duro. El esfuerzo continuo por amasar la masa provoca finalmente fatiga en nuestros brazos. Al compartir sus experiencias con el *burnout*, los jóvenes describen sensaciones físicas similares a las representadas en esta analogía. Hicieron hincapié en el agotamiento físico cuando se les exige completar tareas a lo largo de su vida cotidiana, como el trabajo escolar. Afirmaron:
+
+“A veces me pasa eso, como cuando vuelvo a casa de la escuela después de haber tenido, como, dos exámenes y un montón de tareas. Simplemente llego a casa y me siento frente a mi computadora durante unos minutos sin saber qué hacer.” – NJ 6
+
+Al sentirse “congelados”, algunos participantes proporcionaron las siguientes analogías que también representan el cansancio físico y un conflicto físico interno que intentan superar. Las analogías se presentan, respectivamente:
+
+“Se siente como si mi manta pesara 500 libras y me estuviera aplastando.” – NJ 6
+
+“… una computadora vieja y lenta que intenta ejecutar Google Chrome… simplemente consume mucha memoria RAM.” – NJ 1
+
+Los participantes utilizan una “computadora vieja” y una “manta pesada” para representar una combinación de sensaciones: disminución de la energía física, retraso, lentitud y estar físicamente atascado. Específicamente en el caso de los *shutdowns*, un joven identificó que su cansancio físico puede ocurrir cuando se siente sobrecargado por los estímulos ambientales:
+
+“Simplemente sentirme drenado, como si no tuviera energía para levantarme.” – NJ 5
+
+“Perezoso. Cansado. Tal vez incluso un poco de agotamiento. En todo mi cuerpo. Me siento débil, no… como si mi cuerpo estuviera pesado.” – NJ 5
+
+“Algo de lo que es difícil salir.” – NJ 2
+
+“Estás congelado y realmente no puedes llegar a esa cosa.” – NJ 3
+
+“sí, sobrecarga sensorial, o sea, no pasa tan seguido, pero con el TEA definitivamente sí pasa.” – NJ 8
+
+En mi mente: Los participantes describieron la aparición de dificultad cognitiva al intentar superar sus manifestaciones físicas de “agotamiento” y “congelamiento” mientras equilibran diversas responsabilidades. Estas experiencias cognitivas pueden ocurrir al tener que decidir entre varias opciones, específicamente al completar el trabajo escolar (p. ej., elegir entre tomarse un descanso o perseverar con la tarea). Destacan esta experiencia cognitiva como estresante y difícil de superar, afirmando que:
+
+“Es más como un bloqueo del artista o un bloqueo del escritor cuando me pasa” – NJ 6
+
+“Creo que debería poder hacer esto por mi cuenta, realmente no quiero pedir ayuda, pero sigo atascado y no sé cómo hacerlo. Sería genial si pidiera ayuda, pero realmente no quiero pedir ayuda. Es así de difícil.” – NJ 3
+
+“Lo que me pasa es que si hay muchas cosas pasando, como mi familia discutiendo y yo tengo que terminar mi trabajo, se vuelve muy difícil y necesito un descanso, pero también siento que tengo que hacer el trabajo.” – NJ 3
+
+“Se siente como si mi mente estuviera luchando para hacer cualquier cosa.” – NJ 1
+
+“El *shutdown* es simplemente, como, normalmente por el estrés, me quedo completamente congelado, realmente no puedo hablar, tartamudeo, literalmente me congelo. Me siento o algo así, hago ruidos raros que básicamente son solo el sonido de mi mente esforzándose al máximo para funcionar.” – NJ 1
+
+Específicamente en el caso de la inercia, un participante identificó una sutil diferencia respecto al *burnout* y al *shutdown*. Este participante describió la inercia como una dificultad para iniciar tareas que da lugar a problemas de productividad. Afirmó:
+
+“Tener problemas para empezar con algo.” – NJ 8
+
+“Problemas para poner la bola a rodar, para ponerse realmente a trabajar en algo.” – NJ 8
+
+En mi corazón: Al hablar del “agotamiento”, los participantes identificaron sentir alivio cuando el “agotamiento” pasa. Un joven relata:
+
+“Me siento bien cuando ya está hecho, pero mientras está pasando me estreso un poco porque va demasiado rápido para mí. Cuando mencionaste ese punto, para mí, creo que es como escalar muros y si hago uno, y si termino uno, que es muy, muy alto, estoy feliz, pero también me da un poco de miedo el siguiente que quieran que haga.” – CY 3
+
+Al hablar de “sentirse paralizado”, sus relatos también pusieron de relieve una relación entre sus experiencias emocionales y los componentes físicos/cognitivos. Los participantes señalaron que se sentían frustrados porque reconocían su responsabilidad de cumplir con las demandas de las tareas, pero eran incapaces de hacerlo. Un participante describe su experiencia al tener que completar un ensayo de 3 páginas:
+
+“Y entonces he estado intentando, como, simplemente pasarlo a una página, ¿sabes? Mi madre me está ayudando a escribir, como, un [inaudible], pero actualmente todavía me siento como [inaudible] pienso: vale, pero ya tengo todas las ideas, ¿por qué no puedo simplemente entregar esto?, o sea, ¿por qué ahora tengo que ponerlo todo en un ensayo de 3 páginas?, esto va a ser un suplicio, ¿no?” – CY 8
+
+Otro participante también utilizó una analogía para representar dos sentimientos y el dilema cognitivo que experimenta cuando “se siente paralizado”. Cabe destacar que esta cita también demuestra que estos fenómenos pueden evocar un espectro de experiencias (p. ej., “sentirse paralizado” puede evocar tanto una experiencia emocional como cognitiva) en lugar de producirse cada una de forma aislada. Este joven relata esa sensación en la escuela:
+
+“Ajá. Yo… esto… esto siempre, por lo general simplemente me pasa cuando me enojo, o me pongo muy mal, o como… pa… como que tengo esas dos emociones en la escuela y es… y, como que un amigo hizo algo que realmente no me gustó, y es como que quiero decirle esas cosas, pero era… era algo así como un tira y afloja: un lado quería, como, dar pisotones y decirles cosas feas; y luego el otro lado no sabía qué, y luego el otro lado no quería porque, pues, son mis amigos y debería ser amable con mis amigos, y a veces cuando pasa eso del tira y afloja, me quedo atascado. Y no sé qué hacer, y quiero hacer al… y quiero gritarle cosas feas a un amigo, pero siento que no puedo.” – CY 3
+
+## Tema 2: Cómo puedes ayudar cuando me “siento fuera de control”
+
+De los cuatro fenómenos BIMS, los participantes identificaron explícitamente los *meltdowns* como los más prominentes en sus vidas. Esto puede reflejar sus entornos sociales (p. ej., es un tema que suele debatirse entre adultos), su carácter intrusivo en la vida diaria, el desarrollo de un vocabulario que permite un análisis más rico de los *meltdowns*, o un posible componente evolutivo/madurativo. Al hablar de los *meltdowns*, destacaron tres ideas principales: conocer las cosas que pueden hacerme “sentir fuera de control”, aprender mis estrategias para ayudarme a recuperar el “control” y comprender las cosas que pueden hacerme sentir peor.
+
+## Subtema 1: Conocer las cosas que pueden hacerme “sentir fuera de control”
+
+Sentirse agotado (*burnout*) o estresado: Cuando se les preguntó sobre sus experiencias con los *meltdowns*, los participantes compartieron situaciones que desembocaron en un *meltdown*. Sus descripciones pusieron de relieve que una acumulación de *burnout* y estrés, y el sentirse exhausto por una sobrecarga de demandas de tareas, puede llevar a experimentar un *meltdown*. Esto indica que estos participantes pueden experimentar *burnout* y *meltdowns* de forma simultánea. Estos participantes relatan:
+
+“Estaba todo… un poco enojado, al principio, pero estaba un poco… muy cansado, pero luego, cuando regresaron a la escuela, el asistente educativo (EA) me estaba molestando constantemente: ‘haz la tarea, haz la tarea, haz esto, haz esta tarea…’. No recuerdo qué era, pero era una tarea bastante difícil. ‘Haz la tarea, haz la tarea, haz la tarea’. Yo estaba como: ‘No, estoy extrema… no me queda nada de energía, o sea, y no era como cuando normalmente digo que me canso solo para como [inaudible] como solo para, como… como normalmente cuando digo que estoy cansado estoy, como, un poquito cansado, pero esto… como, simplemente [inaudible] no, por una vez estaba genuinamente demasiado cansado para hacer cualquier tarea, como que mi cerebro simplemente se estaba… quedando dormido’. Yo estaba como: ‘por favor no, estoy extremadamente cansado, o sea, ni siquiera estoy bromeando’. Y él decía: ‘no, no, no, vas a hacer la tarea’, y yo como: ‘No, estoy cansado’. Y me estaba poniendo más agitado.” – CY 1
+
+[Mirando imágenes generadas por Google Images] “Hizo demasiado… hizo demasiado trabajo y luego tenía que hacer más.” – CY 4
+
+“Como si un montón de cosas menores para las que no estoy de humor simplemente siguieran acumulándose.” – CY 8
+
+Cambio inesperado de planes: Además, algunos participantes describen que un cambio inesperado en sus planes, como planear jugar a un juego específico durante el recreo pero de repente no poder hacerlo, también puede provocar un *meltdown*:
+
+“En realidad, por lo general es más porque algo, como que se sale realmente de tu plan, o sea, no es que no consigas lo que quieres, sino que, si dices que quieres jugar con una pelota durante el recreo o algo así, y entonces otra persona toma la pelota una hora antes del recreo, eso es simplemente grosero, incluso si le dijiste específicamente que quieres jugar con ella.” – CY 6
+
+Sobreestimulación: Por último, los participantes señalaron que la sobreestimulación (sensorial/social/cognitiva) puede hacer que se sientan fuera de control:
+
+“Esa es la mejor manera en que puedo describirlo. Sí, fue [inaudible] divertido, y por supuesto me estresé porque había mucha estimulación.” – CY 1
+
+“Pero para mí es simplemente, como, muy agudo, como cuando alguien está raspando un tenedor y un cuchillo juntos o algo así.” – CY 6
+
+## Subtema 2: Aprender mis estrategias para ayudarme a recuperar el “control”
+
+Los jóvenes describieron estrategias que los adultos les aconsejaron probar para ayudarles cuando pierden el control (véase la Tabla 4 para un resumen de las estrategias). Sin embargo, este participante afirma que a veces estos métodos generales no son tan útiles como pensamos:
+
+“Bueno, algo que me dice todo adulto con el que he hablado sobre este tipo de cosas es: simplemente aléjate. Excepto que no es un consejo muy útil porque a veces no es posible alejarse; a veces estás en clase y no puedes marcharte, estás atrapado allí el resto del día.” – CY 6
+
+Resumen de estrategias para los *meltdowns*.
+
+Actividades divertidas: En contraste, los participantes identificaron estrategias que han utilizado y que realmente les han resultado útiles para recuperar el control de sus pensamientos, reacciones físicas y emociones. Durante el análisis del plan de seguridad de cada participante, algunos señalaron que hablar sobre sus intereses (p. ej., los perros, la ciencia y el espacio) les ayudaba a calmarse. Además, muchos de los participantes identificaron que realizar actividades divertidas también era una estrategia útil. Un participante señaló que hacer actividades divertidas, como jugar al fútbol, le ha permitido afrontar de manera saludable las emociones intensas:
+
+“Jugar con Play-Doh” – CY 3
+
+“Hacer una actividad divertida al aire libre” – CY 3
+
+“Dos cosas que me ayudan son (1) hacerme una bolita y (2) escuchar pódcasts nuevos o canciones que me gustan con los auriculares” – CY 3
+
+“En tercer grado sin duda sería, ese era sin duda un niño agresivo. Antes, pero luego empecé a hacer karate en realidad” – CY 8
+
+“Cuando me frustro, por lo general quiero patear cosas y lanzar cosas, pero también sé que no es una buena idea… bueno, he estado pensando en una forma de no lastimar a nadie, pues es patear un balón de fútbol porque es divertido y normalmente compito contra una pared y puedes patearlo muy, muy fuerte, o sea, puedes patearlo con toda tu rabia y podría ser… podría ser útil a veces.” – CY 3
+
+Interacciones positivas/de apoyo: A partir de las descripciones de los participantes, se identificó otro tipo de estrategia: las interacciones positivas/de apoyo con familiares, amigos y mascotas. Destacan que hablar sobre sus pensamientos y emociones durante un *meltdown* puede ser útil para calmarse:
+
+“Sí. Bueno, creo que una estrategia, la primera estrategia que yo… que creo que puedo hacer, si es con mis primos, mi hermana y mi mamá me han estado diciendo que si te pones mal, habla, y si yo no estoy disponible, puedes hablar con tu hermana, y luego si de repente quedo disponible, tu hermana puede hablar conmigo.” – CY 3
+
+“Vali es la solución a todos mis problemas. Bueno, sí, en cierto modo está pensada para eso, está entrenada para eso, es una perra de servicio.” – CY 1
+
+Algunos de los participantes también enfatizaron la importancia de escuchar lo que tienen que decir durante un *meltdown*:
+
+E: Así que, obviamente, lo que la gente dice cuando alguien está en un *meltdown* es importante, entonces, ¿qué sería algo bueno para decir?
+
+CY 1: Algo bueno para decir sería nada, y dejarme hablar.
+
+“Me gustaba hablar de juegos” – CY 3
+
+También señalaron que, en ocasiones, el contacto físico de sus seres queridos les proporciona una sensación de consuelo y tranquilidad:
+
+“Darme un abrazo” – CY 3
+
+“Jugar con mi perro” – CY 6
+
+“A menudo acurrucarme con mi mamá y acurrucarme con Wedgie suele ayudar” – CY 5
+
+En lugar de recibir consuelo físico, otros participantes mencionaron tomar una “pausa corporal” o retirarse del entorno social/físico actual, lo que les daba tiempo y espacio para calmarse:
+
+“Salir corriendo… correr debajo de mi cama.” – CY 3
+
+“Siento que lo que me resulta útil es simplemente estar solo.” – CY 1
+
+Estrategias que he aprendido: El tercer tipo de estrategia que comentaron los jóvenes fue la internalización y adaptación de estrategias formales enseñadas por adultos. Por ejemplo, un participante mencionó el uso de un iPad para ayudar a gestionar su conducta:
+
+“Porque lo uso tanto que pensé que probablemente debería intentar configurar todos mis temporizadores en mi iPad porque realmente le presto atención, porque es como la… una de las pocas cosas a las que realmente prestaré atención de manera constante” – CY 1
+
+Otros participantes hablaron de técnicas de respiración, relatando estrategias útiles de atención plena (*mindfulness*) que habían aprendido previamente.
+
+“Como respirar profundamente” – CY 2
+
+“A veces simplemente me siento ahí, cierro los ojos y cuento hasta 100, y luego… y luego los vuelvo a abrir” – CY 6
+
+Por último, los participantes señalaron el uso de la imaginación para pensar en cosas felices o el empleo de técnicas de distracción como la visualización:
+
+“Como que te imaginas en tu lugar feliz, pero, o sea, imagina que te pones un visor de realidad virtual y estás, como, en cualquier lugar donde quieras estar”. – CY 6
+
+“Imaginar un gato o un perro simplemente, como, dando vueltas cerca de ti y simplemente, como, rozándose contigo a veces te hace sentir más tranquilo porque sientes que hay alguien ahí contigo como protegiéndote de alguna manera” – CY 6
+
+“Algo que solía hacer, y no… probablemente sea muy poco común, pero podría estar en tu lista de estrategias, era esto que hacía donde imaginaba que hay, como, un tipo en una motocicleta o que estaba corriendo o algo así, y todos los pequeños salientes de la pared por los que podía… y, como, las líneas por las que podía correr. Así que le armé todo un circuito en distintas habitaciones”. – CY 6
+
+## Subtema 3: Comprender las cosas que pueden hacerme sentir peor
+
+Los participantes aportaron respuestas reveladoras sobre conductas e interacciones que han exacerbado la sensación de estar fuera de control, magnificando el estrés de su experiencia. Destacaron el impacto de la comunicación, específicamente el tipo de lenguaje y el tono empleados al hablar con un niño que ya se siente abrumado y alterado:
+
+“No sé por qué, pero esta asistente educativa se pone [inaudible], pero me estaba diciendo que hiciera mi trabajo, y yo estaba como: no, de verdad estoy en *burnout*, cansado, no puedo. Y entonces… estoy… como que no tengo el recuerdo completo, pero sé que, como, de verdad me insultó, como, diciéndome cosas como ‘estás actuando como un niño pequeño, estás actuando como…’, como que dijo eso una y otra vez. Como si estuviera intentando provocarme o algo así. Y simplemente perdí el control”. – CY 1
+
+“Como, si alg… si estoy muy… si estoy muy, muy alterado y no es una persona como mi mamá, yo… y si solo están diciendo, como, ‘para’, eso normalmente… realmente no ayuda. Y si lo dicen en, como, un tono de voz algo cruel, eso lo empeora aún más, y así añades, y como que añades tristeza al cubo de emociones negativas que estoy sintiendo en ese momento”. – CY 3
+
+Los participantes han identificado el valor del apoyo social de docentes, directores, familiares y amigos, y además asocian sentimientos de bochorno y vergüenza cuando se les aísla o cuando se evacua un espacio durante un *meltdown*. Desearían que los docentes y otros adultos de apoyo supieran cómo apoyarlos durante un *meltdown*:
+
+“Se sintió bastante vergonzoso porque, como, yo era la razón por la que la clase no podía aprender, y… eso es prácticamente todo lo que realmente sentí”. – CY 6
+
+“Para mí es simplemente que odio estar solo. Como… sé que están justo afuera de la puerta, porque literalmente me están bloqueando adentro”. – CY 5
+
+“… estaba teniendo un *meltdown* en la escuela, y… y el docente simplemente hizo que la clase saliera del aula y eso fue todo, no hizo nada más. Llamaron al director y luego el director vino y… y luego el director me calmó; el docente simplemente sacó a la clase del aula y luego llamó al director” – CY 6
+
+“Sí. Por eso me molesta un poco cuando el docente simplemente llama al director, porque en realidad ahora tengo una relación bastante buena con el director debido a que me han enviado a la dirección más veces de las que puedo contar”. – CY 6
+
+## Discusión
+
+Este estudio ofrece una nueva comprensión del BIMS tal como lo experimentan algunos niños y jóvenes. Los hallazgos de este estudio respaldan trabajos previos (Belek, 2018; Raymaker et al., 2020; Welch et al., 2020a; Buckle et al., 2021) que señalan que el BIMS es una parte importante de la vida de muchas personas autistas. Las descripciones ofrecidas por estos niños coinciden en muchos aspectos y difieren en algunos otros de las descripciones proporcionadas por adultos autistas que han nutrido la literatura anterior.
+
+Raymaker et al. (2020) utilizaron entrevistas, así como fuentes de internet, para describir el *burnout* desde las perspectivas de adultos autistas. Al igual que los informantes del estudio de Raymaker, los niños y jóvenes describieron el *burnout* en términos de cansancio crónico, disminución de habilidades y menor tolerancia a la estimulación. De manera similar, los jóvenes de nuestro estudio vincularon las experiencias de *burnout* con demandas elevadas y sostenidas. Resulta interesante que los informantes del estudio de Raymaker también vincularan el *burnout* con los efectos desgastantes del *masking*, mientras que los niños y jóvenes de este estudio no hablaron explícitamente del *masking* (aunque, cabe reconocer, no hubo preguntas en la entrevista relativas al *masking*).
+
+Nuestros hallazgos coinciden con el análisis de la inercia realizado por Buckle et al. (2021), que exploró la experiencia de 32 adultos autistas. En concreto, ambos estudios generaron descripciones de la inercia que abarcaron factores físicos, emocionales y cognitivos. Esta es una consideración importante para futuros trabajos orientados a abordar la inercia, ya que señala la necesidad de evitar simplificar en exceso o reducir la inercia a un problema explicado únicamente por las habilidades motoras, el funcionamiento ejecutivo o las circunstancias emocionales. Por el contrario, estos estudios llaman a adoptar enfoques holísticos y multifacéticos para comprender y brindar apoyo frente a la inercia.
+
+Belek (2018) exploró las experiencias corporizadas del autismo que abordaban tanto el *meltdown* como el *shutdown*. La descripción del *shutdown* de Belek enfatiza desencadenantes como la sobrecarga sensorial y experiencias internas de miedo y parálisis que coinciden con las descripciones de estos niños y jóvenes. La descripción del *meltdown* de Belek también guarda similitud con las ofrecidas por estos niños y jóvenes, en cuanto a que implican “sentirse fuera de control” y pueden resultar aterradores. Mientras que uno de nuestros participantes describió un *meltdown* como ser “un pasajero en un viaje de destrucción”, uno de los informantes de Belek describió el *meltdown* como “el accidente de un avión a reacción” (37). Los niños y jóvenes de nuestro estudio pusieron mucho más énfasis en el *meltdown* que en el *shutdown* como factores disruptivos en sus vidas, mientras que esta ponderación no se observa en los relatos de adultos (Belek, 2018; Welch et al., 2020a). Se requiere mayor investigación para determinar si esto representa un efecto madurativo mediante el cual las personas autistas aprenden a manejar o evitar los *meltdowns*, ya sea mediante estrategias alternativas o sustituyendo el *meltdown* por el *shutdown*, dado que los *shutdowns* suelen tener consecuencias negativas menores o más leves en comparación con los *meltdowns*. Como afirma un participante en el estudio de Belek: “Normalmente entro en modo *shutdown* en blanco para controlar mi *meltdown*” (36).
+
+En comparación con las descripciones de nuestro trabajo previo (Welch et al., 2020a), basado en perspectivas de adultos, las descripciones de los fenómenos del BIMS proporcionadas por estos niños y jóvenes utilizan una terminología diferente y están delimitadas con menor claridad, con algunas descripciones similares entre fenómenos (p. ej., las manifestaciones físicas del *burnout*, la inercia y el *shutdown*). Los niños también describieron una naturaleza a veces cíclica de los fenómenos del BIMS, con solapamiento parcial; por ejemplo, el *burnout* que conduce a un *meltdown* o tener un *meltdown* justo al comienzo de un *burnout*. Como se señaló anteriormente, las diferencias entre las descripciones de niños y jóvenes en comparación con las de adultos pueden representar diferencias del desarrollo o madurativas en la forma en que se experimenta o se expresa el BIMS. También es posible que los niños y jóvenes de nuestro estudio hayan tenido menos exposición a los conceptos de *burnout*, inercia y *shutdown* (aunque todos estaban familiarizados con el *meltdown*) en comparación con los adultos y, por lo tanto, posean conceptualizaciones y vocabulario menos desarrollados para estos fenómenos. La familiaridad de los niños y jóvenes con la terminología del *meltdown* puede reflejar que es un término que suele aplicarse con frecuencia a niños neurotípicos, mientras que *burnout*, inercia y *shutdown* son términos que provienen de la comunidad autista (Welch et al., 2020b).
+
+## Implicaciones para la práctica
+
+Las descripciones de estos niños y jóvenes ilustran que experimentan el BIMS de maneras físicas, cognitivas y emocionales. Sus descripciones integrales de la persona contrastan con las teorizaciones más reduccionistas sobre la desregulación y las respuestas conductuales que suelen observarse en la literatura actual y en los enfoques clínicos. Los enfoques clínicos actuales tienden a centrarse de manera aislada en la función ejecutiva, la fisiología o las respuestas conductuales (Hess et al., 2008). Enfoques como el entrenamiento en integración auditiva, la integración sensorial y la modificación cognitivo-conductual buscan cambiar los rasgos intrínsecos de los niños autistas para que se adapten mejor a sus entornos (Hess et al., 2008). En cambio, las descripciones de los niños y jóvenes de nuestro estudio respaldan la sugerencia de Leadbitter et al. (2021) de que un elemento crucial para hacer avanzar la investigación sobre el autismo y la práctica clínica es comprender las experiencias autistas como una forma de ser compleja y dinámica.
+
+Las variaciones entre las descripciones de estos niños y jóvenes ponen de relieve la manera altamente individual en que las personas autistas experimentan las cosas y responden a ellas, y nos alertan sobre los peligros de adoptar el BIMS como una forma reduccionista o esencialista de explicar la experiencia autista. En lugar de promover un modelo reduccionista, esperamos que los lectores utilicen estas descripciones del BIMS para ampliar su forma de pensar respecto a lo que los niños y jóvenes autistas experimentan en la vida diaria, y que aborden las manifestaciones externas del BIMS —que en ocasiones se interpretan como pereza, conducta de resistencia o evitación, y agresión— con curiosidad, compasión y espíritu de colaboración.
+
+Aunque nuestro estudio destacó una serie de estrategias que resultan útiles durante las experiencias de «pérdida de control» (p. ej., un *meltdown*), es importante recordar que estas estrategias son altamente individualizadas. Algunos de los jóvenes de nuestro estudio compartieron que prefieren el contacto físico de sus seres queridos durante las experiencias de «pérdida de control», ya que les proporciona seguridad y consuelo. Sin embargo, otros jóvenes señalaron que prefieren que se les deje solos, lo que les alivia de exigencias como mantener el contacto visual y sostener una conversación (lo cual empeora el *meltdown* y el *shutdown*). Iemmi et al. (2017) enfatizan que, debido a la presentación variable del autismo, es necesario que las estrategias individualizadas se diferencien en función de una variedad de factores, entre ellos las preferencias individuales, la edad, el género y el hecho de tener múltiples diagnósticos. Tomarse el tiempo para considerar estos factores y consultar con los niños y jóvenes autistas sobre los enfoques que les resultan útiles facilitará un apoyo individualizado y de calidad que se ajuste mejor a las necesidades de cada persona (National Autistic Taskforce, 2019). Por último, muchas de las estrategias compartidas por los participantes no son exclusivas de los niños y jóvenes autistas. Estas estrategias también podrían ser útiles para sus pares no autistas y podrían encajar bien en un enfoque de diseño universal dentro de las aulas.
+
+Las perspectivas reflexivas y prácticas que ofrecen estas descripciones subrayan cómo los jóvenes autistas son los verdaderos expertos en sus propias experiencias. Algunas de las estrategias destacadas por los jóvenes, como la respiración profunda y el uso de estrategias cognitivas (p. ej., la visualización), coinciden con los enfoques clínicos convencionales (Robert et al., 2013). Algunas de las estrategias que han encontrado útiles, como las interacciones de apoyo y la participación en actividades divertidas, se sitúan fuera de los enfoques clínicos convencionales. Esto es similar a los hallazgos de Pavlopoulou (2020), quien recopiló relatos personalizados sobre estrategias eficaces para dormir de 54 adolescentes autistas. Al igual que las estrategias descritas por los jóvenes en nuestro estudio, las estrategias de sueño exitosas identificadas a veces coincidían con el conocimiento convencional sobre el sueño (p. ej., relajarse antes de ir a dormir), pero en otras ocasiones divergían (p. ej., el control sobre los estímulos sensoriales a la hora de acostarse). Ambos estudios destacan la importancia de mirar más allá de las convenciones basadas en una perspectiva neurotípica al colaborar con jóvenes autistas, ya que esto puede generar enfoques novedosos para el apoyo.
+
+Los niños y jóvenes de este estudio expresan ser conscientes de que la mayoría de los adultos en sus vidas no comprenden sus experiencias de BIMS. Para ayudarnos a entender, los jóvenes emplearon con frecuencia la analogía y la metáfora, recurriendo a algo que creían que nosotros conocíamos y estableciendo luego conexiones con su propia experiencia. Esto cuestiona la suposición de que todos los niños y jóvenes identificados como autistas tendrán dificultades con la teoría de la mente o con el uso de la metáfora, como a veces se refleja en la literatura (Norbury, 2005), pero concuerda con los hallazgos de Olofson et al. (2014). Nuestro hallazgo de que estos niños y jóvenes no sienten que los adultos en sus vidas comprendan el BIMS, ni que colaboren con ellos para generar soluciones, coincide con el trabajo de Brownlow et al. (2021), quienes encontraron que los jóvenes autistas en las aulas sentían que no se les incluía en las decisiones informadas sobre su aprendizaje. Brownlow et al. (2021) recomiendan estrategias de comunicación positiva para fomentar la colaboración y las relaciones positivas entre estudiantes y docentes, algo que nuestros datos respaldan.
+
+Los niños y jóvenes de este estudio concedieron un valor muy alto al apoyo compasivo y a la comprensión por parte de los adultos de su entorno. Los jóvenes que describieron un mayor éxito en su manejo actual del BIMS relataron situaciones en las que habían generado e implementado estrategias mediante la colaboración con un adulto significativo (por lo general, uno de sus progenitores o un asistente educativo). Este hallazgo respalda un cambio de dirección hacia algo que nos gusta denominar «regulación colaborativa». La regulación colaborativa podría considerarse similar a un enfoque de corregulación [p. ej., como el descrito por Gulsrud et al. (2010), que utilizó la atención conjunta mediada por la madre para apoyar la regulación emocional en niños autistas], en la medida en que reconoce la influencia de otras personas en el nivel de activación (*arousal*) de un individuo; sin embargo, la regulación colaborativa va más allá de la corregulación al reconocer una responsabilidad compartida para monitorear y apoyar el estado de activación de una persona. Además, un enfoque de regulación colaborativa, tal como deseamos proponerlo, enfatiza una planificación consciente y deliberada para preparar a la persona para el éxito e incluye la consideración del entorno físico, sensorial y social.
+
+La regulación colaborativa puede facilitar oportunidades para brindar apoyo positivo y, a su vez, reducir los sentimientos de humillación, arrepentimiento y miedo (Ting y Weiss, 2017). Los adultos pueden trabajar junto con los jóvenes autistas para construir un andamiaje de estrategias útiles (Ting y Weiss, 2017) cuando se sienten agotados, fuera de control o paralizados. El andamiaje incluye sensibilidad hacia las emociones de los niños, brindar aliento y validación, y valorar la participación activa de los niños en el logro de objetivos (Hoffman et al., 2006). Buckle et al. (2021) identificaron que algunos informantes autistas dependen del andamiaje de su entorno externo al superar la inercia (p. ej., completar una tarea codo a codo con otra persona), ya que proporciona señales visuales que facilitan aún más la participación y el seguimiento de la tarea. Por lo tanto, mediante la regulación colaborativa, los jóvenes autistas y los docentes pueden determinar conjuntamente cuándo y cómo aplicar mejor las técnicas de andamiaje en el aula.
+
+El énfasis de los jóvenes en colaborar con los adultos para un manejo exitoso del BIMS resulta interesante porque tiene el potencial de abordar el problema de la «doble empatía» identificado por Milton (2012), el cual sugiere que la desconexión empática entre una persona neurodivergente y una persona neurotípica podría mejorar mediante esfuerzos mutuos y recíprocos de ambas partes. Las recomendaciones de estos jóvenes también se alinean con el modelo social de la discapacidad (Oliver, 2013), en la medida en que muchas de sus estrategias están diseñadas para eliminar ciertos factores discapacitantes que causan o exacerban el BIMS. Al hablar sobre estrategias útiles para afrontar el BIMS, los niños y jóvenes de este estudio no aconsejan ocultar, encubrir o enmascarar (*masking*) el hecho de que están teniendo dificultades en una determinada situación. Más bien, recomiendan una comunicación abierta, interacción y colaboración para manejar el BIMS. Así, la regulación colaborativa, las estrategias de afrontamiento individualizadas y los enfoques poco convencionales identificados previamente constituyen pilares para enfoques prácticos que humanizan la experiencia global de los jóvenes autistas con los fenómenos del BIMS.
+
+Como se destaca en la Figura 1 bajo el apartado «Cosas que hacen sentir peor a estos niños/jóvenes», el papel del entorno social de un niño o joven puede influir positiva o negativamente en su experiencia con los *meltdowns* (p. ej., la forma en que los adultos responden a los *meltdowns* puede hacer que un joven se sienta avergonzado o apenado). Los niños y jóvenes de nuestro estudio han proporcionado a las personas neurotípicas una guía sobre por dónde empezar al brindar apoyo durante los *meltdowns*, lo que incluye comprender tanto los desencadenantes individualizados y las estrategias de afrontamiento personales como las respuestas que pueden exacerbar los *meltdowns* (véase la Tabla 4). Según Lai y Szatmari (2019), las estrategias aquí identificadas están alineadas con aquellas fundamentadas en un enfoque de neurodiversidad, ya que consideran los factores extrínsecos que afectan a la persona autista y procuran mejorar el ajuste entre el niño y el entorno. Con base en las narrativas compartidas por estos jóvenes y la literatura existente en torno a la perspectiva autista, adoptar enfoques de adaptación ambiental requiere un cambio hacia un marco holístico con especial énfasis en los componentes socioecológicos.
+
+## Implicaciones para la investigación
+
+Este estudio (y el proyecto más amplio del que forma parte) responde al llamado realizado por Leadbitter et al. (2021) para llevar a cabo investigaciones relevantes para los niños y jóvenes autistas que adopten un marco de neurodiversidad. Asimismo, genera conocimiento que puede fundamentar opciones de intervención que respalden las estrategias de afrontamiento positivas, la agencia personal y el bienestar, aspectos que han sido identificados como cruciales por Leadbitter et al. (2021) y el National Autistic Taskforce (2019). Iemmi et al. (2017) describieron cuatro principios fundamentales basados en las limitaciones existentes en la literatura científica, así como pasos para hacer avanzar la investigación sobre el autismo. Uno de estos pasos consiste en que futuras investigaciones exploren experiencias autistas como el BIMS, tal como las viven los niños y jóvenes autistas, incluyendo si estos fenómenos interactúan con los procesos de desarrollo y maduración. A través de una mejor comprensión, se pueden generar apoyos eficaces «centrados en la persona autista» para los niños y jóvenes autistas que experimentan el BIMS (National Autistic Taskforce, 2019). Deben enfatizarse los enfoques participativos y emancipatorios, en particular los enfoques de codiseño para el desarrollo de apoyos informados desde la experiencia propia (*insider-informed*).
+
+## Limitaciones
+
+Deben tenerse en cuenta una serie de limitaciones en este estudio. Los niños y jóvenes reclutados para este estudio recibieron el diagnóstico a una edad temprana y todos están vinculados a servicios de apoyo. También hubo una diversidad demográfica e intersección de múltiples identidades minoritarias limitadas (p. ej., nivel socioeconómico, raza, etnia, género y sexualidad) en toda nuestra muestra. Además, todos los niños y jóvenes de este estudio tienen padres que creen que sus hijos poseen una perspectiva valiosa sobre su experiencia con el BIMS (y que, por lo tanto, deberían participar en este estudio), y que también valoran la investigación. Estos descriptores mencionados anteriormente pueden explicar por qué los *meltdowns* fueron prominentes en la vida de estos niños y jóvenes, así como contribuir a su comprensión/experiencias del BIMS. También prevemos que esta homogeneidad en nuestra muestra ha limitado la amplitud de experiencias que de otro modo podríamos haber captado y descrito para este estudio. No contamos con ningún participante niño o joven no hablante ni que utilice comunicación aumentativa, por lo que no hemos captado las posibles variaciones en la experiencia de este fenómeno desde una perspectiva no hablante. Este estudio se habría beneficiado de entrevistas de seguimiento adicionales con los jóvenes para obtener descripciones más detalladas y formular más preguntas aclaratorias (Charmaz, 2006) sobre la jerga, las analogías y el contenido de los relatos de los participantes. Si bien este análisis fue inductivo y coincide con la descripción de Braun y Clarke (2020) de un análisis reflexivo en el sentido de que no contábamos con códigos *a priori*, reconocemos que este análisis está profundamente influido por nuestra comprensión emergente de los fenómenos BIMS, derivada de nuestro trabajo previo. Las descripciones de estos niños y jóvenes ofrecen nuevas formas de comprender el BIMS y las conductas observables asociadas, y pueden utilizarse para ampliar la perspectiva de educadores, clínicos y padres. Sin embargo, es importante reconocer que estas narrativas son propias de estos jóvenes y, por lo tanto, nuestras descripciones no deben considerarse representativas de las experiencias de todos los miembros de la comunidad autista en general.
+
+## Conclusión
+
+La experiencia del *burnout*, la inercia, el *meltdown* y el *shutdown* son partes importantes de la vida de algunas personas autistas, incluidos niños y jóvenes. Los niños y jóvenes pueden experimentar el BIMS de maneras diferentes a las de los adultos autistas, y cada niño o joven tiene necesidades y preferencias de apoyo sumamente singulares. Los niños y jóvenes ofrecen descripciones que contrastan con los enfoques clínicos y académicos, los cuales tienden a centrarse en un solo componente, como la función ejecutiva, el estado fisiológico de activación o las habilidades sociales. Más bien, describen experiencias integrales de la persona, que abarcan componentes físicos, cognitivos y emocionales. Esto sugiere que los enfoques de apoyo/intervención también deberían tener en cuenta todos estos elementos, en lugar de adoptar un enfoque reduccionista o compartimentado. Los niños y jóvenes de este estudio destacan la importancia de la compasión y la colaboración por parte de los adultos que les ayudan a gestionar el BIMS. Se requiere más investigación para desarrollar una comprensión del BIMS, especialmente con respecto a cómo lo experimentan los niños y jóvenes en poblaciones diversas. Las investigaciones futuras deberían aprovechar las perspectivas y el conocimiento experiencial de los niños y jóvenes autistas para codiseñar herramienta(s) de apoyo para el BIMS.
+
+## Declaración de disponibilidad de datos
+
+Los conjuntos de datos presentados en este artículo no están disponibles de forma inmediata porque este estudio se basa en un tamaño muestral reducido y la publicación de los conjuntos de datos generados podría identificar potencialmente a los participantes. Las solicitudes de acceso a los conjuntos de datos deben dirigirse a CW, cwelch@hollandbloorview.ca.
+
+## Declaración ética
+
+Los estudios con participantes humanos fueron revisados y aprobados por el Bloorview Research Institute Ethics Review Board Health Sciences Research Ethics Board de la University of Toronto. El consentimiento informado por escrito para participar en este estudio fue otorgado por el tutor legal/familiar más cercano de los participantes.
+
+## Contribuciones de los autores
+
+JP realizó el análisis temático del subconjunto de datos y coescribió el manuscrito. MP proporcionó orientación metodológica y apoyo durante todas las etapas de la investigación, y aportó sugerencias y revisiones para el manuscrito. CP aportó comentarios y orientación desde una perspectiva autista durante todas las etapas de la investigación, y proporcionó sugerencias y revisiones para el manuscrito. CW diseñó tanto este estudio como el estudio más amplio, brindó apoyo durante todo el análisis temático y coescribió el manuscrito. Todos los autores contribuyeron al artículo y aprobaron la versión enviada.
+
+## Conflicto de intereses
+
+MP ha recibido honorarios por consultoría de Addis and Associates/Roche. Ha recibido financiación para investigación de los Canadian Institutes of Health Research, el New Frontiers in Research Fund y Autism Speaks. Ninguno de estos fondos recibidos por MP se utilizó para este estudio. Los demás autores declaran que la investigación se realizó en ausencia de relaciones comerciales o financieras que pudieran interpretarse como un posible conflicto de intereses.
+
+## Nota de la editorial
+
+Todas las afirmaciones expresadas en este artículo son únicamente las de los autores y no representan necesariamente las de sus organizaciones afiliadas, ni las de la editorial, los editores ni los revisores. Cualquier producto que pueda evaluarse en este artículo, o afirmación que pueda hacer su fabricante, no está garantizado ni respaldado por la editorial.

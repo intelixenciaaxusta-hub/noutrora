@@ -1,0 +1,11 @@
+TÍTULO: Investigación de la alexitimia en el autismo: una revisión sistemática y metaanálisis.
+AUTORES: Kinnaird E, Stewart C, Tchanturia K.
+REVISTA: European Psychiatry (2019)
+PMCID: PMC6331035 | PMID: 30399531 | DOI: 10.1016/j.eurpsy.2018.09.004
+LICENCIA: CC BY (Registro principal de Europe PMC / Resumen estructurado)
+
+RESUMEN:
+Antecedentes: Nuevas investigaciones sugieren que, en lugar de representar una característica central del trastorno del espectro autista (TEA), las dificultades en el procesamiento emocional reflejan una alexitimia concurrente. Por lo tanto, las personas autistas con alexitimia podrían representar un subgrupo específico del autismo que podría beneficiarse de intervenciones adaptadas. El objetivo de esta revisión sistemática y metaanálisis fue explorar la naturaleza y la prevalencia de la alexitimia en el autismo utilizando la Escala de Alexitimia de Toronto (TAS).
+Métodos: Se realizaron búsquedas sistemáticas en bases de datos científicas en línea para localizar estudios en poblaciones con TEA que emplearan la TAS. Se llevaron a cabo metaanálisis para evaluar las diferencias en las puntuaciones entre los grupos con TEA y los grupos neurotípicos, y para determinar la prevalencia de la alexitimia en estas poblaciones.
+Resultados: Se identificaron 15 artículos que comparaban grupos autistas y neurotípicos (NT). Las personas autistas obtuvieron puntuaciones significativamente más altas en todas las puntuaciones en comparación con el grupo NT. También hubo una mayor prevalencia de alexitimia en el grupo con TEA (49.93% en comparación con 4.89%), con un riesgo significativamente mayor de alexitimia en los participantes autistas.
+Conclusiones: Esta revisión destaca que la alexitimia es común, más que universal, en el TEA, lo que respalda un creciente cuerpo de evidencia de que la concurrencia de autismo y alexitimia representa un subgrupo específico en la población con TEA que puede tener necesidades clínicas específicas. Se necesita más investigación para comprender la naturaleza y las implicaciones de la concurrencia de TEA y alexitimia.

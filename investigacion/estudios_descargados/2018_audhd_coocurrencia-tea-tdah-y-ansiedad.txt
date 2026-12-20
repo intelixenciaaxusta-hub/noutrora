@@ -1,0 +1,290 @@
+# La presencia de síntomas comórbidos de TDAH y ansiedad en el trastorno del espectro autista: presentación clínica y predictores
+
+## Resumen
+
+Se han documentado altas tasas de síntomas del trastorno por déficit de atención e hiperactividad (TDAH) y de ansiedad en el trastorno del espectro autista (TEA), los cuales se han asociado con alteraciones sociales y adaptativas. El estudio examinó la frecuencia de síntomas clínicamente elevados de TDAH y ansiedad en un grupo con TEA en comparación con un grupo no clínico, comparó la presentación clínica en el grupo con TEA con y sin TDAH y ansiedad, evaluó qué variables del niño y familiares contribuyen a la gravedad de los síntomas de Inatención, Hiperactividad/Impulsividad (HI) y ansiedad, y valoró si presentar síntomas clínicamente elevados de TDAH y/o ansiedad aporta capacidad predictiva adicional al funcionamiento adaptativo en el TEA. El estudio incluyó a 260 participantes diagnosticados con TEA (edad media: 7.5 ± 1.1), evaluados mediante pruebas estandarizadas. La tasa de síntomas clínicamente elevados de TDAH y ansiedad en el TEA fue del 62.7 y del 44.6%, respectivamente, y la gravedad de los síntomas fue significativamente mayor que en la muestra no clínica. Toda la población se dividió en cuatro subgrupos: TEA solo, TEA+TDAH, TEA+ansiedad y TEA+TDAH+ansiedad, según el cuestionario conductual para padres. El grupo de TEA solo mostró síntomas de autismo menos graves en comparación con los otros grupos. Presentar síntomas de TEA+TDAH se asoció con mayores alteraciones en las habilidades adaptativas de socialización. Únicamente el grupo con TEA+TDAH+ansiedad se asoció con peores habilidades adaptativas de la vida diaria. Los análisis de regresión para la predicción de los síntomas de TDAH y ansiedad revelaron que ser mujer y tener puntuaciones más bajas en habilidades adaptativas predijo una mayor gravedad de Inatención; tener mayor edad, mejor cognición y síntomas más graves de Comportamiento Restrictivo y Repetitivo predijo síntomas de HI más graves; y tener mayor edad y alteraciones sociales más graves predijo puntuaciones más altas de ansiedad. Un análisis de regresión para la predicción de las habilidades adaptativas reveló que, además de la cognición y la gravedad del autismo, la gravedad de los síntomas de Inatención contribuyó a la predicción de las habilidades adaptativas globales. A la luz de estos hallazgos, los clínicos deben diagnosticar tempranamente estas comorbilidades en el TEA y proporcionar intervenciones eficaces para reducir su impacto negativo en el funcionamiento, mejorando así el pronóstico.
+
+## Introducción
+
+El trastorno del espectro autista (TEA) es un trastorno neuroconductual definido por déficits en la comunicación social y comportamientos restrictivos y repetitivos que suelen detectarse en la primera infancia y continúan hasta la edad adulta (1). Se ha observado que los comportamientos específicos del TEA tienen un impacto negativo en diversos aspectos de la vida de las personas con este trastorno (2). La naturaleza altamente heterogénea del TEA suele reflejarse en las características del niño, incluida la variabilidad clínica en la gravedad de los síntomas de autismo, la capacidad cognitiva y las habilidades lingüísticas (3). Además, se observan diferencias individuales sustanciales con respecto a la aparición de comorbilidades como el trastorno por déficit de atención e hiperactividad (TDAH) y la ansiedad (4–9).
+
+El TDAH es un trastorno del neurodesarrollo frecuente con una prevalencia estimada del 7.2% en la población general (10). El TDAH se caracteriza por un patrón persistente de inatención y/o hiperactividad e impulsividad que es generalizado en distintos contextos y conlleva diversos grados de deterioro funcional (11, 12). Los niños y adolescentes con TEA han mostrado altas tasas de síntomas de TDAH (16–85%) (5–7, 9) y también se ha descrito un solapamiento entre los síntomas de TEA y los de TDAH (13). Sin embargo, el reconocimiento de que los diagnósticos de TDAH y TEA pueden presentarse conjuntamente no se formalizó hasta el DSM-5 (1). Estudios previos han examinado la comorbilidad del TDAH en el TEA y han descrito síntomas de autismo más graves (14), mayores tasas de deterioro cognitivo (10), más déficits en las habilidades adaptativas (2, 15) y menor calidad de vida (10) en personas con TEA y TDAH en comparación con el TEA solo. Todos estos estudios fueron transversales y los grupos no se basaron en tener un diagnóstico de TDAH, sino en la gravedad de los síntomas de TDAH. Estos estudios utilizaron diferentes escalas de valoración del TDAH y listas de verificación conductual, cumplimentadas por distintos informantes (padres, profesores o ambos) (2, 10, 14, 15). Mediante pruebas estandarizadas, Sprenger et al. informaron una mayor gravedad de los síntomas autistas en niños con TEA y síntomas de TDAH, especialmente en el dominio de la interacción social, que en aquellos con TEA solo (14). Sikora et al. (2) hallaron un mayor deterioro en el funcionamiento adaptativo entre los niños con TEA y síntomas clínicamente significativos de TDAH en comparación con los niños con TEA y menos síntomas de TDAH. Por el contrario, Ashwood et al. (15) encontraron asociaciones significativas entre la reducción del funcionamiento adaptativo y los síntomas de autismo, pero no con los síntomas de TDAH.
+
+La prevalencia de los trastornos de ansiedad en la población general es del 6.5% (16), oscilando entre el 3 y el 24% en diversos estudios (17). La ansiedad se encuentra entre los problemas de salud mental más frecuentes en el TEA (4, 8). De manera similar al TDAH, se han notificado frecuencias más altas de dificultades de ansiedad (11–84%) en niños con TEA en comparación con la población general (18), y hasta un 40% recibe el diagnóstico de al menos un trastorno de ansiedad del DSM en algún momento de su vida (19, 20). Los trastornos de ansiedad pueden incluir características de miedo excesivo y alteraciones conductuales relacionadas (1). Algunos estudios han señalado que el TEA constituye una vulnerabilidad para el estrés y la ansiedad (20). Por el contrario, según algunas investigaciones transversales, la ansiedad podría ser una causa subyacente de varios síntomas del TEA. Por ejemplo, la ansiedad afecta a los comportamientos estereotipados y rígidos (21) y a las dificultades en el funcionamiento social (22) que suelen afrontar los niños con TEA. Además, la ansiedad en los niños con TEA tiene un impacto negativo en el funcionamiento adaptativo, las habilidades de la vida diaria (DLS) y las relaciones con pares, profesores y familiares (23, 24). Por ejemplo, Factor et al. (25) hallaron más dificultades sociales en jóvenes con TEA y síntomas de ansiedad en comparación con jóvenes únicamente con TEA. La mayoría de los estudios que examinaron el TEA y la ansiedad fueron transversales, y los síntomas de ansiedad se evaluaron utilizando diferentes escalas de ansiedad.
+
+Las tasas de ansiedad en presencia de TDAH en la población general oscilan entre el 13 y el 50%, y estas comorbilidades juntas se asocian con un mayor riesgo de alteraciones a largo plazo que en los niños con cualquiera de las dos condiciones por separado (26). Sin embargo, solo unos pocos estudios han examinado la frecuencia o el impacto clínico de la ansiedad en niños con TEA y TDAH. Craig et al. (27) encontraron que las personas con TEA y TDAH presentaban una mayor frecuencia de ansiedad en comparación con las personas únicamente con TEA. Dado que ya se sabe que presentar TEA y TDAH afecta negativamente al funcionamiento (2, 10, 14, 15), se asume que tener ansiedad además de TDAH tendrá un impacto negativo aditivo en los niños con TEA. Otros estudios han sugerido que algunos de los síntomas de ansiedad se solapan con los síntomas del TEA (21, 22).
+
+A la luz de esto, es posible que la presentación clínica en el TEA no empeore por presentar síntomas de ansiedad. Por lo tanto, es importante investigar más a fondo la contribución de presentar síntomas de ansiedad en el TEA con TDAH comórbido sobre diversos aspectos de la presentación clínica.
+
+El estudio tiene varios objetivos. En primer lugar, evaluar la frecuencia de los síntomas de TDAH y ansiedad en los participantes diagnosticados con TEA y compararlos con muestras estandarizadas no clínicas. En segundo lugar, comparar la presentación clínica en los participantes con TEA con y sin TDAH y ansiedad, en términos de gravedad de los síntomas de autismo, habilidades adaptativas y capacidad cognitiva. En tercer lugar, evaluar las relaciones entre la gravedad de los síntomas de TDAH y ansiedad y la gravedad del autismo y el funcionamiento adaptativo. El cuarto objetivo es evaluar qué variables (incluyendo edad, sexo, nivel educativo parental, cognición, gravedad del autismo y habilidades adaptativas) contribuyen individualmente a la gravedad de los síntomas de Inatención, Hiperactividad/Impulsividad y ansiedad. El quinto objetivo es evaluar si presentar síntomas de TDAH y/o ansiedad aporta capacidad predictiva adicional al funcionamiento de las habilidades adaptativas en los participantes con TEA, más allá del papel de las demás características del niño.
+
+Tenemos varias hipótesis:
+Los síntomas clínicamente elevados de TDAH y ansiedad ocurren con frecuencia en niños con TEA. Las tasas de TDAH y ansiedad en el grupo con TEA serán significativamente más altas en comparación con las muestras estandarizadas no clínicas. Los participantes con TEA y síntomas clínicamente elevados de TDAH y/o ansiedad, y en particular aquellos con TEA+TDAH+ansiedad, presentarán una sintomatología autista más grave, menor cognición y menores habilidades adaptativas, en comparación con aquellos sin estos síntomas comórbidos. Una mayor cognición, síntomas de autismo más graves y menores habilidades adaptativas se asociarán con síntomas de TDAH y ansiedad más graves y los predecirán. Unos síntomas de TDAH y ansiedad más graves en el TEA se asociarán con un menor funcionamiento adaptativo y lo predecirán.
+
+Los síntomas clínicamente elevados de TDAH y ansiedad ocurren con frecuencia en niños con TEA. Las tasas de TDAH y ansiedad en el grupo con TEA serán significativamente más altas en comparación con las muestras estandarizadas no clínicas.
+
+Los participantes con TEA y síntomas clínicamente elevados de TDAH y/o ansiedad, y en particular aquellos con TEA+TDAH+ansiedad, presentarán una sintomatología autista más grave, menor cognición y menores habilidades adaptativas, en comparación con aquellos sin estos síntomas comórbidos.
+
+Una mayor cognición, síntomas de autismo más graves y menores habilidades adaptativas se asociarán con síntomas de TDAH y ansiedad más graves y los predecirán.
+
+Unos síntomas de TDAH y ansiedad más graves en el TEA se asociarán con un menor funcionamiento adaptativo y lo predecirán.
+
+Este estudio es el primero en examinar un grupo grande diagnosticado con TEA y dos comorbilidades principales y en evaluar su relación con la presentación clínica.
+
+## Métodos
+
+## Medidas
+
+## Entrevista para el Diagnóstico del Autismo-Revisada (ADI–R)
+
+Una entrevista semiestructurada administrada a los padres, diseñada para realizar un diagnóstico de autismo según los criterios del DSM-IV. El diagnóstico de TEA se realizó al cumplir con los puntos de corte de las puntuaciones del algoritmo de la ADI-R en los tres dominios: interacción social, comunicación y comportamiento repetitivo restringido (RRB) (28). La gravedad del autismo se evaluó en función del nivel de las puntuaciones; las puntuaciones más altas en cada subdominio de la ADI reflejaban síntomas de autismo más graves.
+
+## Escala de Observación para el Diagnóstico del Autismo (ADOS)
+
+Una escala semiestructurada e interactiva realizada por profesionales capacitados, diseñada para evaluar el funcionamiento social y comunicativo en personas que pueden presentar TEA (29). Las puntuaciones de cada uno de los subdominios de la ADOS, afecto social (SA) y RRB, se utilizaron para calcular la puntuación de gravedad de cada subdominio mediante la escala de gravedad calibrada (CSS) de SA y RRB (30). Las puntuaciones más altas en los subdominios de la ADOS reflejan síntomas de autismo más graves.
+
+## Escala de Inteligencia de Wechsler para Preescolar y Primaria—Tercera Edición (WPPSI-IIIHEB)
+
+Una prueba de inteligencia para niños de entre 2:6 y 7:3 años, aplicada por psicólogos capacitados. Consta de 4 subescalas: CI verbal, CI manipulativo, Velocidad de procesamiento y CI total. Todos los índices, incluido el CI total, se representaron como puntuaciones estándar: media = 100; DE = 15 (31).
+
+## Escala de Inteligencia de Wechsler para Niños IV (WISC-IV)
+
+Una medida de la capacidad intelectual y del procesamiento cognitivo para niños de entre 6:0 y 16:11 años, aplicada por psicólogos capacitados. Tiene diez subpruebas principales y cinco suplementarias. Las subpruebas pueden agruparse en cocientes compuestos para cuatro índices: Comprensión verbal, Razonamiento perceptivo, Memoria de trabajo y Velocidad de procesamiento. Todos los índices, incluido el CI total, se representaron como puntuaciones estándar: media = 100; DE = 15 (32).
+
+## Escalas de Conducta Adaptativa de Vineland (VABS)
+
+Una entrevista estandarizada para cuidadores diseñada para evaluar las conductas adaptativas en niños desde el nacimiento hasta los 18 años. La VABS proporciona una puntuación compuesta, así como puntuaciones en cuatro dominios: Comunicación, Habilidades de la vida diaria, Socialización y Habilidades motoras (hasta los 6 años de edad), cada uno de los cuales genera una puntuación estándar (33). Las puntuaciones más altas en los subdominios reflejan un mejor funcionamiento.
+
+## Escalas de Calificación de Conners–Revisadas: Forma Larga (CRS-R:L)
+
+Cuestionarios para padres y docentes baremados para niños y adolescentes de 3 a 17 años que evalúan la sintomatología del TDAH (es decir, inatención, hiperactividad, impulsividad), la ansiedad y otras conductas comórbidas. Las estimaciones de la gravedad de los síntomas se obtienen mediante puntuaciones T (media = 50, DE = 10); las puntuaciones T más altas reflejan una mayor psicopatología (34). Para los síntomas de TDAH, utilizamos tres escalas del cuestionario para padres: Índice de TDAH, DSM-IV inatento y DSM-IV hiperactivo. Para los síntomas de ansiedad, utilizamos la escala ansioso-tímido (8 ítems; es decir, se asusta con facilidad, miedo a las personas, miedo a situaciones nuevas, miedo a estar solo, excesivamente apegado a los cuidadores, etc.). Solo las puntuaciones ≥60 en la escala correspondiente se consideraron significativas.
+
+## Procedimiento y participantes
+
+El estudio se llevó a cabo en un centro nacional de tercer nivel para el autismo dedicado al diagnóstico, tratamiento e investigación en TEA. Se recopilaron datos de las historias clínicas de 1143 niños que fueron evaluados por un posible diagnóstico de TEA entre enero de 2010 y diciembre de 2015. Los niños se sometieron a una evaluación integral que incluyó una valoración neurológica por parte de un neurólogo pediátrico del desarrollo, y evaluaciones conductuales y cognitivas realizadas por un equipo interdisciplinario capacitado. La información sobre diagnósticos previos se obtuvo de evaluaciones anteriores realizadas en otros centros. La evaluación del TEA se obtuvo mediante pruebas estandarizadas, la Entrevista para el Diagnóstico del Autismo-Revisada (ADI-R) (28) y la Escala de Observación para el Diagnóstico del Autismo (ADOS) (29), y cumpliendo los criterios para el TEA basados en el DSM-IV (35) o los criterios del DSM-5 (1), según el año del diagnóstico. La ADOS y la ADI-R fueron administradas por neurólogos infantiles y psicólogos con nivel de maestría, todos los cuales establecieron al menos un 80% de concordancia con psicólogos certificados para investigación en tres administraciones consecutivas. Los criterios de inclusión fueron tener un diagnóstico de TEA y encontrarse en el rango de edad de 5 a 12 años. De los 1143 niños que fueron evaluados en el centro, solo 264 cumplieron con los criterios de inclusión de nuestro estudio. Se excluyó del estudio a los participantes con diagnósticos de síndromes genéticos específicos y deficiencias sensoriales (n = 4). La cohorte final incluyó a 260 participantes (228 varones, 32 mujeres), con una edad media de 7 años y 5 meses (DE = 1 año y 1 mes). Todos los participantes eran caucásicos y el hebreo era el idioma hablado.
+
+Los resultados de la ADI-R estuvieron disponibles para los 260 participantes y los de la ADOS para 255 participantes. Las capacidades cognitivas y del desarrollo (CI/CD) se evaluaron mediante la Escala de Inteligencia de Wechsler para Preescolar y Primaria (WPPSI) (31) o la Escala de Inteligencia de Wechsler para Niños IV (WISC-IV) (32), según la edad y el nivel de lenguaje del niño, y los resultados estuvieron disponibles para 232 participantes. La evaluación de las habilidades adaptativas se obtuvo mediante las Escalas de Conducta Adaptativa de Vineland (VABS) (33) y estuvo disponible para los 260 participantes. Todos los niños se sometieron a una evaluación neurológica exhaustiva, que incluyó una entrevista semiestructurada para comorbilidades, como TDAH, ansiedad, trastorno negativista desafiante y alteraciones del estado de ánimo. La gravedad de la sintomatología del TDAH (es decir, inatención, hiperactividad e impulsividad) y la ansiedad se evaluaron mediante las Escalas de Calificación de Conners–Revisadas: Forma Larga (CRS-R:L) (34). Una puntuación T ≥60 respaldó la presencia de síntomas significativos en la escala correspondiente.
+
+En la presente investigación, aunque se presentan y comparan las puntuaciones CRS de padres y docentes, solo se utilizó el cuestionario de los padres para definir los grupos, con el fin de evitar el impacto de los medicamentos para el TDAH administrados durante la jornada escolar, los cuales pueden afectar la gravedad de los síntomas de TDAH informados por los docentes. Los participantes del estudio se dividieron en cuatro grupos en función del índice de TDAH y las escalas de ansiedad del cuestionario de las Escalas de Calificación de Conners para Padres–Revisadas: Forma Larga (CPRS-R:L) (los resultados estuvieron disponibles para los 260 participantes): el primer grupo, con un índice de TDAH <60 y ansiedad <60, fue designado como TEA solo (N = 68); el segundo grupo, con un índice de TDAH ≥60 y ansiedad <60, fue designado como TEA con TDAH (TEA+TDAH; N = 76); el tercer grupo, con un índice de TDAH <60 y Ansiedad ≥60, fue designado como TEA con ansiedad (TEA+ansiedad; N = 29); el cuarto grupo, con un índice de TDAH ≥60 y ansiedad ≥60, fue designado como TEA con ansiedad y TDAH (TEA+TDAH+ansiedad; N = 87).
+
+## Análisis de datos
+
+Para comparar las puntuaciones medias de los subdominios de la CPRS del grupo de estudio de TEA con los datos de un grupo no clínico tomados del manual de la CRS, se utilizó un análisis de prueba t de una muestra.
+
+Para examinar el efecto del informante que completó la CRS (padre/docente), se realizó un MANOVA de un factor con una medida repetida de informante para las puntuaciones de los subdominios de Inatención, HI y Ansiedad.
+
+Las comparaciones de los datos demográficos entre los cuatro grupos examinados (TEA solo, TEA+TDAH, TEA+ansiedad, TEA+TDAH+ansiedad) incluyeron el sexo mediante un análisis no paramétrico de chi-cuadrado, la edad mediante ANOVA de un factor, y las edades y el nivel educativo de los padres mediante MANOVA de un factor. Las comparaciones entre los cuatro grupos examinados de las variables dependientes —incluidas las puntuaciones de CI/CD, las puntuaciones de los subdominios de la ADI-R (interacción social, comunicación y RRB), las puntuaciones de los subdominios de la ADOS (SA- y RRB-CSS) y las puntuaciones compuesta y de los subdominios de la VABS (Comunicación, DLS, Socialización)— se realizaron mediante ANOVA y MANOVA de un factor. Cuando un MANOVA arrojó un efecto de grupo significativo, se realizaron ANOVA individuales para cada una de las variables examinadas. En los análisis que arrojaron un efecto de grupo significativo, se realizaron pruebas post hoc de Scheffé.
+
+A continuación, examinamos las correlaciones entre las puntuaciones de los subdominios de la CPRS (IA, HI y ansiedad) con las puntuaciones de CI y las puntuaciones de los subdominios de la VABS, la ADI-R y la ADOS mediante análisis de correlación de Pearson.
+
+Finalmente, para identificar las variables que contribuyeron a la varianza explicada en los subdominios de la CPRS, se realizaron tres análisis de regresión lineal jerárquica de cinco pasos con las puntuaciones de Inatención, HI y Ansiedad de la CPRS como variables dependientes.
+
+Para identificar las variables que contribuyeron a la varianza explicada en las puntuaciones compuestas de la VABS, se realizó otro análisis de regresión lineal jerárquica de cinco pasos.
+
+## Cumplimiento de los estándares éticos
+
+Todos los procedimientos realizados en este estudio fueron aprobados conforme a los estándares éticos del comité de investigación institucional y con la Declaración de Helsinki de 1964 y sus enmiendas posteriores o estándares éticos comparables. El comité de Helsinki del centro médico eximió la necesidad de consentimiento informado, dado que el estudio era retrospectivo y todos los datos procedían de las historias clínicas.
+
+## Resultados
+
+## Prevalencia de los síntomas de TDAH y ansiedad
+
+La frecuencia de síntomas de TDAH clínicamente elevados según lo informado por los padres (índice de TDAH de la CPRS ≥60) en todo el grupo de TEA fue del 62.7%. Se informaron síntomas de “inatención” (DSM-IV inatento de la CPRS ≥60) en el 67.3% de los participantes, y síntomas de “hiperactividad/impulsividad” (DSM-IV hiperactivo de la CPRS ≥60) en el 56.5% de los participantes.
+
+La frecuencia de síntomas de ansiedad clínicamente elevados según lo informado por los padres (ansioso-tímido de la CPRS ≥60) en todo el grupo de TEA fue del 44.6%.
+
+En el momento de la evaluación en el Centro de Autismo, el 74.5 % (n = 194) de los participantes del estudio no contaban con un diagnóstico previo de TEA. Entre estos participantes, el 52.9 % tenía al menos un diagnóstico médico, del neurodesarrollo y/o conductual previo. El diagnóstico más prevalente fue el TDAH (n = 61; 31.4 %), seguido del retraso del desarrollo (n = 48, 29.3 %) y el trastorno del lenguaje (n = 19, 9.8 %). Dentro del grupo con un diagnóstico previo de TEA (25.5 %, n = 66), 10 participantes (15 %) recibieron un diagnóstico de TDAH además del diagnóstico principal de TEA. La comparación de las puntuaciones medias de los subdominios de la CPRS del grupo con TEA frente a las puntuaciones medias del grupo no clínico (de 3 a 12 años) extraídas del manual de las CRS reveló puntuaciones significativamente más altas en los subdominios de Inatención [t(258) = 26.33, p < 0.01], HI [t(258) = 23.53, p < 0.01] y Ansiedad [t(258) = 15.40, p < 0.01] para el grupo con TEA del presente estudio.
+
+## Informes de padres y profesores sobre los síntomas de TDAH y ansiedad
+
+Como se presenta en la Tabla 1, se compararon las valoraciones de las CRS de padres y profesores, lo que arrojó un efecto significativo del evaluador [F(3, 247) = 38.53, p < 0.001, η2 = 0.32]. Para los síntomas de TDAH clínicamente elevados (Inatención e Hiperactividad/Impulsividad), las puntuaciones de las CRS de los profesores fueron más bajas que las de la CRS parental. Por el contrario, para los síntomas de ansiedad clínicamente elevados, las puntuaciones de las CRS de los profesores fueron más altas que las de los padres. Para las puntuaciones clínicamente elevadas de Hiperactividad/Impulsividad y de ansiedad en las CRS, el tamaño del efecto fue mediano. Sin embargo, para las puntuaciones clínicamente elevadas de Inatención en las CRS, el tamaño del efecto fue pequeño.
+
+Puntuaciones estándar medias de las valoraciones de padres y profesores en los subdominios de las CRS.
+
+CRS, escalas de valoración de Conners (Conners' Rating Scales); IA, inatención; HI, hiperactividad/impulsividad.
+
+p < 0.001.
+
+## Presentación clínica del TEA con y sin síntomas de TDAH y ansiedad clínicamente elevados
+
+Comparamos los cuatro grupos definidos con base en las puntuaciones del índice de TDAH de la CPRS y las puntuaciones de ansiedad-timidez. La proporción hombre:mujer no difirió significativamente entre los grupos en un análisis no paramétrico de chi-cuadrado [χ(3)2 = 3.18, p > 0.05]. Como se presenta en la Tabla 2, las edades de los padres durante el embarazo y el nivel educativo en los cuatro grupos examinados no fueron significativamente diferentes mediante MANOVA de un factor. Únicamente el ANOVA para la edad del niño arrojó un efecto principal significativo; sin embargo, el análisis post-hoc de Scheffé no reveló ninguna diferencia significativa entre ninguno de los pares de grupos.
+
+Puntuaciones medias y desviación estándar de las variables demográficas en los grupos TEA solo, TEA+TDAH, TEA+ansiedad y TEA+TDAH+ansiedad.
+
+TEA, trastorno del espectro autista; TDAH, trastorno por déficit de atención e hiperactividad.
+
+p < 0.05.
+
+## Capacidad cognitiva
+
+En cuanto a la capacidad cognitiva, mediante un ANOVA de un factor, no se encontró ningún efecto principal de grupo (Tabla 3).
+
+Puntuaciones medias y desviación estándar del CI y los dominios de las VABS en los grupos TEA solo, TEA+TDAH, TEA+ansiedad y TEA+TDAH+ansiedad.
+
+VABS, escalas de conducta adaptativa; TEA, trastorno del espectro autista; TDAH, trastorno por déficit de atención e hiperactividad; DLS, habilidades de la vida diaria.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.1.
+
+## Habilidades adaptativas
+
+En cuanto a las habilidades de conducta adaptativa, mediante un MANOVA de un factor, se encontró un efecto de grupo [F(9, 765) = 3.68, p < 0.001, η2 = 0.04]. Al examinar cada subdominio por separado, los subdominios de habilidades de la vida diaria y socialización arrojaron un efecto principal de grupo significativo con un tamaño del efecto mediano (Tabla 3). Para el subdominio DLS, el grupo TEA solo obtuvo puntuaciones significativamente más altas que el grupo TEA+TDAH+ansiedad (p < 0.001); para el subdominio de socialización, el grupo TEA solo obtuvo puntuaciones significativamente más altas que el grupo TEA+TDAH (p < 0.01) y el grupo TEA+TDAH+ansiedad (p < 0.05) (análisis post-hoc de Scheffé).
+
+## Gravedad del autismo
+
+A continuación, comparamos la gravedad del autismo en los cuatro grupos examinados utilizando las puntuaciones de la ADI-R, basadas en los informes de los padres, y las puntuaciones de la ADOS, basadas en evaluaciones profesionales. La comparación de las puntuaciones de los subdominios de la ADI-R entre los cuatro grupos examinados mediante un MANOVA de un factor reveló un efecto de grupo significativo [F(9, 768) = 4.99, p < 0.001, η2 = 0.05]. El examen por separado de cada subdominio de la ADI-R mediante ANOVA de un factor arrojó un efecto de grupo significativo en todos los subdominios de la ADI-R (Tabla 4). Para el subdominio de interacción social, el ANOVA arrojó un tamaño del efecto grande. El grupo TEA solo presentó puntuaciones más bajas que los otros tres grupos (0.001 < p < 0.05) y el grupo TEA+TDAH presentó puntuaciones significativamente más bajas que el grupo TEA+TDAH+ansiedad (p < 0.05). Para los subdominios de comunicación y RRB, los ANOVA arrojaron tamaños del efecto medianos. Para el subdominio de comunicación, únicamente el grupo TEA solo presentó puntuaciones significativamente más bajas que el grupo TEA+TDAH+ansiedad (p < 0.001). Para el subdominio RRB, el grupo TEA solo presentó puntuaciones significativamente más bajas que los otros tres grupos examinados (0.001 > p < 0.01) (pruebas post-hoc de Scheffé).
+
+Puntuaciones medias y desviación estándar de los subdominios de la ADOS y la ADI-R en los grupos TEA solo, TEA+TDAH, TEA+ansiedad y TEA+TDAH+ansiedad.
+
+ADOS, escala de observación para el diagnóstico del autismo; ADI-R, entrevista para el diagnóstico del autismo-revisada; TEA, trastorno del espectro autista; TDAH, trastorno por déficit de atención e hiperactividad; SA, afecto social; RRB, comportamiento restringido y repetitivo; CSS, escala de gravedad calibrada; SI, interacción social.
+
+p < 0.001,
+
+p < 0.1.
+
+Al comparar la ADOS-CSS entre los grupos definidos, el MANOVA de un factor arrojó un efecto principal de grupo significativo [F(6, 502) = 2.16, p < 0.05, η2 = 0.02]; sin embargo, los ANOVA separados para cada subdominio no arrojaron un efecto principal significativo.
+
+## Correlaciones entre la gravedad de los síntomas de TDAH y ansiedad y la presentación clínica
+
+Examinamos las correlaciones de los tres subdominios de la CPRS —Inatención (IA), Hiperactividad/Impulsividad (HI) y Ansiedad— con las puntuaciones de los subdominios de las VABS, la ADI-R y la ADOS CSS (Tabla 5). Utilizamos puntuaciones continuas para estos análisis. Los subdominios de la CPRS correlacionaron negativa y significativamente con todos los subdominios y puntuaciones compuestas de las VABS (excepto entre HI de la CPRS y el subdominio de comunicación de las VABS) y positivamente con todos los subdominios de la ADI-R. La mayoría de las correlaciones se situaron en el rango mediano. Las correlaciones entre IA de la CPRS y RRB de la ADI-R, HI de la CPRS y DLS de las VABS, y ansiedad de la CPRS y comunicación de las VABS se situaron todas en el rango pequeño.
+
+Correlaciones de las puntuaciones de los subdominios de la CPRS con las puntuaciones de los subdominios de las VABS, la ADI-R y la ADOS.
+
+CPRS, escalas de valoración de Conners para padres; VABS, escalas de conducta adaptativa; ADI-R, entrevista para el diagnóstico del autismo-revisada; ADOS, escala de observación para el diagnóstico del autismo; IA, inatención; HI, hiperactividad/impulsividad; DLS, habilidades de la vida diaria; SI, interacción social; RRB, comportamiento restringido y repetitivo; SA, afecto social; CSS, escala de gravedad calibrada.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.5.
+
+## Factores predictores de la gravedad de los síntomas de TDAH y ansiedad
+
+Para identificar las variables que contribuían a la varianza en las puntuaciones de la CPRS, aplicamos tres análisis de regresión lineal jerárquica en cinco pasos utilizando las puntuaciones de Inatención, Hiperactividad/Impulsividad y Ansiedad de la CPRS como variables dependientes. Utilizamos puntuaciones continuas para estos análisis. Las variables independientes de edad y sexo se introdujeron en el primer paso, la educación materna en el segundo paso, las puntuaciones cognitivas en el tercer paso, las puntuaciones de ADI-SI, ADI Comunicación y ADI RRB en el cuarto paso, y la puntuación compuesta de las VABS en el quinto paso.
+
+## Inatención
+
+Como se presenta en la Tabla 6, el primer análisis de regresión con las puntuaciones de Inatención de la CPRS como variable dependiente explicó el 12.3 % de la varianza. En el paso final, cuando se introdujeron todos los predictores juntos, únicamente el sexo y las puntuaciones compuestas de las VABS fueron predictores independientes significativos por encima de todas las demás variables introducidas.
+
+Modelo de regresión lineal para las puntuaciones de inatención de la CPRS.
+
+CPRS, escalas de valoración de Conners para padres; ADI-R, entrevista para el diagnóstico del autismo-revisada; SI, interacción social; RRB, comportamiento restringido y repetitivo; VABS, escalas de conducta adaptativa.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.5.
+
+## Hiperactividad/Impulsividad
+
+El segundo análisis de regresión con las puntuaciones de IH de la CPRS como variable dependiente (Tabla 7) explicó el 18 % de la varianza. En el paso final, cuando se introdujeron todos los predictores juntos, únicamente la edad y las puntuaciones de ADI-R-RBB fueron predictores independientes significativos por encima de todas las demás variables introducidas.
+
+Modelo de regresión lineal para las puntuaciones de HI de la CPRS.
+
+CPRS, escalas de valoración de Conners para padres; HI, hiperactividad/impulsividad; ADI-R, entrevista para el diagnóstico del autismo-revisada; SI, interacción social; RRB, comportamiento restringido y repetitivo; VABS, escalas de conducta adaptativa.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.5.
+
+## Ansiedad
+
+El tercer análisis de regresión con las puntuaciones de ansiedad de la CPRS como variable dependiente (Tabla 8) explicó el 18.0 % de la varianza. En el paso final, cuando se introdujeron todos los predictores juntos, únicamente la edad y las puntuaciones de interacción social de la ADI-R fueron predictores independientes significativos por encima de todas las demás variables introducidas.
+
+Modelo de regresión lineal para las puntuaciones de ansiedad de la CPRS.
+
+CPRS, escalas de valoración de Conners para padres; ADI-R, entrevista para el diagnóstico del autismo-revisada; SI, interacción social; RRB, comportamiento restringido y repetitivo; VABS, escalas de conducta adaptativa.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.5.
+
+## Predictores del funcionamiento adaptativo
+
+Se aplicó un análisis adicional de regresión lineal jerárquica en cinco pasos utilizando las puntuaciones compuestas de las VABS como variable dependiente para identificar las variables que contribuían a la varianza en la conducta adaptativa del niño. Las variables independientes incluyeron la edad y el sexo en el primer paso, la educación materna en el segundo paso, las puntuaciones cognitivas en el tercer paso, las puntuaciones de los subdominios SI, Comunicación y RRB de la ADI-R en el cuarto paso, y las puntuaciones de Inatención, HI y Ansiedad de la CPRS en el quinto paso. Como se presenta en la Tabla 9, el modelo total explicó el 44.0 % de la varianza. En el paso final, cuando se introdujeron todos los predictores juntos, la edad, las puntuaciones de CI, las puntuaciones de SI y Comunicación de la ADI-R, y las puntuaciones de inatención de la CPRS fueron predictores independientes significativos por encima de todas las demás variables introducidas.
+
+Modelo de regresión lineal para las puntuaciones compuestas de las VABS.
+
+VABS, escalas de conducta adaptativa; ADI-R, Entrevista para el Diagnóstico del Autismo-Revisada; SI, interacción social; RRB, comportamiento repetitivo y restringido; CPRS, Escalas de Valoración de Conners para Padres; HI, hiperactividad/impulsividad.
+
+p < 0.001,
+
+p < 0.01,
+
+p < 0.5.
+
+## Discusión
+
+## Prevalencia de síntomas clínicamente elevados de TDAH y ansiedad
+
+El presente estudio halló una frecuencia aumentada de síntomas clínicamente elevados de TDAH (62.7%) según lo informado por los padres en un grupo amplio y bien caracterizado con diagnóstico de TEA. Tanto los síntomas clínicamente elevados de «inatención» como los de «hiperactividad/impulsividad» se documentaron en tasas elevadas en el grupo con TEA (67 y 57%, respectivamente). Estos hallazgos se acentuaron al comparar el grupo con TEA del presente estudio con el grupo no clínico del manual de las CRS. Esto coincidió con nuestra hipótesis. El presente estudio respaldó estudios previos que informaron frecuencias más altas de síntomas de TDAH (16–85%) en el TEA (5–7, 9, 25).
+
+Además, se halló una frecuencia aumentada de síntomas clínicamente elevados de ansiedad (44%) en todo el grupo con TEA del presente estudio. Estos hallazgos se acentuaron al comparar el grupo con TEA del presente estudio con el grupo no clínico del manual de las CRS. Los síntomas clínicamente elevados de ansiedad concuerdan con informes previos (24, 27) y con nuestra hipótesis inicial. Asimismo, los participantes con TEA y síntomas clínicamente elevados de TDAH del presente estudio presentaron casi el doble de frecuencia de síntomas clínicamente elevados de ansiedad (53%) que los participantes con TEA sin síntomas de TDAH (29.8%). Craig et al. (27) también informaron hallazgos similares en un subgrupo de TEA y TDAH.
+
+## Informes de padres y docentes
+
+Las diferencias en los informes de los informantes sobre los síntomas clínicamente elevados de TDAH y ansiedad también resultaron de interés. Los padres informaron síntomas de TDAH más graves, mientras que los docentes informaron síntomas de ansiedad más graves. Esto puede explicarse porque casi un tercio de los participantes del estudio recibía medicación para el TDAH, lo que disminuyó la gravedad de los síntomas en el entorno escolar estructurado. Por el contrario, el entorno escolar ofrece situaciones sociales más estresantes, lo que puede dar lugar a síntomas de ansiedad más notorios. Por lo tanto, optamos por utilizar únicamente los informes de los padres para la evaluación de las comorbilidades (véase Limitaciones).
+
+Llanes et al. (36) compararon los informes de padres y docentes sobre los síntomas de TDAH y ansiedad en niños en edad preescolar y escolar, y hallaron una baja concordancia entre estos informantes, informando los docentes menos problemas en general.
+
+## Presentación clínica
+
+## Gravedad del autismo
+
+Al analizar el TEA con y sin comorbilidades específicas (TDAH y/o ansiedad), el subgrupo de TEA sin síntomas comórbidos mostró síntomas de autismo menos graves en comparación con el subgrupo de TEA con TDAH y/o ansiedad. Estas diferencias se observaron únicamente en los informes de los padres en el ADI-R (socialización, comunicación y RRB) con un tamaño del efecto grande, pero no se encontraron en las observaciones de los profesionales (ADOS). Una posible explicación es que los niños con TEA y comorbilidades (TDAH y/o ansiedad) exhiben conductas aberrantes en el hogar en mayor medida que los niños con TEA sin estas comorbilidades. Pueden prestar menos atención, necesitar más apoyo y tener mayores dificultades ante los cambios de rutina y, en consecuencia, resultar más difíciles de criar. Por lo tanto, es posible que sus padres los perciban con un «autismo» más grave que a los niños que solo tienen TEA. La evaluación profesional mediante el ADOS se centra en conductas específicas en un entorno estimulante e interesante y se ve menos afectada por los problemas conductuales relacionados con el TDAH o la ansiedad. Además, el ADOS es una «instantánea» relativamente breve en tiempo real de las conductas observadas de un niño en una sala clínica tranquila en interacción 1:1 con un profesional. El ADI-R, por otro lado, se basa en la información proporcionada por los padres del niño e incluye el comportamiento general del niño en el «mundo real», ofreciendo una visión más amplia que el ADOS, limitado a un momento específico. Estos hallazgos concuerdan con investigaciones previas (14, 37) que sugirieron que la diferencia entre los informes de los padres y las evaluaciones profesionales respecto a la gravedad del autismo cuando existen síntomas clínicamente elevados de TDAH podría explicarse por un posible sesgo en la observación del profesional, quien puede calificar los síntomas del TEA como menos graves porque algunos de estos síntomas se atribuyen a los síntomas comórbidos del TDAH. Estos hallazgos concordaron parcialmente con nuestra hipótesis, ya que presentar comorbilidades se asoció con síntomas de autismo más graves únicamente según lo informado por los padres, y tener más de una comorbilidad no se asoció con una mayor gravedad del autismo.
+
+## Habilidades adaptativas
+
+En cuanto a las habilidades adaptativas, presentar TEA con síntomas clínicamente elevados de TDAH se asoció con mayores deficiencias en las habilidades adaptativas de socialización. Únicamente el subgrupo con TEA y ambas comorbilidades se asoció con peores habilidades adaptativas de la vida diaria. Estos hallazgos respaldaron parcialmente nuestra hipótesis, ya que no todos los dominios de las habilidades adaptativas se asociaron con las comorbilidades. Sin embargo, presentar dos comorbilidades se asoció con un mayor número de dominios del funcionamiento adaptativo, aunque con un tamaño del efecto mediano. La presente investigación está en consonancia con hallazgos previos que indican que las personas con TEA y TDAH muestran una tendencia hacia mayores alteraciones en el funcionamiento adaptativo en todos los subdominios de las VABS en comparación con aquellas que solo presentan TEA (2, 37, 38).
+
+## Capacidad cognitiva
+
+Aunque el TEA con síntomas clínicamente elevados de TDAH y/o ansiedad se asoció con un menor funcionamiento en las habilidades adaptativas, sorprendentemente y en contra de nuestra hipótesis, no se asoció con una menor capacidad cognitiva. Otros estudios encontraron mayores alteraciones en las capacidades verbales y no verbales, la memoria de trabajo espacial, la inhibición de respuesta y las funciones ejecutivas en el TEA con TDAH (37, 38). La ausencia de asociación entre los síntomas clínicamente elevados de TDAH y/o ansiedad y la capacidad cognitiva podría explicarse por la noción de que la cognición es una capacidad innata que, en teoría, no se ve afectada por las comorbilidades. El equipo del centro de diagnóstico cuenta con una amplia experiencia trabajando con niños con TEA, y es posible que haya logrado ayudar a los niños a alcanzar su máximo potencial en términos de capacidad cognitiva.
+
+Respecto a nuestro tercer objetivo, en concordancia con nuestra hipótesis, la gravedad de los síntomas clínicamente elevados de TDAH y ansiedad se asoció con síntomas de autismo más graves y un peor funcionamiento general.
+
+## Predictores de la gravedad de los síntomas de TDAH y ansiedad
+
+Nuestro cuarto objetivo fue evaluar qué variables contribuían de forma individual a la gravedad de los síntomas de inatención, hiperactividad/impulsividad y ansiedad. Para la gravedad de los síntomas de inatención, el modelo de regresión explicó el 12.3% de la varianza. Ser de sexo femenino y tener puntuaciones más bajas en habilidades adaptativas fueron mayores predictores de una mayor gravedad de los síntomas de inatención, más allá de la contribución de la edad, el nivel educativo de los padres, la cognición y la gravedad del autismo. Es posible que un menor funcionamiento se asocie con la gravedad de la inatención percibida por los padres. El hallazgo relativo a las mujeres es importante y debería examinarse más a fondo en futuros estudios sobre la inatención en un subgrupo de mujeres con TEA. Para la gravedad de los síntomas de hiperactividad/impulsividad, el modelo de regresión explicó el 18.5% de la varianza. Tener mayor edad, mayores capacidades cognitivas y síntomas RRB más graves fueron mayores predictores de una mayor gravedad de los síntomas de HI, más allá del sexo, el nivel educativo de los padres, las habilidades adaptativas y la gravedad del autismo en los dominios de interacción social y comunicación. Puede ser que el TDAH sea más fácil de diagnosticar en niños mayores con mayores capacidades cognitivas. Además, los síntomas RRB pueden solaparse con los síntomas de HI (es decir, estereotipias motoras, conductas repetitivas) y, por lo tanto, los niños con más síntomas RRB serán percibidos con más síntomas de HI. Para la gravedad de los síntomas de ansiedad, el modelo de regresión explicó el 21% de la varianza. Tener mayor edad y presentar alteraciones sociales más graves fueron mayores predictores de puntuaciones más altas de ansiedad, más allá del sexo, el nivel educativo de los padres, las habilidades adaptativas y la gravedad del autismo en los dominios de comunicación y RRB. Esto puede reflejar que los síntomas de ansiedad se reconocen más fácilmente en niños mayores. Las alteraciones sociales y los síntomas de ansiedad a menudo se solapan o se potencian mutuamente. En general, nuestra hipótesis sobre la asociación entre las comorbilidades y el nivel cognitivo, la gravedad del autismo y el funcionamiento adaptativo recibió respaldo parcial, ya que cada comorbilidad se asoció con factores diferentes.
+
+## Predictores del funcionamiento adaptativo
+
+El funcionamiento adaptativo se refiere a los comportamientos críticos en la vida cotidiana en términos de comunicación, socialización, vida diaria y habilidades motoras. Las habilidades adaptativas constituyen una de las medidas más importantes para evaluar el funcionamiento en el TEA, ya que reflejan la generalización de las habilidades adquiridas a la vida cotidiana. Por lo tanto, consideramos importante identificar las variables que pueden predecir las habilidades adaptativas globales mediante modelos de regresión, tal como se planteó en nuestro quinto objetivo. Para el nivel global de habilidades adaptativas, el modelo de regresión explicó el 44 % de la varianza. Una menor edad, una mejor cognición, alteraciones sociales y de la comunicación menos graves y síntomas de inatención menos graves, todos ellos informados por los padres, fueron mayores predictores de mejores habilidades adaptativas globales, más allá del sexo, la educación materna, la gravedad del autismo en el dominio RRB y la gravedad de los síntomas de HI y de ansiedad. Estos hallazgos sugieren que en el TEA, además del papel de la capacidad cognitiva y de la gravedad del autismo, la gravedad de los síntomas de inatención se relaciona de forma adversa con el funcionamiento adaptativo global. Resulta interesante que únicamente la gravedad de la inatención, y no la de la hiperactividad/impulsividad ni la de la ansiedad, contribuyó a un menor funcionamiento adaptativo, por encima de otras características relacionadas con el TEA. Estos hallazgos respaldan parcialmente nuestra hipótesis, ya que solo los síntomas de inatención, pero no los síntomas de HI ni de ansiedad, predijeron el nivel de habilidades adaptativas.
+
+## Fortalezas y limitaciones
+
+El presente estudio tiene varias fortalezas. Una de ellas es el gran tamaño muestral de una muestra bien caracterizada de TEA. La muestra incluyó tanto a varones como a mujeres. No hubo diferencias significativas entre los cuatro grupos examinados en ninguno de los parámetros demográficos. La evaluación del TEA se realizó utilizando pruebas de referencia (*gold standard*: ADI-R; ADOS), y la sintomatología de TDAH y ansiedad se obtuvo mediante cuestionarios estandarizados (CRS). El uso de estas evaluaciones exhaustivas favorece una comprensión más amplia de la presentación clínica en el subgrupo diagnosticado con TEA y TDAH y/o ansiedad.
+
+Este estudio presenta varias limitaciones. Falta un grupo de control de niños sin TEA ni comorbilidades; en el futuro, será importante diseñar un estudio de este tipo. Además, faltaron datos de algunos participantes en las puntuaciones de las pruebas cognitivas (28) y en las puntuaciones de gravedad del ADOS (5). La gravedad de los síntomas de TDAH y ansiedad se basó en cuestionarios estandarizados, lo que permitió cuantificar una variable continua, y no en el diagnóstico clínico de estos trastornos. Comparamos las puntuaciones del CRS de padres y docentes, pero utilizamos únicamente el CRS de los padres para examinar la relación entre la gravedad de los síntomas de TDAH y ansiedad y los niveles de gravedad del autismo, capacidad cognitiva y habilidades adaptativas. Dado que más de una cuarta parte de los participantes de nuestro estudio habían sido diagnosticados previamente con TDAH y muchos recibían tratamiento farmacológico durante la jornada escolar, se utilizaron los informes de los padres para evitar los posibles efectos de la medicación sobre la gravedad informada de los síntomas de TDAH. Investigaciones previas también han utilizado únicamente el CRS de los padres (25). De hecho, los informes de los docentes indicaron menor gravedad que los de los padres en cuanto a los síntomas de TDAH. Sin embargo, los docentes informaron síntomas de ansiedad más graves en comparación con los padres, y esto no quedó reflejado en los análisis basados en los informes parentales. Por último, se utilizó la subescala de ansiedad del CSR para evaluar la ansiedad, en lugar de un cuestionario específico de ansiedad.
+
+## Relevancia del estudio
+
+La novedad del presente estudio radica en que es el primero en examinar la relación entre presentar TDAH y/o ansiedad en el TEA y la presentación clínica en cuanto a gravedad del autismo, habilidades adaptativas y capacidad cognitiva. Además, el presente estudio investigó por primera vez qué variables se asocian con los síntomas de inatención, hiperactividad/impulsividad y ansiedad en el TEA. Por último, el estudio abordó qué variables pueden afectar de manera integral a las habilidades adaptativas en el TEA al considerar la contribución de las comorbilidades de TDAH y ansiedad, además de variables más tradicionales como la edad del niño, el sexo, la capacidad cognitiva y la gravedad del autismo. Esto condujo al hallazgo singular de que solo un síntoma específico del TDAH —la inatención— contribuye a un menor funcionamiento adaptativo en el TEA.
+
+Este estudio tiene relevancia teórica. La frecuencia muy elevada de síntomas de TDAH en más de dos tercios del grupo con TEA sugiere que algunos de los síntomas de ambos trastornos pueden solaparse. En el TEA y el TDAH se describen anomalías cerebrales similares en regiones específicas, incluidas la corteza frontal medial y prefrontal, que desempeñan un papel importante en las funciones ejecutivas (39), así como una activación reducida en la región estriato-talámica, la corteza prefrontal y la corteza parietal (40). Nuestro hallazgo de una coocurrencia significativa de síntomas de TDAH en el TEA, junto con las anomalías del SNC en ambos trastornos, implica un origen neurobiológico común. Los síntomas significativos de ansiedad pueden agravar ciertos síntomas del TEA, como el retraimiento social, la evitación de la exposición a distintos estímulos y el aumento de conductas ritualistas o estereotipadas, lo que puede afectar al funcionamiento global. Por tanto, es posible que exista un solapamiento entre los síntomas del TEA y los de la ansiedad. En el TEA se han hallado anomalías estructurales y funcionales de la amígdala (41), lo que sugiere una afectación más extensa y mayores agresiones biológicas, que pueden manifestarse en una presentación clínica más grave.
+
+## Implicaciones e investigación futura
+
+El estudio tiene varias implicaciones clínicas. A la luz del hallazgo de que los síntomas de TDAH y ansiedad se relacionan con peores comportamientos adaptativos y con síntomas de autismo más graves según la percepción de los padres, resulta de suma importancia evaluar la sintomatología de TDAH y ansiedad durante el proceso diagnóstico del TEA. Dado que presentar síntomas de TDAH y/o ansiedad junto con el TEA se asocia con percepciones negativas de los padres sobre el funcionamiento de su hijo, se debe proporcionar apoyo y orientación a los padres.
+
+Además, dado que muchos niños en este estudio fueron diagnosticados primero con TDAH y solo más tarde con TEA, es posible que los profesionales se vieran influidos por los síntomas dominantes del TDAH y asociaran los síntomas de comunicación social y de RRB con el diagnóstico de TDAH. Una conclusión muy importante para pediatras del desarrollo y del comportamiento, neurólogos pediátricos y psiquiatras infantiles es considerar un posible diagnóstico de TEA cuando un niño pequeño muestra una sintomatología significativa de TDAH y también existen dificultades sociales y evidencia de comportamientos sensoriales o repetitivos y restringidos.
+
+A la luz de los hallazgos del estudio, será importante diagnosticar estas comorbilidades de forma temprana en los niños con TEA y explorar intervenciones médicas y conductuales eficaces para reducir el impacto de estas comorbilidades, lo que se espera que conduzca a un mejor funcionamiento.
+
+Los estudios futuros deberían explorar en mayor profundidad la presentación clínica en las mujeres. Además, sería interesante explorar el impacto de la medicación y de programas de intervención específicos para reducir la ansiedad sobre la presentación clínica de los niños con TEA y síntomas de TDAH y/o ansiedad. También es importante investigar las diferencias genéticas y de imagen entre los niños con TEA únicamente, con TEA y TDAH, y con TEA, TDAH y ansiedad.
+
+## Contribuciones de los autores
+
+EA, EB-I y DZ contribuyeron al diseño y la ejecución de la investigación, al análisis de los resultados y a la redacción del manuscrito.
+
+## Declaración de conflicto de intereses
+
+Los autores declaran que la investigación se llevó a cabo en ausencia de cualquier relación comercial o financiera que pudiera interpretarse como un posible conflicto de intereses.

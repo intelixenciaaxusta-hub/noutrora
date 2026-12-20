@@ -1,0 +1,15 @@
+# Variables locales y secretos
+*.env
+
+# Archivos temporales de sistema, Python y editores
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Borradores o material con copyright solo local (si se añadiera en el futuro)
+investigacion/privado/

@@ -1,0 +1,1100 @@
+/* ==========================================================================
+   Tenori_Nor — ESTANTERÍA DE ROTULADORES CLÁSICOS + VISOR 3D 360°
+   Reglas AGENTS.md: Cero colores, tamaños o radios literales fuera de :root.
+   Cero degradados, cero box-shadow, solo Estantería y Volver a estantería.
+   ========================================================================== */
+
+/* Tipografías libres autoalojadas (SIL OFL 1.1 — cero peticiones externas) */
+/* plus-jakarta-sans-latin-ext-300-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url("../fonts/plus-jakarta-sans-latin-ext-300-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* plus-jakarta-sans-latin-300-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url("../fonts/plus-jakarta-sans-latin-300-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* plus-jakarta-sans-latin-ext-600-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../fonts/plus-jakarta-sans-latin-ext-600-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* plus-jakarta-sans-latin-600-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* plus-jakarta-sans-latin-ext-700-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/plus-jakarta-sans-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* plus-jakarta-sans-latin-700-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* plus-jakarta-sans-latin-ext-800-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url("../fonts/plus-jakarta-sans-latin-ext-800-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* plus-jakarta-sans-latin-800-normal */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url("../fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* atkinson-hyperlegible-latin-ext-400-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* atkinson-hyperlegible-latin-400-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* atkinson-hyperlegible-latin-ext-400-italic */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* atkinson-hyperlegible-latin-400-italic */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* atkinson-hyperlegible-latin-ext-700-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* atkinson-hyperlegible-latin-700-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  /* Portada blanca pura y colores sólidos de los 9 rotuladores (también fondo de página) */
+  --surface-home: #FFFFFF;
+  --ink-fundamentos: #5C4E3C;
+  --ink-tea: #0E7C6B;
+  --ink-tdah: #B84214;
+  --ink-aacc-2e: #533E8E;
+  --ink-audhd: #16626E;
+  --ink-aprendizaje: #E0A822;
+  --ink-dispraxia: #26548A;
+  --ink-tourette-misofonia: #4C6B1E;
+  --ink-alexitimia-toc: #992E52;
+
+  /* Materiales del rotulador clásico (estilo Edding 1200) */
+  --marker-barrel: #141615;
+  --marker-shine: rgba(255, 255, 255, 0.24);
+  --marker-barrel-shine: rgba(255, 255, 255, 0.14);
+  --marker-print: rgba(255, 255, 255, 0.9);
+
+  /* Tokens base sobre blanco (portada) */
+  --bg-flood: var(--surface-home);
+  --panel-bg: rgba(20, 22, 21, 0.05);
+  --drawer-bg: #141615;
+  --drawer-ink: #FFFFFF;
+  --drawer-muted: rgba(255, 255, 255, 0.78);
+
+  /* Tinta y trazos (alto contraste) */
+  --ink: #141615;
+  --ink-muted: #565B58;
+  --ink-inverse: #FFFFFF;
+  --border: rgba(20, 22, 21, 0.2);
+  --border-strong: #141615;
+  --accent: #141615;
+  --accent-wash: rgba(20, 22, 21, 0.08);
+  --myth-ink: #141615;
+  --real-ink: #141615;
+
+  /* Tokens de alto contraste sobre fondos de color sólido oscuro */
+  --solid-ink: #FFFFFF;
+  --solid-ink-muted: rgba(255, 255, 255, 0.84);
+  --solid-ink-inverse: #141615;
+  --solid-border: rgba(255, 255, 255, 0.32);
+  --solid-border-strong: #FFFFFF;
+  --solid-panel: rgba(255, 255, 255, 0.09);
+  --solid-wash: rgba(255, 255, 255, 0.16);
+
+  /* Tokens de alto contraste sobre fondo sólido claro (ocre Dislexia) */
+  --light-flood-ink: #111312;
+  --light-flood-muted: rgba(17, 19, 18, 0.78);
+  --light-flood-inverse: #FFFFFF;
+  --light-flood-border: rgba(17, 19, 18, 0.28);
+  --light-flood-panel: rgba(17, 19, 18, 0.06);
+  --light-flood-wash: rgba(17, 19, 18, 0.11);
+
+  /* Tipografías */
+  --font-display: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Escala tipográfica */
+  --root-size: 16px;
+  --fs-wordmark: 2.35rem;
+  --fs-h1: 1.78rem;
+  --fs-h2: 1.2rem;
+  --fs-lead: 1.04rem;
+  --fs-body: 0.98rem;
+  --fs-small: 0.88rem;
+  --fs-caption: 0.76rem;
+  --fs-svg-brand: 9.5px;
+  --fs-svg-title: 15px;
+  --fs-svg-meta: 12px;
+  --fs-svg-stat: 20px;
+
+  --lh-tight: 1.12;
+  --lh-heading: 1.24;
+  --lh-body: 1.62;
+  --ls-wordmark: -0.035em;
+  --ls-heading: -0.016em;
+  --ls-caps: 0.05em;
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-heavy: 800;
+
+  /* Espaciado */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --space-2xl: 56px;
+
+  /* Radios y grosores */
+  --radius-panel: 12px;
+  --border-w: 1px;
+  --border-w-thick: 1.5px;
+
+  /* Dimensiones */
+  --max-page: 1220px;
+  --max-prose: 64ch;
+  --drawer-w: 350px;
+  --rack-marker-h: 300px;
+  --rack-marker-h-sm: 220px;
+  --stage-3d-h: 540px;
+  --stage-3d-h-sm: 380px;
+  --rack-col-min: 102px;
+  --part-icon-h: 24px;
+  --part-icon-h-sm: 18px;
+  --sticky-top: 96px;
+  --z-header: 90;
+}
+
+/* Inundación = mismo color sólido que el rotulador + texto de alto contraste */
+[data-section="home"] {
+  --bg-flood: var(--surface-home);
+}
+
+[data-section="fundamentos"],
+[data-section="tea"],
+[data-section="tdah"],
+[data-section="aacc-2e"],
+[data-section="audhd"],
+[data-section="dispraxia"],
+[data-section="tourette-misofonia"],
+[data-section="alexitimia-toc"] {
+  --ink: var(--solid-ink);
+  --ink-muted: var(--solid-ink-muted);
+  --ink-inverse: var(--solid-ink-inverse);
+  --border: var(--solid-border);
+  --border-strong: var(--solid-border-strong);
+  --accent: var(--solid-ink);
+  --accent-wash: var(--solid-wash);
+  --panel-bg: var(--solid-panel);
+  --myth-ink: var(--solid-ink);
+  --real-ink: var(--solid-ink);
+}
+
+[data-section="fundamentos"] { --bg-flood: var(--ink-fundamentos); }
+[data-section="tea"] { --bg-flood: var(--ink-tea); }
+[data-section="tdah"] { --bg-flood: var(--ink-tdah); }
+[data-section="aacc-2e"] { --bg-flood: var(--ink-aacc-2e); }
+[data-section="audhd"] { --bg-flood: var(--ink-audhd); }
+[data-section="dispraxia"] { --bg-flood: var(--ink-dispraxia); }
+[data-section="tourette-misofonia"] { --bg-flood: var(--ink-tourette-misofonia); }
+[data-section="alexitimia-toc"] { --bg-flood: var(--ink-alexitimia-toc); }
+
+[data-section="aprendizaje"] {
+  --bg-flood: var(--ink-aprendizaje);
+  --ink: var(--light-flood-ink);
+  --ink-muted: var(--light-flood-muted);
+  --ink-inverse: var(--light-flood-inverse);
+  --border: var(--light-flood-border);
+  --border-strong: var(--light-flood-ink);
+  --accent: var(--light-flood-ink);
+  --accent-wash: var(--light-flood-wash);
+  --panel-bg: var(--light-flood-panel);
+  --myth-ink: var(--light-flood-ink);
+  --real-ink: var(--light-flood-ink);
+}
+
+/* Mapeo de tinta para cada rotulador en la estantería */
+.ink-fundamentos { --mk-ink: var(--ink-fundamentos); }
+.ink-tea { --mk-ink: var(--ink-tea); }
+.ink-tdah { --mk-ink: var(--ink-tdah); }
+.ink-aacc-2e { --mk-ink: var(--ink-aacc-2e); }
+.ink-audhd { --mk-ink: var(--ink-audhd); }
+.ink-aprendizaje { --mk-ink: var(--ink-aprendizaje); }
+.ink-dispraxia { --mk-ink: var(--ink-dispraxia); }
+.ink-tourette-misofonia { --mk-ink: var(--ink-tourette-misofonia); }
+.ink-alexitimia-toc { --mk-ink: var(--ink-alexitimia-toc); }
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--root-size);
+  background-color: var(--bg-flood);
+  transition: background-color 0.32s ease;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-flood);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  transition: background-color 0.32s ease;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   CABECERA: SOLO Tenori_Nor Y ← Volver a estantería
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background-color: var(--bg-flood);
+  border-bottom: var(--border-w) solid var(--border);
+  transition: background-color 0.32s ease;
+}
+
+.header-inner {
+  max-width: var(--max-page);
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.wordmark-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--fs-wordmark);
+  font-weight: var(--fw-heavy);
+  letter-spacing: var(--ls-wordmark);
+  line-height: var(--lh-tight);
+  cursor: pointer;
+}
+
+.quiet-back {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+}
+
+.quiet-back:hover {
+  text-decoration: underline;
+}
+
+.wordmark-btn:focus-visible,
+.quiet-back:focus-visible,
+.marker-slot:focus-visible {
+  outline: var(--border-w-thick) solid var(--border-strong);
+  outline-offset: var(--space-2xs);
+}
+
+/* ==========================================================================
+   ESTADO 1: FILA DE ROTULADORES EN EL ESCRITORIO BLANCO
+   ========================================================================== */
+.main-stage {
+  width: 100%;
+  max-width: var(--max-page);
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg) var(--space-2xl);
+}
+
+.desk-rack {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: var(--space-md);
+  align-items: start;
+  padding-top: var(--space-xl);
+}
+
+.marker-slot {
+  background: none;
+  border: none;
+  padding: var(--space-xs) var(--space-2xs);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.shelf-marker {
+  height: var(--rack-marker-h);
+  width: auto;
+  display: block;
+  transition: transform 0.28s ease;
+}
+
+.marker-slot:hover .shelf-marker,
+.marker-slot:focus-visible .shelf-marker {
+  transform: translateY(calc(-1 * var(--space-md)));
+}
+
+.sm-ink { fill: var(--mk-ink); }
+.sm-ink-deep { fill: color-mix(in srgb, var(--mk-ink) 76%, var(--ink)); }
+.sm-barrel { fill: var(--marker-barrel); }
+.sm-shine { fill: var(--marker-shine); }
+.sm-barrel-shine { fill: var(--marker-barrel-shine); }
+.sm-brand {
+  fill: var(--marker-print);
+  font-family: var(--font-display);
+  font-size: var(--fs-svg-brand);
+  font-weight: var(--fw-bold);
+}
+
+.slot-label {
+  margin-top: var(--space-md);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+.slot-sub {
+  margin-top: var(--space-2xs);
+  font-size: var(--fs-caption);
+  color: var(--ink-muted);
+  line-height: var(--lh-heading);
+}
+
+/* ==========================================================================
+   ESTADO 2: VISOR 3D 360° + INFORMACIÓN POR PIEZA DESCOMPUESTA
+   ========================================================================== */
+.explorer-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.stage-column {
+  position: sticky;
+  top: var(--sticky-top);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.info-column {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.marker3d-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: var(--stage-3d-h);
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+
+.marker-callout {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+
+.marker-callout.visible {
+  opacity: 1;
+}
+
+.callout-line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: var(--border-w);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.callout-dot {
+  fill: var(--ink);
+}
+
+.callout-text {
+  fill: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+}
+
+.marker3d-stage canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.marker3d-stage:active {
+  cursor: grabbing;
+}
+
+/* Columna derecha: Información de la pieza activa */
+.info-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--border-w) solid var(--border);
+  margin-bottom: var(--space-lg);
+}
+
+.info-section-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+}
+
+.part-nav {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--space-xs);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.part-nav-btn {
+  background: none;
+  border: none;
+  border-bottom: var(--border-w-thick) solid transparent;
+  padding: var(--space-2xs) 0;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  opacity: 0.62;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.part-nav-btn:hover,
+.part-nav-btn:focus-visible {
+  opacity: 1;
+  transform: translateY(calc(-1 * var(--space-2xs) * 0.5));
+  outline: none;
+}
+
+.part-nav-btn.active {
+  opacity: 1;
+  border-bottom-color: var(--ink);
+}
+
+.part-svg {
+  height: var(--part-icon-h);
+  width: auto;
+  display: block;
+}
+
+.mp-cap,
+.mp-tip {
+  fill: var(--panel-bg);
+  stroke: var(--ink);
+  stroke-width: var(--border-w-thick);
+  stroke-linejoin: round;
+}
+
+.mp-barrel {
+  fill: var(--marker-barrel);
+  stroke: var(--ink);
+  stroke-width: var(--border-w);
+}
+
+.mp-cartridge {
+  fill: var(--accent-wash);
+  stroke: var(--ink);
+  stroke-width: var(--border-w);
+  stroke-dasharray: 3 2;
+}
+
+.mp-cartridge-core {
+  stroke: var(--ink);
+  stroke-width: var(--border-w-thick);
+}
+
+.mp-shine {
+  fill: var(--marker-shine);
+}
+
+.mp-barrel-shine {
+  fill: var(--marker-barrel-shine);
+}
+
+.mp-seam {
+  stroke: var(--border);
+  stroke-width: var(--border-w);
+}
+
+.part-nav-btn.active .mp-cap,
+.part-nav-btn.active .mp-tip,
+.part-nav-btn.active .mp-cartridge {
+  fill: var(--ink);
+}
+
+.part-nav-btn.active .mp-cartridge-core {
+  stroke: var(--ink-inverse);
+}
+
+.part-nav-btn.active .mp-barrel {
+  stroke-width: var(--border-w-thick);
+}
+
+.section-headline {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-heading);
+  margin: 0 0 var(--space-lg);
+  max-width: var(--max-prose);
+}
+
+.section-headline strong {
+  font-weight: var(--fw-bold);
+}
+
+.part-heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-heading);
+  margin: 0 0 var(--space-lg);
+}
+
+.part-points {
+  margin: 0 0 var(--space-lg);
+  padding-left: var(--space-lg);
+  display: grid;
+  gap: var(--space-md);
+  max-width: var(--max-prose);
+}
+
+/* Palabras subrayadas clicables */
+.inline-link {
+  background: none;
+  border: none;
+  border-bottom: var(--border-w-thick) solid var(--accent);
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+}
+
+.inline-link:hover,
+.inline-link:focus-visible {
+  background-color: var(--ink);
+  color: var(--ink-inverse);
+  border-bottom-color: var(--ink);
+  outline: none;
+}
+
+/* Cifras clave */
+.specs-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: var(--border-w) dashed var(--border);
+  border-bottom: var(--border-w) dashed var(--border);
+  margin-bottom: var(--space-lg);
+}
+
+.spec-cell {
+  padding: var(--space-sm);
+  border-right: var(--border-w) dashed var(--border);
+}
+
+.spec-cell:last-child {
+  border-right: none;
+}
+
+.spec-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--lh-tight);
+}
+
+.spec-lbl {
+  display: block;
+  font-size: var(--fs-caption);
+  color: var(--ink-muted);
+  margin-top: var(--space-2xs);
+}
+
+/* Diagrama visual SVG */
+.diagram-sheet {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md);
+  background-color: var(--panel-bg);
+  border: var(--border-w) solid var(--border);
+  border-radius: var(--radius-panel);
+}
+
+.diagram-caption {
+  font-size: var(--fs-caption);
+  color: var(--ink-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.diagram-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.svg-frame {
+  fill: transparent;
+  stroke: var(--border);
+  stroke-width: var(--border-w);
+}
+
+.svg-frame-strong {
+  fill: var(--accent-wash);
+  stroke: var(--border-strong);
+  stroke-width: var(--border-w-thick);
+}
+
+.svg-line {
+  stroke: var(--border-strong);
+  stroke-width: var(--border-w-thick);
+}
+
+.svg-line-dashed {
+  stroke: var(--border);
+  stroke-width: var(--border-w);
+  stroke-dasharray: 4 4;
+}
+
+.svg-fill-ink { fill: var(--ink); }
+.svg-fill-accent { fill: var(--accent); }
+.svg-fill-soft { fill: var(--border); }
+
+.svg-title {
+  fill: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--fs-svg-title);
+  font-weight: var(--fw-bold);
+}
+
+.svg-meta {
+  fill: var(--ink-muted);
+  font-family: var(--font-body);
+  font-size: var(--fs-svg-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+.svg-stat {
+  fill: var(--accent);
+  font-family: var(--font-display);
+  font-size: var(--fs-svg-stat);
+  font-weight: var(--fw-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mito vs Realidad */
+.myth-reality-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: var(--border-w) dashed var(--border);
+  border-bottom: var(--border-w) dashed var(--border);
+}
+
+.mr-cell {
+  padding: var(--space-md);
+}
+
+.mr-cell:first-child {
+  border-right: var(--border-w) dashed var(--border);
+}
+
+.mr-cell p {
+  margin: var(--space-2xs) 0 0;
+  font-size: var(--fs-small);
+}
+
+.mr-tag {
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+}
+
+.mr-tag-myth { color: var(--myth-ink); }
+.mr-tag-real { color: var(--real-ink); }
+
+/* Estudios completos desplegables dentro de Tapa contraria */
+.editorial-accordions {
+  margin-top: var(--space-lg);
+  border-top: var(--border-w) solid var(--border);
+}
+
+.editorial-row {
+  border-bottom: var(--border-w) solid var(--border);
+}
+
+.editorial-row summary {
+  list-style: none;
+  padding: var(--space-md) 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.editorial-row summary::-webkit-details-marker {
+  display: none;
+}
+
+.editorial-row summary::after {
+  content: "+";
+  font-weight: var(--fw-light);
+  font-size: var(--fs-h2);
+  color: var(--ink-muted);
+}
+
+.editorial-row[open] summary::after {
+  content: "−";
+}
+
+.editorial-row-body {
+  padding: 0 0 var(--space-lg);
+}
+
+.inline-study-authors {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--fs-small);
+  color: var(--ink-muted);
+}
+
+.study-tabs {
+  display: flex;
+  gap: var(--space-lg);
+  border-bottom: var(--border-w) dashed var(--border);
+  margin-bottom: var(--space-md);
+}
+
+.study-tab {
+  background: none;
+  border: none;
+  border-bottom: var(--border-w-thick) solid transparent;
+  padding: 0 0 var(--space-xs);
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+}
+
+.study-tab.active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+.inline-study-prose {
+  max-width: var(--max-prose);
+}
+
+.inline-study-prose h3 {
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  margin: var(--space-lg) 0 var(--space-xs);
+  scroll-margin-top: var(--sticky-top);
+}
+
+.inline-study-prose p,
+.inline-study-prose li {
+  font-size: var(--fs-small);
+  margin: 0 0 var(--space-sm);
+}
+
+.inline-study-prose ul {
+  padding-left: var(--space-lg);
+}
+
+.study-toc {
+  margin: 0 0 var(--space-md);
+  padding: var(--space-xs) 0;
+  border-bottom: var(--border-w) dashed var(--border);
+}
+
+.study-toc summary {
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+  color: var(--ink-muted);
+  padding: var(--space-2xs) 0;
+}
+
+.study-toc summary::-webkit-details-marker {
+  display: none;
+}
+
+.study-toc summary::after {
+  content: none;
+}
+
+.study-toc ol {
+  margin: var(--space-xs) 0 0;
+  padding-left: var(--space-lg);
+  display: grid;
+  gap: var(--space-2xs);
+}
+
+.study-toc a {
+  color: var(--ink);
+  font-size: var(--fs-small);
+  text-decoration: none;
+  border-bottom: var(--border-w) solid var(--border);
+}
+
+.study-toc a:hover,
+.study-toc a:focus-visible {
+  border-bottom-color: var(--ink);
+  outline: none;
+}
+
+.inline-study-legal {
+  margin-top: var(--space-md);
+  padding-top: var(--space-xs);
+  border-top: var(--border-w) dashed var(--border);
+  font-size: var(--fs-caption);
+  color: var(--ink-muted);
+}
+
+.inline-study-legal a {
+  color: var(--ink);
+}
+
+.inline-copy-btn {
+  background: none;
+  border: none;
+  border-bottom: var(--border-w) solid var(--border);
+  padding: 0;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.inline-copy-btn:hover,
+.inline-copy-btn:focus-visible {
+  border-bottom-color: var(--ink);
+  outline: none;
+}
+
+/* Nota breve al pinchar una palabra subrayada (alto contraste sobre cualquier color) */
+.term-drawer {
+  position: fixed;
+  right: var(--space-lg);
+  bottom: var(--space-lg);
+  width: min(var(--drawer-w), calc(100vw - var(--space-xl)));
+  background-color: var(--drawer-bg);
+  color: var(--drawer-ink);
+  border: var(--border-w) solid var(--drawer-muted);
+  border-radius: var(--radius-panel);
+  padding: var(--space-lg);
+  z-index: 120;
+}
+
+.term-drawer .quiet-close,
+.term-drawer .drawer-tagline {
+  color: var(--drawer-muted);
+}
+
+.term-drawer .inline-link {
+  border-bottom-color: var(--drawer-ink);
+}
+
+.drawer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xs);
+}
+
+.drawer-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  margin: 0;
+}
+
+.quiet-close {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--ink-muted);
+  font-size: var(--fs-body);
+  cursor: pointer;
+}
+
+.drawer-tagline {
+  margin: 0 0 var(--space-xs);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-small);
+  color: var(--accent);
+}
+
+.drawer-body {
+  margin: 0;
+  font-size: var(--fs-small);
+}
+
+/* Responsive */
+@media (max-width: 1020px) {
+  .desk-rack {
+    grid-template-columns: repeat(auto-fit, minmax(var(--rack-col-min), 1fr));
+    row-gap: var(--space-xl);
+  }
+  .explorer-grid {
+    grid-template-columns: 1fr;
+  }
+  .stage-column {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  .shelf-marker {
+    height: var(--rack-marker-h-sm);
+  }
+  .marker3d-stage {
+    height: var(--stage-3d-h-sm);
+  }
+  .part-svg {
+    height: var(--part-icon-h-sm);
+  }
+  .myth-reality-strip {
+    grid-template-columns: 1fr;
+  }
+  .mr-cell:first-child {
+    border-right: none;
+    border-bottom: var(--border-w) dashed var(--border);
+  }
+}
