@@ -2,7 +2,7 @@ name: Despregar Web en GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "tenorinor"]
   workflow_dispatch:
 
 permissions:
@@ -18,8 +18,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar código fonte
+      - name: Descargar código fonte (main)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -29,6 +31,18 @@ jobs:
       - name: Executar probas e empaquetar web oficial
         run: |
           python3 scripts/package_web.py
+
+      - name: Integrar Tenori_Nor en dist/noutrora.es/tenorinor
+        run: |
+          git fetch origin tenorinor:refs/remotes/origin/tenorinor || true
+          if git rev-parse --verify refs/remotes/origin/tenorinor:web >/dev/null 2>&1; then
+            mkdir -p dist/noutrora.es/tenorinor
+            git archive refs/remotes/origin/tenorinor:web | tar -x -C dist/noutrora.es/tenorinor
+            rm -f dist/noutrora.es/tenorinor/README.md
+            echo "✅ Tenori_Nor integrado en dist/noutrora.es/tenorinor"
+          else
+            echo "ℹ️ Rama tenorinor (web/) aínda non publicada en origin; omítese /tenorinor."
+          fi
 
       - name: Subir artefacto para GitHub Pages
         uses: actions/upload-pages-artifact@v3
@@ -45,4 +59,3 @@ jobs:
       - name: Publicar en GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-

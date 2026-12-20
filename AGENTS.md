@@ -34,3 +34,6 @@ Antes de modificar `config/noutrora.cfg` ou `config/chrome.css` para cambiar a i
 | `scripts/run_tests.py` | Suite de probas unitarias (`--real` engade verificación headless en Firefox). |
 | `scripts/inspect_browser.py` | Inspector Marionette headless para DOM/Shadow DOM, JS `chrome` e capturas. |
 | `./run.sh` | Arranca o navegador real (`--clean` borra `profile-test/` antes de abrir). |
+
+## 5. Subproxectos Publicados baixo `noutrora.es` (Cartafoles Separados)
+* **`noutrora.es/tenorinor` (`Tenori_Nor`):** Proxecto irmán de investigación e divulgación sobre neurodiverxencia (coordinado por **Doutor Balche**). Mantense no seu propio cartafol independente `/home/lois/Documentos/Tenori_nor_Phsyco` formando parte deste mesmo repositorio (`intelixenciaaxusta-hub/noutrora.git`) mediante `git worktree` na rama dedicada `tenorinor`, sen mesturar ficheiros na raíz de `main` nin en `INCLUDED_PATHS` dos instaladores do navegador. No despregamento de GitHub Pages (`.github/workflows/pages.yml`), unicamente o seu directorio `web/` intégrase en `dist/noutrora.es/tenorinor/`.
