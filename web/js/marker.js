@@ -3,8 +3,9 @@
 (function () {
   function renderShelfMarker(options) {
     const o = Object.assign({ ink: "tea", label: "TEA" }, options || {});
+    const aria = o.alt || `Rotulador ${o.label}`;
     return `
-      <svg class="shelf-marker ink-${o.ink}" viewBox="0 0 64 410" role="img" aria-label="Rotulador ${o.label}">
+      <svg class="shelf-marker ink-${o.ink}" viewBox="0 0 64 410" role="img" aria-label="${aria}">
         <!-- Tapa opaca biselada más larga y lisa (sin arito inferior) -->
         <path d="M18 112 L18 42 Q18 16 44 6 L46 6 L46 112 Z" class="sm-ink"/>
         <rect x="22" y="28" width="3.5" height="78" rx="1.75" class="sm-shine"/>
@@ -41,17 +42,17 @@
       `
     },
     body: {
-      vb: "0 0 96 28",
+      vb: "0 0 156 28",
       svg: `
-        <rect x="2" y="6" width="92" height="16" rx="1.2" class="mp-barrel"/>
-        <rect x="6" y="8.5" width="84" height="2.2" rx="1.1" class="mp-barrel-shine"/>
+        <rect x="2" y="6" width="152" height="16" rx="1.2" class="mp-barrel"/>
+        <rect x="6" y="8.5" width="144" height="2.2" rx="1.1" class="mp-barrel-shine"/>
       `
     },
     cartridge: {
-      vb: "0 0 60 28",
+      vb: "0 0 128 28",
       svg: `
-        <rect x="2" y="9" width="56" height="10" rx="2" class="mp-cartridge"/>
-        <line x1="8" y1="14" x2="52" y2="14" class="mp-cartridge-core"/>
+        <rect x="2" y="9" width="124" height="10" rx="2" class="mp-cartridge"/>
+        <line x1="8" y1="14" x2="120" y2="14" class="mp-cartridge-core"/>
       `
     },
     endcap: {

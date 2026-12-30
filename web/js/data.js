@@ -1,4 +1,4 @@
-// Datos de las 9 Secciones (Rotuladores), Diagramas Visuales, Profundización Total y Glosario Hipertextual
+// Datos de los 12 Rotuladores y 4 Cápsulas de Tratamientos, Diagramas Visuales, Profundización Total y Glosario Hipertextual
 // Regla de diseño (AGENTS.md / DESIGN.md): Cero colores, tamaños o radios literales aquí; todo usa clases semánticas CSS (:root).
 // Sintaxis hipertextual: [[id-destino|texto clicable]]
 
@@ -92,6 +92,46 @@ const GLOSSARY = {
     term: "Alta Sensibilidad (PAS / SPS)",
     tagline: "Rasgo temperamental de procesamiento sensorial profundo.",
     short: "No es un diagnóstico clínico en DSM/CIE. Muchas personas adultas que se reconocen primero como PAS descubren más tarde un perfil completo de [[tea|TEA camuflado]], [[tdah|TDAH]] o [[aacc-2e|Altas Capacidades]]."
+  },
+  "automedicacion": {
+    term: "Automedicación neurodivergente",
+    tagline: "Usar sustancias o conductas para regular un sistema nervioso al límite.",
+    short: "No nace del vicio ni de buscar fiesta: en [[adicciones|adultos neurodivergentes]] (Weir et al., 2021), el consumo busca hasta 8,89 veces más gestionar síntomas, frenar la sobrecarga sensorial o sostener el camuflaje social cuando faltan apoyos adecuados."
+  },
+  "paralisis-ejecutiva": {
+    term: "Parálisis ejecutiva (vs. pereza)",
+    tagline: "Querer empezar una tarea, sufrir culpa y no lograr activar el arranque.",
+    short: "En la pereza, la persona descansa a gusto sin hacer nada. En la parálisis ejecutiva e inercia autista, la mente grita «hazlo ya» pero la red de inicio no arranca («como un ordenador sin RAM»). Se resuelve con [[organizacion|micro-pasos visibles y autocompasión]], no con la etiqueta de «vago»."
+  },
+  "injusticia-epistemica": {
+    term: "Injusticia epistémica (no ser escuchado)",
+    tagline: "Cuando el entorno descarta tu experiencia real como exageración o excusa.",
+    short: "En Holden y Kobayashi-Wood (2025, N = 28), el 89 % había sido desestimada por los demás y el 82 % invalidada en consulta médica. Esa invalidación crónica erosiona la confianza en uno mismo y alimenta el miedo al rechazo en [[entorno|familia y amistades]]."
+  },
+  "body-doubling": {
+    term: "Body doubling (presencia ancla)",
+    tagline: "Arrancar tareas bloqueadas gracias a la compañía tranquila de otra persona.",
+    short: "Trabajar, ordenar o contestar trámites con alguien cerca en silencio (o en videollamada) reduce la fricción de las [[funciones-ejecutivas|funciones ejecutivas]] sin sensación de vigilancia ni juicio, clave dentro de [[organizacion|Organización y Mente]]."
+  },
+  "mentalizacion": {
+    term: "Mentalización explícita y autocompasión",
+    tagline: "Poner en palabras el estado propio y ajeno sin adivinar indirectas ni castigarse.",
+    short: "Nijhof et al. (2018) muestran en fMRI que los adultos autistas rinden igual que los neurotípicos al mentalizar, sobre todo cuando las reglas son claras. Combinada con autocompasión (Beaton et al., 2022), desactiva la hipercrítica interna en [[organizacion|Organización y Mente]]."
+  },
+  "profarmaco": {
+    term: "Profármaco de liberación prolongada",
+    tagline: "Una molécula inactiva al tragarla que el propio cuerpo activa poco a poco.",
+    short: "La lisdexanfetamina (por ejemplo, en cápsulas bicapa identificadas con el código S489) se ingiere unida a un aminoácido y el organismo libera el principio activo de forma gradual a lo largo del día, reduciendo picos bruscos en el [[tdah|TDAH]] (Quintero et al., 2022)."
+  },
+  "control-cardiovascular": {
+    term: "Control cardiovascular",
+    tagline: "Tomar tensión arterial y pulso de forma regular durante el seguimiento.",
+    short: "El metaanálisis de Hennissen et al. (2017, 18 ensayos, N = 5.837) observó subidas medias pequeñas en tensión o pulso con [[med-estimulantes|estimulantes]] y atomoxetina. En la mayoría son leves, pero el control médico periódico permite detectar pronto a quien sea más sensible."
+  },
+  "tratamiento-multimodal": {
+    term: "Enfoque multimodal",
+    tagline: "Combinar apoyos del entorno, hábitos externos, terapia y, si procede, medicación.",
+    short: "Todas las guías coinciden en que ningún fármaco sustituye la psicoeducación ni las [[organizacion|prótesis ejecutivas externas]]: la medicación puede bajar el ruido interno, pero los hábitos y el entorno adaptado construyen el bienestar real."
   }
 };
 
@@ -110,7 +150,7 @@ const SECTIONS = [
     diagramTitle: "Perfil neurotípico («llano») frente a perfil neurodivergente («en picos»)",
     diagramSvg: `
       <svg viewBox="0 0 640 240" class="diagram-svg" role="img" aria-label="Comparativa de barras entre perfil cognitivo llano y perfil en picos">
-        <rect x="12" y="16" width="292" height="208" rx="6" class="svg-frame"/>
+        <rect x="12" y="16" width="292" height="208" class="svg-frame"/>
         <text x="28" y="44" class="svg-meta">PERFIL NEUROTÍPICO · LLANO</text>
         <line x1="28" y1="182" x2="288" y2="182" class="svg-line"/>
         <line x1="28" y1="114" x2="288" y2="114" class="svg-line-dashed"/>
@@ -123,7 +163,7 @@ const SECTIONS = [
         <text x="183" y="202" text-anchor="middle" class="svg-meta">Rutina</text>
         <text x="243" y="202" text-anchor="middle" class="svg-meta">Filtro</text>
 
-        <rect x="336" y="16" width="292" height="208" rx="6" class="svg-frame-strong"/>
+        <rect x="336" y="16" width="292" height="208" class="svg-frame-strong"/>
         <text x="352" y="44" class="svg-meta">PERFIL NEURODIVERGENTE · EN PICOS</text>
         <line x1="352" y1="182" x2="612" y2="182" class="svg-line"/>
         <line x1="352" y1="114" x2="612" y2="114" class="svg-line-dashed"/>
@@ -153,7 +193,7 @@ const SECTIONS = [
         points: [
           "Supera el viejo choque entre el modelo puramente médico («hay piezas rotas que curar») y la idea ingenua de que «es un superpoder sin dificultades».",
           "Reconoce diferencias neurobiológicas reales, pero demuestra que la discapacidad emerge del desajuste con entornos modernos hiperestimulantes, sedentarios y burocráticos.",
-          "Muchas depresiones y ansiedades en adultos neurodivergentes son reactivas: fruto de años recibiendo el mensaje «esfuérzate más» sin comprender su perfil cognitivo."
+          "Muchas depresiones y ansiedades en adultos neurodivergentes son reactivas: fruto de años recibiendo el mensaje «esfuérzate más» sin comprender su perfil cognitivo —una [[injusticia-epistemica|invalidación crónica]] que analizamos en [[entorno|Familia y Amigos]]."
         ]
       },
       {
@@ -188,7 +228,7 @@ const SECTIONS = [
     diagramTitle: "Modelo en 3 etapas del camuflaje social autista (Hull et al., 2017)",
     diagramSvg: `
       <svg viewBox="0 0 640 235" class="diagram-svg" role="img" aria-label="Diagrama de las tres etapas del camuflaje en el autismo: motivos, técnicas y costes">
-        <rect x="12" y="24" width="184" height="186" rx="6" class="svg-frame"/>
+        <rect x="12" y="24" width="184" height="186" class="svg-frame"/>
         <text x="26" y="50" class="svg-meta">MOTIVACIÓN</text>
         <line x1="26" y1="62" x2="180" y2="62" class="svg-line-dashed"/>
         <text x="26" y="88" class="svg-title">Encajar y estar a salvo</text>
@@ -198,7 +238,7 @@ const SECTIONS = [
 
         <line x1="196" y1="117" x2="228" y2="117" class="svg-line"/>
 
-        <rect x="228" y="24" width="184" height="186" rx="6" class="svg-frame-strong"/>
+        <rect x="228" y="24" width="184" height="186" class="svg-frame-strong"/>
         <text x="242" y="50" class="svg-meta">CAMUFLAJE ACTIVO</text>
         <line x1="242" y1="62" x2="396" y2="62" class="svg-line-dashed"/>
         <text x="242" y="88" class="svg-title">Masking + Reglas</text>
@@ -208,7 +248,7 @@ const SECTIONS = [
 
         <line x1="412" y1="117" x2="444" y2="117" class="svg-line"/>
 
-        <rect x="444" y="24" width="184" height="186" rx="6" class="svg-frame"/>
+        <rect x="444" y="24" width="184" height="186" class="svg-frame"/>
         <text x="458" y="50" class="svg-meta">COSTE INTERNO</text>
         <line x1="458" y1="62" x2="612" y2="62" class="svg-line-dashed"/>
         <text x="458" y="88" class="svg-title">Burnout e invisibilidad</text>
@@ -248,7 +288,7 @@ const SECTIONS = [
         title: "Qué ayuda de verdad (y qué evitar)",
         points: [
           "No forzar jamás a «dejar de hacer [[stimming|stimming]]» si no es autolesivo ni daña a terceros (Kapp et al., 2019): actúa como metrónomo regulador frente a la sobrecarga sensorial y emocional; prohibirlo acelera el [[burnout|burnout autista]].",
-          "Anticipar cambios, reducir ruido/iluminación agresiva, permitir tiempos de soledad reparadora tras eventos sociales y comunicarse sin dobles sentidos."
+          "Anticipar cambios, reducir ruido/iluminación agresiva, permitir tiempos de soledad reparadora tras eventos sociales y comunicarse sin dobles sentidos (pautas ampliadas en [[entorno|Familia y Amigos]])."
         ]
       }
     ],
@@ -268,19 +308,19 @@ const SECTIONS = [
     diagramTitle: "Los 3 componentes independientes del TDAH (Sjöwall et al., 2013)",
     diagramSvg: `
       <svg viewBox="0 0 640 230" class="diagram-svg" role="img" aria-label="Tres pilares independientes del TDAH y salto en precisión diagnóstica">
-        <rect x="12" y="20" width="192" height="122" rx="6" class="svg-frame"/>
+        <rect x="12" y="20" width="192" height="122" class="svg-frame"/>
         <text x="26" y="46" class="svg-meta">ORGANIZADOR</text>
         <text x="26" y="72" class="svg-title">Funciones ejecutivas</text>
         <text x="26" y="98" class="svg-meta">Memoria de trabajo,</text>
         <text x="26" y="118" class="svg-meta">inhibición y flexibilidad.</text>
 
-        <rect x="224" y="20" width="192" height="122" rx="6" class="svg-frame"/>
+        <rect x="224" y="20" width="192" height="122" class="svg-frame"/>
         <text x="238" y="46" class="svg-meta">BATERÍA</text>
         <text x="238" y="72" class="svg-title">Energía variable</text>
         <text x="238" y="98" class="svg-meta">Variabilidad de reacción:</text>
         <text x="238" y="118" class="svg-meta">rapidez ↔ desconexión.</text>
 
-        <rect x="436" y="20" width="192" height="122" rx="6" class="svg-frame-strong"/>
+        <rect x="436" y="20" width="192" height="122" class="svg-frame-strong"/>
         <text x="450" y="46" class="svg-meta">VOLUMEN</text>
         <text x="450" y="72" class="svg-title">Regulación emocional</text>
         <text x="450" y="98" class="svg-meta">Intensidad en frustración</text>
@@ -322,7 +362,7 @@ const SECTIONS = [
         points: [
           "El abordaje basado en evidencia es un traje a medida multimodal: psicoeducación familiar/personal, entrenamiento en rutinas y organización visual, adaptaciones escolares/laborales y, cuando está indicado por especialista, medicación individualizada (metilfenidato/lisdexanfetamina o no estimulantes como atomoxetina/guanfacina; Cortese et al., 2018, 133 ensayos clínicos).",
           "La medicación mejora el foco, pero no construye hábitos por sí sola: el andamiaje práctico (temporizadores visuales, dividir tareas en micro-pasos y acompañamiento silencioso) es igual de necesario.",
-          "Grandes registros poblacionales confirman que el tratamiento adecuado reduce un 43–45 % las lesiones en niños, reduce un 58 % los accidentes graves de tráfico en adultos, previene depresión posterior y protege frente al abuso de sustancias."
+          "Grandes registros poblacionales confirman que el tratamiento adecuado reduce un 43–45 % las lesiones en niños, reduce un 58 % los accidentes graves de tráfico en adultos, previene depresión posterior y protege frente a las [[adicciones|adicciones y la automedicación]]."
         ]
       }
     ],
@@ -342,7 +382,7 @@ const SECTIONS = [
     diagramTitle: "Los 3 modos de enmascaramiento en la Doble Excepcionalidad (Beckmann y Minnaert, 2018)",
     diagramSvg: `
       <svg viewBox="0 0 640 230" class="diagram-svg" role="img" aria-label="Tres perfiles de ocultamiento en doble excepcionalidad">
-        <rect x="12" y="22" width="192" height="184" rx="6" class="svg-frame"/>
+        <rect x="12" y="22" width="192" height="184" class="svg-frame"/>
         <text x="26" y="48" class="svg-meta">TAPA EL TALENTO</text>
         <line x1="26" y1="60" x2="188" y2="60" class="svg-line-dashed"/>
         <text x="26" y="88" class="svg-title">Solo se ve el fallo</text>
@@ -350,7 +390,7 @@ const SECTIONS = [
         <text x="26" y="136" class="svg-meta">baja las notas y oculta</text>
         <text x="26" y="156" class="svg-meta">su alta capacidad real.</text>
 
-        <rect x="224" y="22" width="192" height="184" rx="6" class="svg-frame"/>
+        <rect x="224" y="22" width="192" height="184" class="svg-frame"/>
         <text x="238" y="48" class="svg-meta">TAPA EL DÉFICIT</text>
         <line x1="238" y1="60" x2="400" y2="60" class="svg-line-dashed"/>
         <text x="238" y="88" class="svg-title">Compensa hasta caer</text>
@@ -358,7 +398,7 @@ const SECTIONS = [
         <text x="238" y="136" class="svg-meta">problema; si falla, le</text>
         <text x="238" y="156" class="svg-meta">dicen «no te esfuerzas».</text>
 
-        <rect x="436" y="22" width="192" height="184" rx="6" class="svg-frame-strong"/>
+        <rect x="436" y="22" width="192" height="184" class="svg-frame-strong"/>
         <text x="450" y="48" class="svg-meta">EFECTO MEDIA</text>
         <line x1="450" y1="60" x2="612" y2="60" class="svg-line-dashed"/>
         <text x="450" y="88" class="svg-title">Ambos se anulan</text>
@@ -417,19 +457,19 @@ const SECTIONS = [
     diagramTitle: "Tensión interna y efecto aditivo de la ansiedad en AuDHD (Avni et al., 2018)",
     diagramSvg: `
       <svg viewBox="0 0 640 230" class="diagram-svg" role="img" aria-label="Intersección entre TEA y TDAH y efecto sobre autonomía diaria">
-        <rect x="12" y="20" width="240" height="132" rx="6" class="svg-frame"/>
+        <rect x="12" y="20" width="240" height="132" class="svg-frame"/>
         <text x="26" y="46" class="svg-meta">POLO AUTISTA (TEA)</text>
         <text x="26" y="74" class="svg-title">Previsibilidad y calma</text>
         <text x="26" y="102" class="svg-meta">• Necesita rutina clara</text>
         <text x="26" y="124" class="svg-meta">• Foco profundo (monotropismo)</text>
 
-        <rect x="388" y="20" width="240" height="132" rx="6" class="svg-frame"/>
+        <rect x="388" y="20" width="240" height="132" class="svg-frame"/>
         <text x="402" y="46" class="svg-meta">POLO TDAH</text>
         <text x="402" y="74" class="svg-title">Estímulo e impulso</text>
         <text x="402" y="102" class="svg-meta">• La rutina aburre rápido</text>
         <text x="402" y="124" class="svg-meta">• Salto constante de ideas</text>
 
-        <rect x="232" y="44" width="176" height="84" rx="6" class="svg-frame-strong"/>
+        <rect x="232" y="44" width="176" height="84" class="svg-frame-strong"/>
         <text x="320" y="74" text-anchor="middle" class="svg-stat">62,7 %</text>
         <text x="320" y="98" text-anchor="middle" class="svg-meta">CO-OCURRENCIA</text>
         <text x="320" y="114" text-anchor="middle" class="svg-meta">EN MUESTRA TEA</text>
@@ -466,7 +506,7 @@ const SECTIONS = [
       {
         title: "Ajustes para equilibrar ambos polos",
         points: [
-          "«Rutinas flexibles por menús»: mantener una estructura fija que dé calma al polo TEA, pero con 2 o 3 opciones rotativas dentro para dar novedad al polo TDAH.",
+          "«Rutinas flexibles por menús»: mantener una estructura fija que dé calma al polo TEA, pero con 2 o 3 opciones rotativas dentro para dar novedad al polo TDAH (más herramientas prácticas en [[organizacion|Organización y Mente]]).",
           "Tratar y reducir prioritariamente la ansiedad y la sobrecarga sensorial para recuperar energía en las tareas cotidianas."
         ]
       }
@@ -487,7 +527,7 @@ const SECTIONS = [
     diagramTitle: "Los 3 predictores universales y el factor protector (Snowling y Melby-Lervåg, 2016)",
     diagramSvg: `
       <svg viewBox="0 0 640 225" class="diagram-svg" role="img" aria-label="Tres bases de decodificación lectora y factor protector del vocabulario oral">
-        <rect x="12" y="20" width="186" height="130" rx="6" class="svg-frame-strong"/>
+        <rect x="12" y="20" width="186" height="130" class="svg-frame-strong"/>
         <text x="26" y="46" class="svg-meta">NÚCLEO SONORO</text>
         <text x="26" y="74" class="svg-title">Fonología</text>
         <text x="26" y="100" class="svg-meta">Conciencia de fonemas</text>
@@ -495,7 +535,7 @@ const SECTIONS = [
 
         <line x1="198" y1="85" x2="226" y2="85" class="svg-line"/>
 
-        <rect x="226" y="20" width="186" height="130" rx="6" class="svg-frame"/>
+        <rect x="226" y="20" width="186" height="130" class="svg-frame"/>
         <text x="240" y="46" class="svg-meta">CONEXIÓN RÁPIDA</text>
         <text x="240" y="74" class="svg-title">Símbolos + RAN</text>
         <text x="240" y="100" class="svg-meta">Conocimiento de letras</text>
@@ -503,7 +543,7 @@ const SECTIONS = [
 
         <line x1="412" y1="85" x2="440" y2="85" class="svg-line"/>
 
-        <rect x="440" y="20" width="188" height="130" rx="6" class="svg-frame"/>
+        <rect x="440" y="20" width="188" height="130" class="svg-frame"/>
         <text x="454" y="46" class="svg-meta">FACTOR PROTECTOR</text>
         <text x="454" y="74" class="svg-title">Vocabulario oral</text>
         <text x="454" y="100" class="svg-meta">Permite apoyarse en el</text>
@@ -562,14 +602,14 @@ const SECTIONS = [
     diagramTitle: "Integración cognitivo-motora en el TDC (Subara-Zukic et al., 2022)",
     diagramSvg: `
       <svg viewBox="0 0 640 225" class="diagram-svg" role="img" aria-label="Comparativa entre modelo interno predictivo automatizado y control consciente en dispraxia">
-        <rect x="12" y="20" width="292" height="140" rx="6" class="svg-frame"/>
+        <rect x="12" y="20" width="292" height="140" class="svg-frame"/>
         <text x="28" y="46" class="svg-meta">MOVIMIENTO AUTOMATIZADO</text>
         <line x1="28" y1="58" x2="288" y2="58" class="svg-line-dashed"/>
         <text x="28" y="86" class="svg-title">Mapa predictivo rápido</text>
         <text x="28" y="112" class="svg-meta">El cerebelo anticipa el gesto;</text>
         <text x="28" y="132" class="svg-meta">la mente queda libre para hablar.</text>
 
-        <rect x="336" y="20" width="292" height="140" rx="6" class="svg-frame-strong"/>
+        <rect x="336" y="20" width="292" height="140" class="svg-frame-strong"/>
         <text x="352" y="46" class="svg-meta">DISPRAXIA · TDC (d = 0,79)</text>
         <line x1="352" y1="58" x2="612" y2="58" class="svg-line-dashed"/>
         <text x="352" y="86" class="svg-title">Control visual manual</text>
@@ -629,12 +669,12 @@ const SECTIONS = [
     diagramTitle: "Ciclo del tic crónico y circuito neuropsicológico de la misofonía",
     diagramSvg: `
       <svg viewBox="0 0 640 225" class="diagram-svg" role="img" aria-label="Flujo del impulso premonitorio en Tourette y alarma auditiva en misofonía">
-        <rect x="12" y="18" width="616" height="88" rx="6" class="svg-frame"/>
+        <rect x="12" y="18" width="616" height="88" class="svg-frame"/>
         <text x="28" y="44" class="svg-meta">SÍNDROME DE TOURETTE · EVOLUCIÓN VITAL (Evans et al., 2016)</text>
         <text x="28" y="72" class="svg-title">Impulso premonitorio  →  Tic motor o vocal  →  Alivio momentáneo</text>
         <text x="28" y="94" class="svg-meta">Infancia: pesa más el TDAH asociado  |  Adultez: pesan más la ansiedad y el desgaste de contenerlos.</text>
 
-        <rect x="12" y="122" width="616" height="88" rx="6" class="svg-frame-strong"/>
+        <rect x="12" y="122" width="616" height="88" class="svg-frame-strong"/>
         <text x="28" y="148" class="svg-meta">MISOFONÍA · PROCESAMIENTO CENTRAL (Jager et al., 2020 · n = 575)</text>
         <text x="28" y="176" class="svg-title">Sonido cotidiano (masticar, clic)  →  Alarma límbica  →  Rabia o huida</text>
         <text x="28" y="198" class="svg-meta">Audiometría normal (solo 1 % hiperacusia): no es daño del oído, es hiperconexión emocional-sensorial.</text>
@@ -689,14 +729,14 @@ const SECTIONS = [
     diagramTitle: "Diferencia funcional TEA vs. TOC y prevalencia de alexitimia (Kinnaird 2019; Martin 2020)",
     diagramSvg: `
       <svg viewBox="0 0 640 230" class="diagram-svg" role="img" aria-label="Comparativa entre rutina autista y compulsión TOC, y datos de alexitimia">
-        <rect x="12" y="18" width="294" height="128" rx="6" class="svg-frame-strong"/>
+        <rect x="12" y="18" width="294" height="128" class="svg-frame-strong"/>
         <text x="28" y="44" class="svg-meta">RUTINA / REPETICIÓN EN TEA</text>
         <line x1="28" y1="56" x2="290" y2="56" class="svg-line-dashed"/>
         <text x="28" y="82" class="svg-title">Motor: Calma y regulación</text>
         <text x="28" y="106" class="svg-meta">Aporta orden, placer o alivio</text>
         <text x="28" y="126" class="svg-meta">sensorial (egosintónico).</text>
 
-        <rect x="334" y="18" width="294" height="128" rx="6" class="svg-frame"/>
+        <rect x="334" y="18" width="294" height="128" class="svg-frame"/>
         <text x="350" y="44" class="svg-meta">COMPULSIÓN EN EL TOC</text>
         <line x1="350" y1="56" x2="612" y2="56" class="svg-line-dashed"/>
         <text x="350" y="82" class="svg-title">Motor: Miedo intrusivo</text>
@@ -737,11 +777,446 @@ const SECTIONS = [
       {
         title: "Claves prácticas de regulación",
         points: [
-          "Para la alexitimia: chequear primero necesidades físicas básicas (agua, comida, ruido, descanso) cuando aparece irritabilidad sin causa aparente, y usar ruedas visuales de sensaciones corporales en vez de preguntar «¿qué sientes?» en frío.",
+          "Para la alexitimia: chequear primero necesidades físicas básicas (agua, comida, ruido, descanso) cuando aparece irritabilidad sin causa aparente, y usar ruedas visuales de sensaciones corporales en vez de preguntar «¿qué sientes?» en frío (enlazado con la [[mentalizacion|mentalización explícita]]).",,
           "Para TOC + neurodivergencia: diferenciar explícitamente en una lista «rutinas que me dan paz» (protegerlas) frente a «rituales que me dan miedo si no hago» (tratarlos gradualmente)."
         ]
       }
     ],
     studyIds: ["kinnaird-2019", "martin-2020"]
+  },
+  {
+    id: "adicciones",
+    name: "Adicciones en ND",
+    subtitle: "Refugio y Dopamina",
+    essence: "No es vicio ni falta de carácter: suele ser [[automedicacion|automedicación sensorial]], anestesia del <em>masking</em> o búsqueda rápida de dopamina.",
+    specs: [
+      { label: "Automedicación TEA", value: "8,89×" },
+      { label: "Muestra TEA", value: "N = 2.386" },
+      { label: "Muestra TDAH", value: "N = 1.517" }
+    ],
+    headline: "En adultos neurodivergentes, las adicciones con sustancia y de pantalla rara vez empiezan por fiesta: operan como <strong>alivio rápido</strong> frente a la sobrecarga, la [[paralisis-ejecutiva|parálisis ejecutiva]] y años de vergüenza acumulada.",
+    diagramTitle: "Dos puertas de entrada y el bucle de vergüenza (Weir 2021; Romo 2018; Kronenberg 2014)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 235" class="diagram-svg" role="img" aria-label="Dos mecanismos de adicción en neurodivergencia y el círculo de vergüenza">
+        <rect x="12" y="18" width="292" height="118" class="svg-frame-strong"/>
+        <text x="28" y="44" class="svg-meta">TEA / AuDHD · ANESTESIA (Weir 2021)</text>
+        <line x1="28" y1="56" x2="288" y2="56" class="svg-line-dashed"/>
+        <text x="28" y="84" class="svg-title">8,89× más automedicación</text>
+        <text x="28" y="108" class="svg-meta">Menos uso social (OR 0,34); más uso para</text>
+        <text x="28" y="124" class="svg-meta">conducta (OR 8,89) y salud mental (3,08).</text>
+
+        <rect x="336" y="18" width="292" height="118" class="svg-frame"/>
+        <text x="352" y="44" class="svg-meta">TDAH · DOPAMINA RÁPIDA (Romo 2018)</text>
+        <line x1="352" y1="56" x2="612" y2="56" class="svg-line-dashed"/>
+        <text x="352" y="84" class="svg-title">Sustancias y pantallas</text>
+        <text x="352" y="108" class="svg-meta">Alcohol dep. (AOR 4,08), Internet (3,87),</text>
+        <text x="352" y="124" class="svg-meta">compras (3,38) y comida (2,27).</text>
+
+        <line x1="12" y1="158" x2="628" y2="158" class="svg-line-dashed"/>
+        <text x="12" y="188" class="svg-title">Sobrecarga o vacío  →  Alivio rápido  →  Caída de rutina  →  Vergüenza  →  Más refugio</text>
+        <text x="12" y="212" class="svg-meta">Kronenberg et al. (2014, n = 23): la culpa sostiene el bucle; entender el neurotipo abre la salida.</text>
+      </svg>
+    `,
+    myth: "«Si un adulto con TDAH o autismo desarrolla una adicción es por vicio o por falta de voluntad.»",
+    reality: "Las personas autistas consumen menos por diversión social (OR 0,34), pero casi 9 veces más para gestionar síntomas y 3 veces más para sobrellevar su salud mental.",
+    deepDive: [
+      {
+        title: "Automedicación silenciosa frente a sobrecarga y camuflaje",
+        points: [
+          "En el estudio de métodos mixtos de Weir, Allison y Baron-Cohen (2021, <em>The Lancet Psychiatry</em>, N = 2.386), las personas autistas presentaron menos consumo regular de alcohol (OR 0,69) y menos <em>binge-drinking</em> (OR 0,38), desmontando el estereotipo del exceso festivo.",
+          "Sin embargo, al analizar las razones cualitativas (N = 919), reportaron 8,89 veces más uso para gestionar su conducta/síntomas, 3,08 veces más para sostener su salud mental y 6,56 veces más respuestas atípicas a las sustancias.",
+          "También mostraron el cuádruple de vulnerabilidad social frente al consumo (OR 4,16), porque presionar para «encajar» o no detectar señales de riesgo deja más expuesta a la persona."
+        ]
+      },
+      {
+        title: "Adicciones comportamentales y poliadicción en el TDAH adulto",
+        points: [
+          "En el estudio multicéntrico de Romo et al. (2018, N = 1.517 adultos jóvenes), el probable TDAH (5,6 %) no solo multiplicó el riesgo de alcohol peligroso (AOR 2,47) y dependencia (AOR 4,08), sino también adicciones sin sustancia.",
+          "Destacaron el uso problemático de Internet (AOR 3,87), las compras compulsivas en línea (AOR 3,38), la adicción a la comida (AOR 2,27) y el juego en línea (21,5 % frente a 13,0 %).",
+          "Detrás suele acumularse desgaste real: el 42,2 % había repetido curso (frente a 25,7 %) y reportó el doble de dificultades financieras (AOR 2,04), alimentando la búsqueda de alivio inmediato."
+        ]
+      },
+      {
+        title: "El bucle oculto: diferencias entre TDAH+TCS y TEA+TCS",
+        points: [
+          "Kronenberg et al. (2014, n = 23) entrevistaron a pacientes adultos en tratamiento por adicción con TDAH o TEA coexistentes y describieron un círculo vicioso común: «maraña de pensamientos y emociones», consumo ambiguo que calma al instante, pérdida de estructura diaria y más angustia.",
+          "El motor varía según el neurotipo: en TDAH+TCS predomina la impulsividad y la falta de planificación; en TEA+TCS predomina la pasividad, la falta de iniciativa y la dificultad para iniciar rutinas alternativas sin apoyo.",
+          "Sin diagnóstico, muchos adultos se sienten «rotos» o «[[paralisis-ejecutiva|vagos]]» y se aíslan aún más, reforzando la dependencia."
+        ]
+      },
+      {
+        title: "Cómo romper el ciclo sin culpa ni castigo",
+        points: [
+          "En Weir et al. (2021), varios adultos destacaron que recibir el diagnóstico fue decisivo para reducir o abandonar el consumo: por primera vez entendieron qué estaban intentando anestesiar.",
+          "No basta con prohibir la sustancia o la pantalla: hay que cubrir la función que cumplía (descanso sensorial real, límites de demandas, diagnóstico y tratamiento médico del [[tdah|TDAH]] y [[organizacion|sistemas externos visibles]])."
+        ]
+      }
+    ],
+    studyIds: ["weir-2021", "kronenberg-2014", "romo-2018"]
+  },
+  {
+    id: "entorno",
+    name: "Familia y Amigos",
+    subtitle: "Mente ND y Escucha",
+    essence: "Traductor para no neurodivergentes: lo que hay detrás de «eres vago», la [[injusticia-epistemica|herida de no ser escuchado]] y cómo acompañar sin juzgar.",
+    specs: [
+      { label: "Desestimadas", value: "89 %" },
+      { label: "Sesgo visual NT", value: "2–10 s" },
+      { label: "Sesgo en texto", value: "0 diff." }
+    ],
+    headline: "A menudo una persona no neurodivergente cree ver pereza o frialdad, cuando por dentro hay <strong>parálisis ejecutiva</strong>, sobrecarga sensorial y años de <strong>miedo a no ser escuchada</strong> ni querida sin máscara.",
+    diagramTitle: "Traductor rápido para personas no neurodivergentes (Sasson 2017; Holden 2025)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 238" class="diagram-svg" role="img" aria-label="Comparativa entre lo que interpreta el entorno neurotípico y lo que ocurre dentro de la mente neurodivergente">
+        <rect x="12" y="16" width="292" height="142" class="svg-frame"/>
+        <text x="28" y="42" class="svg-meta">LO QUE VE EL ENTORNO</text>
+        <line x1="28" y1="54" x2="288" y2="54" class="svg-line-dashed"/>
+        <text x="28" y="82" class="svg-title">«Eres vago / excusas»</text>
+        <text x="28" y="108" class="svg-meta">«No me miras, pareces frío»</text>
+        <text x="28" y="130" class="svg-meta">«Exageras, eso nos pasa a todos»</text>
+
+        <rect x="336" y="16" width="292" height="142" class="svg-frame-strong"/>
+        <text x="352" y="42" class="svg-meta">LO QUE PASA POR DENTRO</text>
+        <line x1="352" y1="54" x2="612" y2="54" class="svg-line-dashed"/>
+        <text x="352" y="82" class="svg-title">Bloqueo + sobrecarga</text>
+        <text x="352" y="108" class="svg-meta">Apartar mirada = liberar RAM para oírte</text>
+        <text x="352" y="130" class="svg-meta">Miedo al rechazo y agotamiento de máscara</text>
+
+        <line x1="12" y1="176" x2="628" y2="176" class="svg-line-dashed"/>
+        <text x="12" y="202" class="svg-meta">SASSON 2017: Juicio negativo en 2–10 s (d = 2,96), pero leyendo el texto escrito el sesgo desaparece (p = 0,32).</text>
+        <text x="12" y="222" class="svg-meta">HOLDEN 2025 (N = 28): 89 % desestimadas por otros · 79 % llamadas «vaga», «difícil» o «rara» en casa o escuela.</text>
+      </svg>
+    `,
+    myth: "«Si te importara de verdad, me mirarías a los ojos, te acordarías y no pondrías excusas.»",
+    reality: "Lo que parece desinterés o pereza suele ser gestión sensorial y [[paralisis-ejecutiva|parálisis ejecutiva]]; leer el mensaje sin prejuicios no verbales iguala la conexión.",
+    deepDive: [
+      {
+        title: "La herida invisible de no ser escuchado y «eres vago»",
+        points: [
+          "En Holden y Kobayashi-Wood (2025, <em>Scientific Reports</em>, N = 28 mujeres con diagnóstico tardío de TDAH, edad media 38,8 años), el 89 % reportó haber sido desestimada por los demás a lo largo de su vida.",
+          "En contextos no médicos (familia, escuela, pareja y trabajo), el 86 % sufrió invalidación y el 79 % fue criticada o etiquetada como «vaga», «difícil» o «rara». En consulta médica, el 82 % vivió barreras o minimización (68 % desestimadas al buscar diagnóstico; 39 % <em>gaslighting</em>).",
+          "El impacto afectó al sentido del yo (96 %), bienestar mental (96 %), amistades (81 %) y familia (81 %): muchas crecieron creyendo que eran el problema hasta recibir el diagnóstico."
+        ]
+      },
+      {
+        title: "Cómo explicar a un no neurodivergente qué ocurre en los primeros segundos",
+        points: [
+          "Sasson et al. (2017, tres estudios independientes) demostraron que observadores neurotípicos forman primeras impresiones menos favorables en solo 2 a 10 segundos ante el estilo no verbal autista (mirada, postura, prosodia; <em>d</em> = 2,96 en «raro/torpe»).",
+          "Dato liberador: al leer únicamente la transcripción escrita —sin voz ni imagen—, el prejuicio desapareció por completo (<em>p</em> = 0,32). Nunca se valoró menos la inteligencia (<em>p</em> = 0,38) ni la honestidad (<em>p</em> = 0,89).",
+          "Además, repetir fotos no borró el sesgo: reducir la soledad (54,5 frente a 40,2) exige que familiares y amigos aprendan a mirar más allá del gesto automático."
+        ]
+      },
+      {
+        title: "El desgaste de convivir con reglas no escritas",
+        points: [
+          "En Crompton et al. (2020, n = 12 adultos autistas), las relaciones con familiares y amigos neurotípicos se describieron como valiosas pero agotadoras por la presión de enmascarar y la dificultad de no entender indirectas.",
+          "En contraste, estar con otros pares neurodivergentes ofreció alivio inmediato («nunca me di cuenta de que todo el mundo se sentía tan bien así»): poder ser directo, hacer pausas y no fingir contacto visual.",
+          "Esta brecha conecta directamente con la [[doble-empatia|doble empatía]]: ambos neurotipos necesitan traducir sus códigos, no obligar a uno solo a fingir."
+        ]
+      },
+      {
+        title: "Pautas concretas para familiares, pareja y amigos",
+        points: [
+          "Comunicación explícita: pide exactamente lo que necesitas sin indirectas ni silencios de castigo, y pregunta «¿qué parte de empezar te atasca?» en vez de decir «hazlo ya».",
+          "Validar antes de corregir: creer a la persona cuando dice que le desborda un ruido, una llamada o una tarea desactiva la [[injusticia-epistemica|herida de invalidación]] y reduce el riesgo de [[adicciones|escape compulsivo]].",
+          "En crisis (<em>meltdown</em>/<em>shutdown</em>): cero interrogatorios, bajar luces y ruido, retirar demandas inmediatas y respetar el espacio pactado. En casa, pactar tareas por energía y recordatorios visibles sin reproche."
+        ]
+      }
+    ],
+    studyIds: ["crompton-2020", "holden-2025", "sasson-2017"]
+  },
+  {
+    id: "organizacion",
+    name: "Organización y Mente",
+    subtitle: "Sistemas y Mentalización",
+    essence: "Prótesis ejecutivas externas (Gestión de Metas, [[body-doubling|body doubling]]), [[mentalizacion|mentalización explícita]] y autocompasión.",
+    specs: [
+      { label: "Seguimiento GMT", value: "6 meses" },
+      { label: "Vía autocompasión", value: "75,7 %" },
+      { label: "Acierto ToM TEA", value: "96,5 %" }
+    ],
+    headline: "Las agendas neurotípicas fallan porque exigen memoria interna y culpa. Lo que funciona de verdad es <strong>sacar el orden fuera de la cabeza</strong>, usar <strong>mentalización explícita</strong> y desactivar la voz de «soy vago».",
+    diagramTitle: "Protocolo en 5 pasos GMT + Mentalización en 3 pasos (Jensen 2021; Beaton 2022; Nijhof 2018)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 232" class="diagram-svg" role="img" aria-label="Flujo de gestión de metas en cinco pasos y evidencia de autocompasión y mentalización">
+        <rect x="12" y="18" width="616" height="96" class="svg-frame-strong"/>
+        <text x="28" y="44" class="svg-meta">GESTIÓN DE METAS (GMT · Jensen et al., 2021 · Seguimiento a 6 meses)</text>
+        <text x="28" y="76" class="svg-title">1. PARAR   →   2. Meta real   →   3. Subpasos   →   4. Revisar   →   5. Ajustar</text>
+        <text x="28" y="98" class="svg-meta">Productividad vital AAQoL: +12,52 puntos · Fallos cotidianos CFQ: −7,61 puntos.</text>
+
+        <rect x="12" y="130" width="298" height="86" class="svg-frame"/>
+        <text x="28" y="156" class="svg-meta">AUTOCOMPASIÓN (Beaton 2022 · n = 856)</text>
+        <text x="28" y="182" class="svg-title">~75,7 % del efecto en bienestar</text>
+        <text x="28" y="202" class="svg-meta">y ~46,9 % en malestar emocional (SEM).</text>
+
+        <rect x="330" y="130" width="298" height="86" class="svg-frame"/>
+        <text x="346" y="156" class="svg-meta">MENTALIZACIÓN (Nijhof 2018 · fMRI)</text>
+        <text x="346" y="182" class="svg-title">95,4–96,5 % de acierto igual</text>
+        <text x="346" y="202" class="svg-meta">Explicitar reglas descarga la incertidumbre.</text>
+      </svg>
+    `,
+    myth: "«Si no te funciona una agenda clásica o procrastinas, te falta disciplina y organización.»",
+    reality: "Los cerebros neurodivergentes necesitan <strong>prótesis externas visibles</strong> y un diálogo interno compasivo: la vergüenza bloquea la corteza prefrontal; la claridad la activa.",
+    deepDive: [
+      {
+        title: "Entrenamiento en Gestión de Metas (GMT): resultados a 6 meses",
+        points: [
+          "En Jensen et al. (2021, <em>Frontiers in Psychology</em>, n = 21 adultos con TDAH con seguimiento completo a 6 meses), 9 sesiones grupales semanales de Gestión de Metas mejoraron de forma sostenida la inhibición, la flexibilidad y la planificación cotidiana.",
+          "La mecánica central es simple y repetible: <strong>PARAR y respirar → comprobar qué está pasando → definir la meta visible → partirla en submetas mínimas → revisar si sigues en rumbo</strong>.",
+          "En vida diaria bajaron los despistes cognitivos (CFQ: −7,61 puntos a 6 meses), subió la productividad vital (AAQoL: +12,52 puntos) y mejoró la calidad de vida total (+8,24)."
+        ]
+      },
+      {
+        title: "Prótesis ejecutivas para el día a día",
+        points: [
+          "Contra la [[ceguera-temporal|ceguera temporal]]: temporizadores visuales donde el tiempo se ve menguar, alarmas con verbo de acción («salir ahora» en vez de «cita 18:00») y bloques cortos con pausas reales.",
+          "Regla «si no se ve, desaparece»: cestas abiertas en lugar de cajones opacos, máximo tres prioridades visibles al día y un menú de tareas clasificado por batería (alta, media y reserva).",
+          "[[body-doubling|Body doubling]] (presencia ancla tranquila) para tareas burocráticas o domésticas que disparan [[paralisis-ejecutiva|parálisis ejecutiva]]."
+        ]
+      },
+      {
+        title: "Mentalización explícita: leer por dentro y por fuera sin adivinar",
+        points: [
+          "En el estudio fMRI de Nijhof et al. (2018, N = 45), los adultos autistas mostraron distinta activación en la red automática (rTPJ y polo temporal anterior derecho), pero alcanzaron <strong>idéntico acierto conductual</strong> (95,4 % espontánea; 96,5 % explícita).",
+          "Además, explicitar la pregunta sobre la creencia del otro activó la corteza frontal media izquierda: poner las cosas en palabras claras permite resolver malentendidos con menor desgaste.",
+          "Chequeo rápido en 3 pasos antes de discutir o paralizarse: <strong>1) Cuerpo</strong> (hambre, sed, ruido, sueño) → <strong>2) Carga ejecutiva</strong> (saturación de cambios) → <strong>3) Necesidad o miedo real</strong> expresado en una frase directa."
+        ]
+      },
+      {
+        title: "Autocompasión: desactivar la hipercrítica interna",
+        points: [
+          "Beaton, Sirois y Milne (2022, n = 856; 543 adultos con TDAH) demostraron mediante ecuaciones estructurales que la autocompasión media alrededor del <strong>75,7 %</strong> del efecto total del TDAH sobre el bienestar (β indirecto −2,56 de −3,38) y del <strong>46,9 %</strong> sobre el malestar emocional (β indirecto 1,00 de 2,13).",
+          "Cambiar «soy un desastre vago» por «mi freno ejecutivo hoy está saturado; ¿qué micro-paso de 2 minutos cabe ahora?» baja la vergüenza y libera energía para actuar.",
+          "Combinada con el acompañamiento de [[entorno|familia y amigos]], reduce el desgaste que empuja a las [[adicciones|adicciones de escape]]."
+        ]
+      }
+    ],
+    studyIds: ["jensen-2021", "beaton-2022", "nijhof-2018"]
+  },
+  {
+    id: "med-estimulantes",
+    kind: "capsule",
+    pillTag: "TDAH",
+    name: "Estimulantes TDAH",
+    subtitle: "Metilfenidato y lisdexanfetamina",
+    essence: "Son la primera línea farmacológica estudiada en el [[tdah|TDAH]] dentro de un [[tratamiento-multimodal|enfoque multimodal]], nunca como sustituto de apoyos ni hábitos.",
+    specs: [
+      { label: "Eficacia núcleo", value: "DME 0,49" },
+      { label: "Emoción (MPH)", value: "DME 0,34" },
+      { label: "Seguimiento", value: "Pulso y PA" }
+    ],
+    headline: "Los estimulantes no «apagan» la personalidad: <strong>mejoran la disponibilidad de dopamina y noradrenalina</strong> para sostener el foco y amortiguar el desgaste ejecutivo cuando el especialista lo considera indicado.",
+    diagramTitle: "Perfil comparativo y efectos más vigilados (Cortese 2018; Jaeschke 2021; Hennissen 2017)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 228" class="diagram-svg" role="img" aria-label="Comparativa divulgativa de metilfenidato y lisdexanfetamina en TDAH y variables de control médico">
+        <rect x="12" y="18" width="298" height="96" class="svg-frame-strong"/>
+        <text x="28" y="44" class="svg-meta">METILFENIDATO (MPH)</text>
+        <text x="28" y="72" class="svg-title">Bloquea recaptación DA / NA</text>
+        <text x="28" y="96" class="svg-meta">Adultos: núcleo DME 0,49 · emoción 0,34</text>
+
+        <rect x="330" y="18" width="298" height="96" class="svg-frame-strong"/>
+        <text x="346" y="44" class="svg-meta">LISDEXANFETAMINA (LDX · p. ej. S489)</text>
+        <text x="346" y="72" class="svg-title">Profármaco de acción gradual</text>
+        <text x="346" y="96" class="svg-meta">Se activa poco a poco en el organismo.</text>
+
+        <rect x="12" y="130" width="616" height="80" class="svg-frame"/>
+        <text x="28" y="156" class="svg-meta">SEGUIMIENTO MÉDICO HABITUAL (Jaeschke 2021 · Hennissen 2017)</text>
+        <text x="28" y="184" class="svg-title">Apetito (~20 %) · Boca seca (15 %) · Palpitaciones (13 %) · Pulso y PA</text>
+      </svg>
+    `,
+    myth: "«Son pastillas para obedecer o convertir a una persona neurodivergente en alguien sin chispa.»",
+    reality: "Los ensayos clínicos y registros muestran que, bien ajustados, ayudan a regular atención y emociones y <strong>reducen el riesgo de accidentes, lesiones y [[adicciones|automedicación]]</strong>.",
+    deepDive: [
+      {
+        title: "Cómo actúan por dentro (metilfenidato y lisdexanfetamina)",
+        points: [
+          "El <strong>metilfenidato</strong> inhibe principalmente la recaptación de dopamina y noradrenalina en las sinapsis, mejorando el foco y la regulación emocional en adultos (Jaeschke et al., 2021).",
+          "La <strong>lisdexanfetamina</strong> funciona como un [[profarmaco|profármaco de liberación prolongada]]: las cápsulas bicapa de colores (por ejemplo las conocidas <em>S489</em> en distintas presentaciones comerciales) sirven solo para distinguir concentraciones con seguridad visual, nunca para automedicarse.",
+          "Quintero et al. (2022) recuerdan que aún faltan más estudios moleculares comparativos en humanos, lo que explica por qué cada cerebro responde distinto y hace falta un ajuste médico individual."
+        ]
+      },
+      {
+        title: "Seguimiento médico, aviso divulgativo y estudios abiertos",
+        points: [
+          "Se requiere [[control-cardiovascular|control cardiovascular]] periódico (tensión arterial y frecuencia cardíaca): el metaanálisis de Hennissen et al. (2017, 18 ensayos, N = 5.837) halló aumentos medios pequeños, aunque un 2 % interrumpió por sensibilidad individual.",
+          "En personas con [[audhd|AuDHD]], Hellings (2023) señala que la respuesta y tolerabilidad al metilfenidato suelen ser más variables que en el [[tdah|TDAH]] solo.",
+          "<em>Contenido estrictamente divulgativo:</em> aquí explicamos cómo estudia la ciencia estas familias, sin recomendar dosis ni sustituir nunca la valoración médica."
+        ]
+      }
+    ],
+    studyIds: ["cortese-2018", "jaeschke-2021", "quintero-2022", "hennissen-2017"]
+  },
+  {
+    id: "med-no-estimulantes",
+    kind: "capsule",
+    pillTag: "Alfa-2",
+    name: "No estimulantes",
+    subtitle: "Atomoxetina, guanfacina y clonidina",
+    essence: "Alternativas de acción continua cuando los [[med-estimulantes|estimulantes]] no se toleran, no bastan o coexisten [[tourette-misofonia|tics]] o [[audhd|TEA]].",
+    specs: [
+      { label: "Ensayos red", value: "133 ECA" },
+      { label: "N card. (ATX)", value: "5.837" },
+      { label: "Coexistencia", value: "Tics / TEA" }
+    ],
+    headline: "No todo apoyo farmacológico en el [[tdah|TDAH]] es un estimulante: <strong>atomoxetina, guanfacina y clonidina</strong> ofrecen vías distintas con efecto gradual y sin picos bruscos.",
+    diagramTitle: "Cuándo suelen estudiarse y qué vía utilizan (Cortese 2018; Roessner 2022; Hellings 2023)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 228" class="diagram-svg" role="img" aria-label="Resumen de atomoxetina, guanfacina y clonidina en neurodivergencia">
+        <rect x="12" y="18" width="298" height="192" class="svg-frame-strong"/>
+        <text x="28" y="48" class="svg-meta">INHIBIDOR NORADRENALINA</text>
+        <text x="28" y="80" class="svg-title">Atomoxetina (ATX)</text>
+        <text x="28" y="114" class="svg-meta">• Alternativa cuando estimulantes</text>
+        <text x="28" y="138" class="svg-meta">  no encajan o hay ansiedad marcada.</text>
+        <text x="28" y="168" class="svg-meta">• Requiere vigilar pulso y PA</text>
+        <text x="28" y="190" class="svg-meta">  (Hennissen et al., 2017).</text>
+
+        <rect x="330" y="18" width="298" height="192" class="svg-frame"/>
+        <text x="346" y="48" class="svg-meta">AGONISTAS ALFA-2</text>
+        <text x="346" y="80" class="svg-title">Guanfacina y Clonidina</text>
+        <text x="346" y="114" class="svg-meta">• Útiles en hiperactividad e</text>
+        <text x="346" y="138" class="svg-meta">  impulsividad y en TEA + TDAH.</text>
+        <text x="346" y="168" class="svg-meta">• Recomendadas en guías ESSTS</text>
+        <text x="346" y="190" class="svg-meta">  si coexisten tics / Tourette.</text>
+      </svg>
+    `,
+    myth: "«Si un estimulante no sienta bien, significa que no hay más opciones médicas estudiadas.»",
+    reality: "Las guías internacionales incluyen <strong>opciones no estimulantes con sólida base científica</strong>, especialmente valiosas cuando conviven [[tourette-misofonia|Tourette]], insomnio o sensibilidad sensorial alta.",
+    deepDive: [
+      {
+        title: "Cómo actúan por dentro (noradrenalina y receptores alfa-2)",
+        points: [
+          "La <strong>atomoxetina</strong> inhibe la recaptación de noradrenalina de forma continua a lo largo del día, sin perfil estimulante clásico.",
+          "La <strong>guanfacina</strong> y la <strong>clonidina</strong> actúan como agonistas de los receptores alfa-2 adrenérgicos: moderan la excitación simpática y ayudan a frenar impulsividad, hiperactividad y tics asociados.",
+          "En población con [[tea|TEA]] y síntomas de [[tdah|TDAH]], Hellings (2023) destaca que la guanfacina mejora la hiperactividad de manera comparable a la población neurotípica."
+        ]
+      },
+      {
+        title: "Seguimiento médico, aviso divulgativo y estudios abiertos",
+        points: [
+          "Con atomoxetina se realiza [[control-cardiovascular|control cardiovascular]] (subidas medias pequeñas de presión arterial y frecuencia cardíaca en Hennissen et al., 2017).",
+          "Con clonidina y guanfacina los médicos suelen vigilar somnolencia, mareos o bajadas de tensión, evitando siempre suspensiones bruscas sin supervisión.",
+          "<em>Contenido estrictamente divulgativo:</em> no constituye receta ni guía de dosificación; consulta siempre a tu médico o psiquiatra."
+        ]
+      }
+    ],
+    studyIds: ["cortese-2018", "hennissen-2017", "hellings-2023", "roessner-2022"]
+  },
+  {
+    id: "med-tea-sueno",
+    kind: "capsule",
+    pillTag: "TEA",
+    name: "TEA, calma y sueño",
+    subtitle: "Melatonina, risperidona y aripiprazol",
+    essence: "<strong>No existe ningún fármaco para los rasgos nucleares del [[tea|TEA]].</strong> La medicación solo aborda síntomas concretos como insomnio persistente o irritabilidad grave.",
+    specs: [
+      { label: "Rasgo nuclear", value: "0 fármacos" },
+      { label: "ECA ISRS TEA", value: "15 ensayos" },
+      { label: "Sueño TEA", value: "Melatonina" }
+    ],
+    headline: "La ciencia es muy clara: <strong>ninguna pastilla «cura» el autismo</strong>. Cuando se valora medicación, se dirige a necesidades muy concretas —sueño, irritabilidad grave o crisis— protegiendo siempre el bienestar global.",
+    diagramTitle: "Qué cuenta con respaldo sólido y qué tiene evidencia mixta en TEA (Lalanne 2021; Deb 2021; Hellings 2023)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 228" class="diagram-svg" role="img" aria-label="Evidencia de melatonina, antipsicóticos atípicos e ISRS en el espectro autista">
+        <rect x="12" y="18" width="196" height="190" class="svg-frame-strong"/>
+        <text x="26" y="46" class="svg-meta">SUEÑO</text>
+        <text x="26" y="76" class="svg-title">Melatonina</text>
+        <text x="26" y="110" class="svg-meta">Bien validada y tolerada</text>
+        <text x="26" y="132" class="svg-meta">en latencia y calidad</text>
+        <text x="26" y="154" class="svg-meta">del sueño en TEA</text>
+        <text x="26" y="184" class="svg-meta">(Lalanne et al., 2021).</text>
+
+        <rect x="222" y="18" width="196" height="190" class="svg-frame"/>
+        <text x="236" y="46" class="svg-meta">IRRITABILIDAD GRAVE</text>
+        <text x="236" y="76" class="svg-title">Risp. / Aripiprazol</text>
+        <text x="236" y="110" class="svg-meta">Únicos con aprobación</text>
+        <text x="236" y="132" class="svg-meta">FDA para irritabilidad</text>
+        <text x="236" y="154" class="svg-meta">grave. Vigilancia de peso</text>
+        <text x="236" y="184" class="svg-meta">y perfil metabólico.</text>
+
+        <rect x="432" y="18" width="196" height="190" class="svg-frame"/>
+        <text x="446" y="46" class="svg-meta">ISRS / ANSIOLÍTICOS</text>
+        <text x="446" y="76" class="svg-title">Evidencia mixta</text>
+        <text x="446" y="110" class="svg-meta">15 ECA (N = 958) sin</text>
+        <text x="446" y="132" class="svg-meta">diferencia clara frente</text>
+        <text x="446" y="154" class="svg-meta">a placebo en escalas</text>
+        <text x="446" y="184" class="svg-meta">(Deb et al., 2021).</text>
+      </svg>
+    `,
+    myth: "«Existen medicamentos para quitar los rasgos autistas o hacer que una persona autista deje de serlo.»",
+    reality: "Ni los fármacos actuales ni la oxitocina modifican el núcleo autista. El eje real son el entorno amable, la comunicación explícita y, si hace falta, <strong>apoyar el sueño o síntomas secundarios graves</strong>.",
+    deepDive: [
+      {
+        title: "Cómo actúan por dentro (ritmo circadiano y modulación dopaminérgica)",
+        points: [
+          "La <strong>melatonina</strong> regula el reloj biológico; en personas con [[tea|TEA]] se ha descrito menor secreción endógena y sus formulaciones de liberación inmediata o prolongada acortan el tiempo para dormirse (Lalanne et al., 2021).",
+          "<strong>Risperidona</strong> y <strong>aripiprazol</strong> actúan sobre receptores de dopamina y serotonina para amortiguar la irritabilidad y agresividad grave cuando el [[burnout|agotamiento]], el entorno o la frustración desbordan los apoyos conductuales.",
+          "Los <strong>ISRS</strong> (como citalopram o fluoxetina) mostraron poca eficacia para conductas repetitivas y mayor sensibilidad a efectos adversos en varios ensayos de TEA (Deb et al., 2021; Hellings, 2023)."
+        ]
+      },
+      {
+        title: "Seguimiento médico, aviso divulgativo y estudios abiertos",
+        points: [
+          "La melatonina requiere valorar hora de toma, tipo de liberación e interacciones (como tabaco o anticonceptivos orales). Los antipsicóticos exigen controles regulares de peso, metabolismo y somnolencia.",
+          "En un [[tratamiento-multimodal|enfoque multimodal]], antes de añadir medicación se revisa si hay dolor no expresado ([[alexitimia-toc|alexitimia]]), falta de sueño o sobrecarga sensorial.",
+          "<em>Contenido estrictamente divulgativo:</em> no sustituye nunca una valoración médica individual."
+        ]
+      }
+    ],
+    studyIds: ["lalanne-2021", "hellings-2023", "deb-2021"]
+  },
+  {
+    id: "med-tics-animo",
+    kind: "capsule",
+    pillTag: "Tics",
+    name: "Tics, ansiedad y TOC",
+    subtitle: "Aripiprazol, terapia conductual e ISRS",
+    essence: "Las guías europeas priorizan primero la <strong>psicoeducación y la terapia conductual</strong>; los fármacos se reservan cuando el malestar o los tics limitan la vida diaria.",
+    specs: [
+      { label: "Paso 1 Europa", value: "Conductual" },
+      { label: "1.ª elección TS", value: "Aripiprazol" },
+      { label: "Si hay TDAH", value: "Alfa-2" }
+    ],
+    headline: "En [[tourette-misofonia|Tourette]], [[alexitimia-toc|TOC]] y ansiedad coocurrente, <strong>el primer escalón suele ser comprender y entrenar la autorregulación</strong>; la medicación acompaña cuando el alivio terapéutico no basta.",
+    diagramTitle: "Escalera clínica europea ESSTS v2.0 para tics y condiciones asociadas (Roessner 2022)",
+    diagramSvg: `
+      <svg viewBox="0 0 640 228" class="diagram-svg" role="img" aria-label="Escalera europea ESSTS de tratamiento para síndrome de Tourette y tics">
+        <rect x="12" y="18" width="616" height="58" class="svg-frame-strong"/>
+        <text x="28" y="42" class="svg-meta">PREFERENCIA INICIAL (Guías ESSTS v2.0)</text>
+        <text x="28" y="64" class="svg-title">Psicoeducación + intervención conductual (refuerzan autonomía)</text>
+
+        <rect x="12" y="88" width="298" height="122" class="svg-frame"/>
+        <text x="28" y="114" class="svg-meta">PRIMERA ELECCIÓN FARMACOLÓGICA</text>
+        <text x="28" y="142" class="svg-title">Aripiprazol</text>
+        <text x="28" y="168" class="svg-meta">Mejor perfil de efectos adversos</text>
+        <text x="28" y="190" class="svg-meta">según expertos ESSTS (niños y adultos).</text>
+
+        <rect x="330" y="88" width="298" height="122" class="svg-frame"/>
+        <text x="346" y="114" class="svg-meta">OTRAS OPCIONES INDIVIDUALIZADAS</text>
+        <text x="346" y="142" class="svg-title">Tiaprida · Risp. · Alfa-2</text>
+        <text x="346" y="168" class="svg-meta">Clonidina / guanfacina si hay TDAH.</text>
+        <text x="346" y="190" class="svg-meta">ISRS valorados aparte en TOC / ansiedad.</text>
+      </svg>
+    `,
+    myth: "«Ante cualquier tic o ansiedad en neurodivergencia hay que empezar de inmediato con fármacos fuertes.»",
+    reality: "Las guías europeas 2.0 sitúan la <strong>educación y la terapia conductual primero</strong>; cuando se indica medicación, se elige la opción más suave y tolerable según las condiciones que conviven.",
+    deepDive: [
+      {
+        title: "Cómo actúan por dentro (agonismo parcial y co-ocurrencias)",
+        points: [
+          "El <strong>aripiprazol</strong> actúa como modulador parcial de los receptores de dopamina, lo que suele ofrecer un perfil de efectos adversos más manejable que los antipsicóticos clásicos en Tourette (Roessner et al., 2022).",
+          "Cuando coexiste [[tdah|TDAH]], los agonistas alfa-2 ([[med-no-estimulantes|clonidina y guanfacina]]) pueden ayudar en paralelo sobre tics e impulsividad.",
+          "En [[alexitimia-toc|TOC y TEA coocurrentes]], Martin et al. (2020, N = 7.922 jóvenes) recuerdan que se requiere apoyo más prolongado y valorar cuidadosamente medicación junto a terapia cognitivo-conductual adaptada."
+        ]
+      },
+      {
+        title: "Seguimiento médico, aviso divulgativo y estudios abiertos",
+        points: [
+          "La decisión de medicar tics depende siempre del dolor físico, el agotamiento o el impacto social que percibe la propia persona —no de incomodar a terceros—.",
+          "Los perfiles como [[aacc-2e|Altas Capacidades]], [[aprendizaje|dislexia/TDL]] y [[dispraxia|dispraxia]] no tienen medicación propia: solo se valoran fármacos si aparece una condición clínica asociada.",
+          "<em>Contenido estrictamente divulgativo:</em> no sustituye nunca una consulta médica ni una pauta profesional."
+        ]
+      }
+    ],
+    studyIds: ["roessner-2022", "deb-2021", "martin-2020"]
   }
 ];

@@ -1,0 +1,10 @@
+TÍTULO: Melatonina: de la farmacocinética al uso clínico en el trastorno del espectro autista.
+AUTORES: Lalanne S, Fougerou-Leurent C, Anderson GM, Schroder CM, Nir T, Chokron S, Delorme R, Claustrat B, Bellissant E, Kermarrec S, Franco P, Denis L, Tordjman S.
+REVISTA: International Journal of Molecular Sciences (2021)
+PMCID: PMC7867370 | DOI: 10.3390/ijms22031490
+LICENCIA: CC BY 4.0 (Registro estructurado de Europe PMC / Resumen traducido)
+
+RESUMEN:
+Antecedentes: Se ha documentado una menor secreción de melatonina en personas con trastorno del espectro autista (TEA), lo que ha impulsado numerosos ensayos clínicos con formulaciones orales de liberación inmediata y de liberación prolongada.
+Resultados y síntesis: Se han observado beneficios terapéuticos de la melatonina sobre los trastornos del sueño en el TEA, especialmente en la latencia (tiempo en conciliar el sueño) y la calidad del sueño. La respuesta a la melatonina exógena depende de factores como la edad, el sexo, la vía y la hora de administración, el tipo de formulación, la dosis y la interacción con otras sustancias (como el tabaco o los anticonceptivos orales). Además, no se describieron efectos adversos graves relacionados con la melatonina tanto en desarrollo típico como en TEA.
+Conclusiones: La melatonina constituye actualmente un tratamiento bien validado y tolerado para los trastornos del sueño en niños y adolescentes con TEA. Comprender mejor su farmacocinética permite optimizar su uso clínico; se requieren más estudios para precisar las relaciones dosis-efecto sobre el sueño y su posible impacto en el bienestar conductual.

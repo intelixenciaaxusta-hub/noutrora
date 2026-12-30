@@ -1,0 +1,10 @@
+TÍTULO: Caracterización molecular del mecanismo de acción de los fármacos estimulantes lisdexanfetamina y metilfenidato en la neurobiología del TDAH: una revisión.
+AUTORES: Quintero J, Gutiérrez-Casares JR, Álamo C.
+REVISTA: Neurology and Therapy (2022)
+PMCID: PMC9588136 | DOI: 10.1007/s40120-022-00392-2
+LICENCIA: CC BY-NC 4.0 (Registro estructurado de Europe PMC / Resumen traducido)
+
+RESUMEN:
+Contexto: El trastorno por déficit de atención e hiperactividad (TDAH) suele coexistir con otras condiciones (depresión, ansiedad, etc.) e interferir en el funcionamiento diario. Su abordaje requiere un enfoque multidisciplinar que combine tratamientos no farmacológicos y farmacológicos; entre los tratamientos farmacológicos de primera línea se encuentran los estimulantes, como el metilfenidato (MPH) y el dimesilato de lisdexanfetamina (LDX).
+Objetivo y método: Revisión narrativa con búsqueda estructurada en PubMed/MEDLINE sobre las vías moleculares alteradas en el TDAH y los mecanismos de acción diferenciales de MPH y LDX.
+Hallazgos y limitaciones: Tanto la etiología como la fisiopatología del TDAH no se comprenden todavía por completo e implican factores genéticos y ambientales. Existen relativamente pocos estudios moleculares comparando en detalle los mecanismos de acción de MPH y LDX en humanos (buena parte procede de modelos animales), por lo que se necesita más investigación para comprender cómo modulan de forma diferencial los circuitos implicados y sus implicaciones clínicas.

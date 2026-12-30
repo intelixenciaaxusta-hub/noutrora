@@ -2,7 +2,7 @@
 
 ## Datos del Estudio
 - **Título original:** *Risk and protective factors in gifted children with dyslexia*
-- **Autores y año:** (2015) — *Annals of Dyslexia*
+- **Autores y año:** Sietske van Viersen, Elise H. de Bree, Evelyn H. Kroesbergen, Esther M. Slot y Peter F. de Jong (2015) — *Annals of Dyslexia*
 - **Fuente / DOI / Enlace:** DOI: `10.1007/s11881-015-0106-y` | https://europepmc.org/article/PMC/PMC4565890 (Licencia: CC BY 4.0)
 - **Archivo local:** `../estudios_descargados/2015_aacc-2e_factores-riesgo-proteccion-dislexia.txt`
 - **Categoría:** `AACC / 2e`

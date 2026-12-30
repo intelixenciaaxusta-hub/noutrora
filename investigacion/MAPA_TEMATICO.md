@@ -48,9 +48,32 @@
 - **Alta Sensibilidad (PAS / SPS):** Qué es este rasgo temperamental y en qué se diferencia del TEA o de las AACC.
 - **Impacto secundario (Ansiedad y Depresión):** Consecuencias frecuentes de vivir años sin comprensión ni adaptaciones.
 
+## 08. Adicciones en Adultos Neurodivergentes
+- **Automedicación y anestesia sensorial:** Uso de alcohol, cannabis, estimulantes o sedantes para frenar el ruido mental, sostener el *masking* o aliviar la sobrecarga del entorno.
+- **Adicciones comportamentales y dopamina rápida:** Pantallas, Internet, juego en línea, compras compulsivas y adicción a la comida en el TDAH adulto.
+- **El bucle de vergüenza y consecuencias cotidianas:** Cómo la caída de la estructura diaria, las deudas y la culpa empujan al consumo, y cómo se rompe con apoyo sin estigma.
+
+## 09. Familia, Amigos y Comprensión de la Mente Neurodivergente
+- **Lo que hay detrás de «eres vago»:** Diferencia real entre pereza y parálisis ejecutiva / inercia autista.
+- **La herida de no ser escuchado:** Injusticia epistémica, invalidación crónica («eso nos pasa a todos»), miedo al rechazo (RSD) y desgaste de enmascarar.
+- **Traductor para personas no neurodivergentes:** Sesgo de primeros segundos, lectura de la mirada/gestos/prosodia y pautas prácticas de convivencia, comunicación explícita y apoyo en crisis.
+
+## 10. Técnicas de Organización y Mentalización
+- **Prótesis ejecutivas externas:** Gestión de Metas (*Goal Management Training*), hacer visible el tiempo frente a la ceguera temporal, sistemas a la vista y *body doubling*.
+- **Mentalización explícita:** Pasar de adivinar indirectas a comprobar en voz alta y leer primero cuerpo → carga sensorial → emoción/miedo.
+- **Autocompasión frente a la hipercrítica:** Evidencia clínica de cómo reducir la vergüenza internalizada protege la salud mental en la edad adulta.
+
+## 11. Medicación y Farmacoterapia en la Neurodivergencia
+- **Qué abordan y qué no:** Ningún fármaco «cura» la neurodivergencia; actúan sobre síntomas concretos que causan sufrimiento o bloqueo, siempre con seguimiento médico.
+- **TDAH:** Estimulantes (metilfenidato, lisdexanfetamina) y no estimulantes (atomoxetina, guanfacina, clonidina); eficacia, regulación emocional y vigilancia cardiovascular.
+- **TEA y AuDHD:** Irritabilidad grave (risperidona, aripiprazol), sueño (melatonina), evidencia limitada/mixta de ISRS y diferencias de tolerabilidad.
+- **Tourette y tics:** Prioridad a psicoeducación y terapia conductual; aripiprazol como primera elección farmacológica europea y agonistas alfa-2 cuando coexiste TDAH.
+
 ---
 
 ## Orden de Investigación (Por Bloques)
 1. **Bloque A (Núcleo):** Fundamentos (`00`), TEA (`01`), TDAH (`02`), AACC/2e (`03`) y AuDHD (`04`).
 2. **Bloque B (Específicos):** Aprendizaje/Lenguaje (`05`) y Motor/Tics/Sensorial (`06`).
 3. **Bloque C (Relacionados y Diferencial):** TOC, Alexitimia, PAS y salud mental secundaria (`07`).
+4. **Bloque D (Vida Adulta, Entorno y Herramientas):** Adicciones (`08`), Familia/Amigos y mente ND (`09`), Organización y Mentalización (`10`).
+5. **Bloque E (Tratamientos y Farmacoterapia):** Medicamentos habituales, evidencia comparativa y vigilancia clínica (`11`).

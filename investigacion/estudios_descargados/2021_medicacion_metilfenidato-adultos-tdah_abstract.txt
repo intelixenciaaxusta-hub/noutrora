@@ -1,0 +1,12 @@
+TÍTULO: Metilfenidato para el trastorno por déficit de atención e hiperactividad en adultos: una revisión narrativa.
+AUTORES: Jaeschke RR, Sujkowska E, Sowa-Kućma M.
+REVISTA: Psychopharmacology (2021)
+PMCID: PMC8455398 | DOI: 10.1007/s00213-021-05946-0
+LICENCIA: CC BY 4.0 (Registro estructurado de Europe PMC / Resumen traducido)
+
+RESUMEN:
+Fundamento: Los psicoestimulantes, entre ellos el metilfenidato (MPH), constituyen el pilar de la farmacoterapia para el trastorno por déficit de atención e hiperactividad (TDAH) en adultos.
+Objetivo: Ofrecer una visión actualizada de la farmacología y la utilidad clínica del MPH en pacientes adultos con TDAH.
+Métodos: Revisión narrativa con estrategias de búsqueda estructuradas en MEDLINE y Cochrane Central Register of Controlled Trials, además de revisión manual de referencias relevantes.
+Resultados: El metilfenidato actúa principalmente como inhibidor de la recaptación de dopamina y noradrenalina, mostrando un mecanismo de acción multimodal que también preserva un reservorio presináptico de dopamina. En ensayos controlados con placebo, el MPH demostró eficacia moderada tanto frente a los síntomas nucleares del TDAH (diferencia de medias estandarizada [DME] 0,49; IC 95 %: 0,35–0,64) como frente a los déficits asociados de regulación emocional (DME 0,34; IC 95 %: 0,23–0,45). Los efectos adversos más frecuentes en el tratamiento a largo plazo son disminución del apetito (~20 %), sequedad de boca (15 %), palpitaciones (13 %), infecciones gastrointestinales (~10 %) y agitación o inquietud (~10 %).
+Conclusiones: Existe un cuerpo sustancial de evidencia que respalda al MPH como una opción terapéutica eficaz y segura para adultos con TDAH con seguimiento clínico adecuado.

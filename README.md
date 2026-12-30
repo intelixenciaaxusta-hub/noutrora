@@ -25,7 +25,10 @@ Tenori_nor_Phsyco/
 │       ├── 04_audhd/
 │       ├── 05_aprendizaje_y_lenguaje/
 │       ├── 06_motor_tics_y_sensorial/
-│       └── 07_condiciones_relacionadas/
+│       ├── 07_condiciones_relacionadas/
+│       ├── 08_adicciones_adultos/
+│       ├── 09_familia_amigos_y_mente_nd/
+│       └── 10_organizacion_y_mentalizacion/
 └── web/                             # Sitio web estático (local primero, publicado en noutrora.es/tenorinor)
     ├── index.html
     ├── css/
@@ -34,5 +37,5 @@ Tenori_nor_Phsyco/
 ```
 
 ## Coordinación
-- **Dirección y coordinación:** Doutor Balche
+- **Dirección y coordinación:** Seila
 - **Publicación y repositorio:** Desarrollo en carpeta independiente (`/home/lois/Documentos/Tenori_nor_Phsyco`) dentro del mismo repositorio de **Noutrora** (`intelixenciaaxusta-hub/noutrora.git`, rama `tenorinor` vía `git worktree`), publicado en **`https://noutrora.es/tenorinor`**.

@@ -7,7 +7,7 @@
 - **Autores y año:** 
 - **Fuente / DOI / Enlace:** 
 - **Archivo local:** `../estudios_descargados/`
-- **Categoría:** `Fundamentos` | `TEA` | `TDAH` | `AACC / 2e` | `AuDHD` | `Aprendizaje y Lenguaje` | `Motor, Tics y Sensorial` | `Relacionadas`
+- **Categoría:** `Fundamentos` | `TEA` | `TDAH` | `AACC / 2e` | `AuDHD` | `Aprendizaje y Lenguaje` | `Motor, Tics y Sensorial` | `Relacionadas` | `Adicciones` | `Entorno y Familia` | `Organización y Mentalización`
 
 ## 1. ¿Qué investigaron? (En 2 líneas)
 

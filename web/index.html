@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tenori_Nor</title>
-  <meta name="description" content="Tenori_Nor — Rotuladores interactivos en 3D sobre TEA, TDAH, Altas Capacidades y neurodivergencia.">
+  <meta name="description" content="Tenori_Nor — Rotuladores interactivos en 3D sobre TEA, TDAH, Altas Capacidades, adicciones en adultos, pautas para familiares y amigos, organización y mentalización.">
   <meta property="og:title" content="Tenori_Nor — Guía visual y científica de la neurodivergencia">
-  <meta property="og:description" content="Explora TEA, TDAH, Altas Capacidades, AuDHD, dislexia, dispraxia, Tourette y más mediante rotuladores interactivos en 3D y estudios científicos completos en español.">
+  <meta property="og:description" content="Explora TEA, TDAH, Altas Capacidades, AuDHD, dislexia, dispraxia, Tourette, adicciones en adultos, convivencia con familiares y amigos, organización, mentalización y tratamientos habituales con 38 estudios científicos abiertos en español.">
   <meta property="og:type" content="website">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141615'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=16">
+  <link rel="stylesheet" href="css/styles.css?v=41">
 </head>
 <body>
   <header class="site-header">
@@ -18,6 +18,7 @@
       <button type="button" id="btn-brand-home" class="wordmark-btn" aria-label="Tenori_Nor — Volver a estantería">
         Tenori_Nor
       </button>
+      <nav id="header-mini-rack" class="header-mini-rack hidden" aria-label="Rotuladores"></nav>
       <button type="button" id="btn-return-shelf" class="quiet-back hidden">
         ← Volver a estantería
       </button>
@@ -25,25 +26,30 @@
   </header>
 
   <main id="main-stage" class="main-stage">
-    <!-- ESTADO 1: ESTANTERÍA BLANCA CON LA FILA DE TODOS LOS ROTULADORES DE COLORES -->
-    <section id="view-shelf" class="shelf-view" aria-label="Estantería de rotuladores">
+    <!-- ESTADO 1: ESTANTERÍA BLANCA CON LA FILA DE TODOS LOS ROTULADORES Y CÁPSULAS -->
+    <section id="view-shelf" class="shelf-view" aria-label="Estantería de rotuladores y cápsulas">
       <div id="desk-rack" class="desk-rack"></div>
+      <div id="capsule-rack" class="capsule-rack" aria-label="Cápsulas de tratamientos habituales"></div>
     </section>
 
-    <!-- ESTADO 2: TEMA INUNDADO DE COLOR + ROTULADOR 3D 360° DESCOMPONIBLE -->
+    <!-- ESTADO 2: TEMA INUNDADO DE COLOR + ROTULADOR O CÁPSULA 3D 360° DESCOMPONIBLE -->
     <section id="view-section" class="section-view hidden" aria-live="polite">
       <div class="explorer-grid">
         <!-- Columna izquierda: Escenario 3D 360° puro (clic en pieza = sección, doble clic = montar/descomponer) -->
         <div class="stage-column">
           <div id="marker3d-stage" class="marker3d-stage" aria-label="Rotulador interactivo en 3D. Arrastra para girar 360 grados, rueda o pellizco para zoom, pulsa una pieza para ver su sección y haz doble clic en el rotulador para montar o descomponer."></div>
+          <div id="capsule3d-stage" class="marker3d-stage hidden" aria-label="Cápsula interactiva en 3D. Arrastra para girar 360 grados, rueda o pellizco para zoom, pulsa una pieza para ver su sección y haz doble clic en la cápsula para montar o descomponer."></div>
+          <p class="stage-hint">Arrastra para girar 360° · Toca una pieza · Doble clic para montar o descomponer</p>
         </div>
 
         <!-- Columna derecha: Información vinculada a la pieza seleccionada del rotulador 3D -->
         <div class="info-column">
           <div class="info-head">
-            <span id="info-section-name" class="info-section-name"></span>
+            <span id="info-section-name" class="info-section-name" tabindex="-1"></span>
             <nav id="part-nav" class="part-nav" aria-label="Componentes del rotulador"></nav>
           </div>
+
+          <div id="section-scene-slot" class="section-scene-slot hidden"></div>
 
           <div id="part-info-body" class="part-info-body"></div>
         </div>
@@ -51,8 +57,12 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <p class="footer-note"><strong>Tenori_Nor</strong> es un proyecto divulgativo pensado para ayudar a comprender cómo funcionan las mentes neurodivergentes. Su contenido —incluidas referencias a estudios y tratamientos— no constituye diagnóstico ni consejo médico; consulta siempre a un profesional sanitario.</p>
+  </footer>
+
   <!-- NOTA BREVE AL PINCHAR UNA PALABRA SUBRAYADA -->
-  <aside id="term-drawer" class="term-drawer hidden" role="dialog" aria-labelledby="drawer-term-title">
+  <aside id="term-drawer" class="term-drawer hidden" role="dialog" aria-labelledby="drawer-term-title" tabindex="-1">
     <div class="drawer-top">
       <h2 id="drawer-term-title" class="drawer-title"></h2>
       <button type="button" id="btn-close-drawer" class="quiet-close" aria-label="Cerrar">✕</button>
@@ -61,9 +71,10 @@
     <p id="drawer-term-body" class="drawer-body"></p>
   </aside>
 
-  <script src="js/studies_data.js?v=12"></script>
-  <script src="js/data.js?v=13"></script>
-  <script src="js/marker.js?v=6"></script>
-  <script type="module" src="js/app.js?v=14"></script>
+  <script src="js/data.js?v=17"></script>
+  <script src="js/marker.js?v=7"></script>
+  <script src="js/capsule.js?v=1"></script>
+  <script src="js/scenes.js?v=13"></script>
+  <script type="module" src="js/app.js?v=31"></script>
 </body>
 </html>

@@ -1,0 +1,233 @@
+# Consecuencias en la vida cotidiana del consumo de sustancias en pacientes adultos con trastorno por consumo de sustancias y TDAH o TEA coexistentes: la perspectiva del paciente
+
+## Resumen
+
+Antecedentes: Aunque la prevalencia del trastorno por consumo de sustancias (TCS; en el original, SUD) con trastorno por déficit de atención e hiperactividad (TDAH; ADHD) o trastorno del espectro autista (TEA; ASD) coexistentes es relativamente elevada en pacientes adultos, apenas existe conocimiento sobre estos diagnósticos duales. Un estudio reciente informó sobre las necesidades cubiertas y no cubiertas en diversos ámbitos de la vida en estos grupos de pacientes. Para mejorar el tratamiento, es necesario identificar las consecuencias en la vida cotidiana del TCS y del TDAH o el TEA coexistentes en pacientes adultos.
+
+Métodos: Estudio cualitativo mediante entrevistas en profundidad. Participaron en el estudio 11 pacientes con TCS + TDAH y 12 con TCS + TEA. Las transcripciones de las entrevistas se codificaron y analizaron siguiendo los siete pasos de la fenomenología descriptiva de Colaizzi.
+
+Resultados: Tanto los pacientes con TDAH como los pacientes con TEA pueden quedar atrapados en una maraña de pensamientos y emociones que a menudo puede derivar en agitación e impulsividad, en el caso del TDAH, o en pasividad y melancolía, en el caso del TEA, con TCS coexistente en ambos casos. Inicialmente, el consumo de sustancias alivia los síntomas y los problemas asociados, pero ambos grupos de pacientes pueden experimentar posteriormente problemas aún mayores: dificultades para estructurar la vida diaria por falta de planificación (TCS + TDAH) o por falta de iniciativa (TCS + TEA). Ambos grupos señalan que la estructura les ayuda a funcionar mejor. También reconocen que el consumo de sustancias desorganiza sus vidas y que la ausencia de estructura contribuye al consumo de sustancias, en lo que se convierte en un círculo vicioso que es necesario romper para lograr un tratamiento y una atención eficaces.
+
+Conclusiones: Este estudio aporta comprensión sobre las consecuencias cotidianas del TCS cuando coexiste con TDAH o TEA. Se señala que el consumo de sustancias resuelve a corto plazo algunos problemas relacionados con el TDAH o el TEA, pero conlleva consecuencias negativas a largo plazo (es decir, contribuye a un funcionamiento cognitivo ya deteriorado). Asimismo, ofrece orientación sobre qué pueden hacer los clínicos para romper este círculo vicioso y ayudar así a los pacientes con TDAH a abstenerse de actuar impulsivamente y a los pacientes con TEA a pasar a la acción.
+
+## Antecedentes
+
+Los trastornos mentales pueden coexistir con frecuencia con un trastorno por consumo de sustancias (TCS) o con otro trastorno. Esta coexistencia suele denominarse diagnóstico dual, término que puede referirse tanto a la coexistencia a lo largo de la vida como a la coexistencia actual. Para fines clínicos y de evaluación de necesidades, la coexistencia actual resulta más relevante que la coexistencia a lo largo de la vida.
+
+La coexistencia del TCS y otros trastornos mentales es muy frecuente: alrededor del 50 % de las personas con trastornos mentales graves y persistentes se ven afectadas por el consumo de sustancias [1-3]. Algunos estudios han examinado específicamente la coexistencia del TCS con la esquizofrenia, el trastorno bipolar, la psicosis, el trastorno depresivo o los trastornos de ansiedad [1,4,5]. De manera similar, la coexistencia del TCS con el trastorno por déficit de atención e hiperactividad (TDAH) se ha estudiado de forma bastante extensa. Un metaanálisis reciente sobre la prevalencia del trastorno por déficit de atención e hiperactividad en pacientes con trastorno por consumo de sustancias mostró que el 23 % de todos los pacientes con TCS cumplían los criterios para TDAH en adultos [6]. En cambio, los estudios sobre la coexistencia del TCS y los trastornos del espectro autista (TEA) son escasos [7]. No obstante, en investigaciones recientes se ha señalado que la prevalencia a lo largo de la vida del TCS en relación con el TEA oscila entre el 11 % y el 29 % [8-10], aunque los tamaños muestrales de dichos estudios han sido limitados (n = 122, n = 54 y n = 70, respectivamente).
+
+Un estudio muy reciente mostró que aproximadamente el 1 % de la población general presenta TDAH en adultos con TCS coexistente, mientras que entre el 0,1 % y el 0,2 % de la población general presenta TEA con TCS coexistente [11].
+
+Diversos estudios han demostrado además que la coexistencia del TCS con otros trastornos psiquiátricos se asocia no solo con tratamientos y cuidados ineficaces, sino también con una evolución y un resultado terapéutico desfavorables [12-14]. En un estudio reciente se determinaron las necesidades objetivas de atención de los pacientes con TCS y TDAH o TEA coexistentes [11]. Se informaron necesidades cubiertas y no cubiertas en varios ámbitos vitales y se sugirió que la investigación futura debería centrarse en las consecuencias psicológicas (subjetivas) del consumo de sustancias en pacientes con TCS y TDAH (TCS + TDAH) o TEA (TCS + TEA). Esto requiere un estudio cualitativo en profundidad del consumo de sustancias y de los problemas cotidianos asociados.
+
+A la luz de lo anterior, llevamos a cabo un estudio cualitativo mediante entrevistas para responder a la siguiente pregunta de investigación: ¿Cuáles son, desde la perspectiva del paciente, las consecuencias en la vida cotidiana del consumo de sustancias en pacientes adultos con un trastorno por consumo de sustancias (TCS) y un trastorno por déficit de atención e hiperactividad (TDAH) o un trastorno del espectro autista (TEA) coexistentes?
+
+## Métodos
+
+## Diseño del estudio y procedimiento
+
+Se llevó a cabo un estudio cualitativo mediante entrevistas en una población de pacientes en busca de tratamiento con un diagnóstico dual de TCS y TDAH o de TCS y TEA.
+
+Se utilizaron entrevistas abiertas semiestructuradas en profundidad en las que se interrogó a los pacientes de ambos grupos acerca de las consecuencias de su trastorno para la vida cotidiana, adoptando la perspectiva del paciente como principio rector. El estudio fue aprobado por un comité ético médico certificado (Commissie Mensgebonden Onderzoek Regio Arnhem-Nijmegen) y por la junta de revisión institucional de Dimence (Commissie Wetenschappelijk Onderzoek). Todos los participantes firmaron el consentimiento informado para participar en el estudio.
+
+Las entrevistas se realizaron en primer lugar con un grupo de pacientes con TCS + TDAH, entre diciembre de 2011 y mayo de 2012, y posteriormente con un grupo de pacientes con TCS + TEA, entre junio de 2012 y octubre de 2012. Todas las entrevistas fueron conducidas por uno de dos investigadores, de modo que cada uno realizó la mitad de las entrevistas de cada grupo de pacientes. A continuación, las entrevistas se transcribieron literalmente.
+
+## Población de pacientes objetivo y criterios de selección
+
+Los pacientes con TCS y TDAH o TEA coexistentes se reclutaron según los siguientes criterios de inclusión y exclusión. Inclusión: tratamiento ambulatorio para el TCS; edad comprendida entre 18 y 65 años; cociente intelectual (CI) > 80; diagnóstico actual según el DSM-IV de TCS y diagnóstico actual según el DSM-IV de TDAH o TEA; dominio del idioma neerlandés. Exclusión: diagnóstico simultáneo de TCS junto con TDAH y TEA a la vez. Todos los pacientes fueron reclutados en un centro ambulatorio especializado en tratamiento de diagnóstico dual en los Países Bajos.
+
+De 122 pacientes, 72 manifestaron su disposición a participar en el estudio. De estos 72 pacientes, nueve presentaban diagnóstico tanto de TDAH como de TEA además de TCS, por lo que fueron excluidos de la inclusión posterior, quedando un total de 63 pacientes elegibles.
+
+Posteriormente se contactó con un total de 37 pacientes con TCS + TDAH para este estudio: siete pacientes no pudieron volver a ser localizados y 13 rechazaron participar pese a su disposición inicial. Así, se programó una entrevista con 17 pacientes, pero cinco no acudieron a la cita. Asimismo, un paciente tuvo que ser excluido por encontrarse hospitalizado en el momento de la entrevista prevista. Esto dejó un total de 11 pacientes con TCS + TDAH participantes en el estudio.
+
+También se contactó con un total de 26 pacientes con TCS + TEA: cinco no pudieron volver a ser localizados y siete rechazaron participar pese a su disposición inicial. Se programó una entrevista con 14 pacientes, pero dos de ellos no acudieron. Finalmente, se entrevistó a 12 pacientes con TCS + TEA, conformando un total de 23 pacientes participantes en el presente estudio.
+
+## Temas de la entrevista
+
+Las entrevistas en profundidad se realizaron con la ayuda de una lista de temas elaborada a partir de los resultados de un estudio previo [11]. Se exploraron las dificultades, las necesidades no cubiertas y las necesidades claramente cubiertas en diversos ámbitos de la vida (véase la Tabla 1).
+
+Tabla 1. Lista de temas de la entrevista (ámbitos de la vida en los que se exploraron dificultades y necesidades)
+
+Ámbitos de vida señalados en el estudio previo -> Temas del presente estudio:
+- Salud psiquiátrica / Malestar psicológico / Salud mental -> Salud mental
+- Drogas / Alcohol -> Adicción
+- Desempleo / Actividad diurna -> Actividades diarias
+- Cuidado del hogar / Relaciones familiares y sociales / Compañía -> Funcionamiento social
+- Dinero / Finanzas -> Finanzas
+- Salud física¹ -> Salud física
+- Sexualidad² -> Sexualidad
+
+Notas de la Tabla 1: ¹ Solo TCS + TDAH. ² Solo TCS + TEA.
+
+La lista de temas se utilizó como guía durante la entrevista. Mediante preguntas abiertas, se invitó a los pacientes a describir en detalle sus ideas, actitudes, experiencias y comportamientos. Algunos ejemplos de preguntas fueron: ¿Cómo son sus problemas y cómo se relacionan con su consumo de alcohol o drogas?, ¿Qué significa para usted esta combinación de TCS y TDAH/TEA? y ¿Cómo se relaciona la combinación de TCS y TDAH/TEA con su vida cotidiana?
+
+## Codificación y análisis de las transcripciones de las entrevistas
+
+Dada la naturaleza cualitativa de nuestro estudio, las transcripciones de las entrevistas se codificaron y analizaron mediante un proceso cíclico. No obstante, mantener los grupos separados ayudó a profundizar en el conocimiento específico de cada grupo. A lo largo de todo el proceso, los investigadores debatieron las rutinas seguidas y los procedimientos de codificación aplicados, garantizando de este modo la coherencia de la evaluación. La codificación y el análisis de los datos se realizaron con el programa MAXQDA2010, siguiendo los siete pasos de la fenomenología descriptiva propuestos por Colaizzi [15].
+
+Con el fin de obtener una impresión global de los datos, primero se leyeron las transcripciones de las entrevistas en su totalidad (paso 1). Después, ambos entrevistadores seleccionaron y codificaron de manera independiente las declaraciones significativas (pasos 2 y 3). A continuación, se identificaron los códigos relacionados y se agruparon bajo los temas que representaban (paso 4). Posteriormente, ambos investigadores codificaron un subconjunto de 6 de las 23 transcripciones y compararon sus hallazgos.
+
+Tras completar las primeras 7 entrevistas de cada uno de los grupos de pacientes, se realizó un análisis intermedio (paso 5). Los resultados de dicho análisis se utilizaron para orientar las entrevistas posteriores. Los temas emergentes y los hallazgos se discutieron exhaustivamente como preparación para las entrevistas siguientes.
+
+En las entrevistas posteriores, los temas identificados en el paso 5 se emplearon para determinar si surgían nuevos códigos que no pudieran agruparse dentro de los temas existentes o si se había alcanzado la saturación de los datos.
+
+En el siguiente paso del análisis, las entrevistas de ambos grupos se examinaron en conjunto, pero también se compararon para identificar temas generales y temas específicos de cada grupo (paso 6). Por último, los resultados de los análisis se resumieron y se enviaron a los participantes para recabar sus comentarios y validar los hallazgos (comprobación escrita por los participantes o member check, paso 7). Lamentablemente, ninguno de los participantes respondió a nuestra solicitud de comprobación escrita.
+
+## Resultados
+
+Para ambos grupos de pacientes (TCS + TDAH, N = 11; TCS + TEA, N = 12), la necesidad de atención según el EuropASI [11] fue muy similar a la del grupo total de pacientes elegibles (N = 63) en 5 de los 8 dominios del EuropASI. Solo se detectaron pequeñas diferencias en los otros 3 dominios. En la muestra actual había más pacientes con TCS + TDAH que vivían solos y, en ambos grupos diagnósticos, más pacientes con empleo en comparación con el grupo elegible total. No obstante, las diferencias fueron pequeñas, por lo que concluimos que los grupos estudiados eran comparables al grupo total de pacientes elegibles.
+
+Las entrevistas con los pacientes tuvieron una duración media de 60 minutos. Ambos grupos de pacientes fueron similares en la mayoría de las características sociodemográficas; solo difirieron en la distribución por sexo y en la sustancia principal de consumo. El grupo con TCS + TEA incluyó únicamente hombres y 10 de los 12 pacientes señalaron el alcohol como su sustancia principal de consumo. El grupo con TCS + TDAH incluyó tres mujeres y ocho hombres, y la sustancia principal de consumo fue variada (véase la Tabla 2).
+
+Tabla 2. Características demográficas y clínicas de los dos grupos de pacientes con diagnóstico dual (n = 23)
+
+Variable | TCS + TDAH | TCS + TEA
+- Total (n): 11 | 12
+- Hombres, n (%): 8 (73 %) | 12 (100 %)
+- Edad (media): 43 | 37
+- Vive solo, n (%): 6 (55 %) | 5 (42 %)
+- Vive con otra(s) persona(s), n (%): 5 (45 %) | 7 (58 %)
+- Con empleo, n (%): 6 (55 %) | 6 (50 %)
+Sustancia de abuso (más de 3 años):
+- Alcohol, n (%): 2 (18 %) | 3 (25 %)
+- Cannabis, n (%): - | 1 (8 %)
+- Alcohol + cocaína, n (%): 3 (27 %) | -
+- Alcohol + cannabis, n (%): 1 (9 %) | 5 (42 %)
+- Alcohol + medicación, n (%): - | 1 (8 %)
+- Alcohol + cocaína + anfetamina + éxtasis, n (%): 2 (18 %) | -
+- Alcohol + medicación + cocaína + anfetamina + cannabis, n (%): 1 (9 %) | -
+- Alcohol + heroína + cocaína + anfetamina + éxtasis, n (%): 1 (9 %) | -
+- Alcohol + cocaína + anfetamina + cannabis + éxtasis (XTC), n (%): - | 1 (8 %)
+- Variedad extrema de sustancias (>6), n (%): 2 (18 %) | 1 (8 %)
+
+La comparación de los primeros pasos de la codificación y el análisis de las transcripciones mostró que ambos investigadores habían seleccionado las mismas declaraciones como significativas, habían asignado códigos de contenido en gran medida similares a dichas declaraciones y habían agrupado también las declaraciones codificadas en temas similares.
+
+Siguiendo el procedimiento analítico de siete pasos, se encontró que las consecuencias en la vida cotidiana de un diagnóstico dual de TCS y TDAH o de TCS y TEA giraban en torno a tres temas principales: (1) maraña de pensamientos y emociones, (2) ambigüedad del consumo de sustancias y (3) estructura.
+
+A continuación describimos con mayor detalle estas consecuencias cotidianas y aportamos citas ilustrativas (indicando entre paréntesis el grupo de pacientes y el número de participante).
+
+## Maraña de pensamientos y emociones
+
+Ambos grupos declararon experimentar una maraña de emociones, entre ellas ira, angustia y ansiedad. Los participantes señalaron también que no reconocían muy bien sus emociones y que tenían dificultades para comprenderlas. Además, no lograban manejarlas y les resultaba difícil ordenarlas y ponerlas en perspectiva. Con frecuencia no conseguían establecer la conexión entre el acontecimiento y el sentimiento, y viceversa.
+
+«Angustiado, triste, contento… esas cosas en realidad se mezclan en mi caso, así que poner nombre a cómo me siento es difícil de hacer. (…) Y eso es lo que me pasa a veces, que realmente no me siento bien y las cosas simplemente empeoran porque no consigo averiguar la razón.» (TCS + TEA 2)
+
+La maraña de emociones experimentada por ambos grupos de pacientes conducía a un círculo vicioso de pensamientos y sentimientos negativos que, a su vez, daba lugar a un círculo vicioso de síntomas y consumo de sustancias. Ambos grupos mencionaron quedarse atrapados en este círculo vicioso y no ser capaces de salir de él, por ejemplo, deteniendo el flujo de pensamientos y emociones negativos.
+
+«Eso se debe a que nosotros [las personas con TDAH] pensamos tan rápido y tanto, y a menudo nosotros [las personas con TDAH] completamos muchas cosas por nuestra cuenta y captamos muchísimas cosas. Por eso las cosas nos llegan con más fuerza a nosotros [las personas con TDAH] y se nos quedan más tiempo.» (TCS + TDAH 11)
+
+Los pacientes del grupo con TCS + TDAH manifestaron con frecuencia que no podían manejar el torrente de pensamientos y emociones que experimentaban. Esto podía provocar agitación, la cual podía desencadenar una mayor impulsividad. Lo que esto significa es que los pacientes no pueden pisar el freno y, por ello, traspasan sus propios límites y los de los demás, con graves consecuencias negativas, como consumir más sustancias adictivas o sufrir más conflictos interpersonales.
+
+En contraste, los pacientes del grupo con TCS + TEA expresaron con frecuencia que la sobrecarga de estímulos provocada por la maraña de pensamientos y emociones los volvía pasivos y melancólicos. Evidentemente, esto tenía un impacto negativo en su calidad de vida. Los pacientes con TCS + TEA mencionaron a menudo sentirse solos y buscar algún propósito o perspectiva en la vida. En una relación o en un contacto similar, también se señaló con frecuencia que los sentimientos pasivos y melancólicos interferían en la actividad sexual.
+
+«Yo siempre sigo, y sigo, y sigo (…) simplemente te cansas y te cansas más. La consecuencia de esto es perder concentración, y eso te vuelve cada vez más impulsivo.» (TCS + TDAH 11)
+
+«Sobre todo cuando estoy cansado y agotado, me pongo muy hiperactivo (…) entonces vas rebotando. Volviéndote cada vez más ineficiente. (…) lo que hago muchas veces entonces, cuando estoy totalmente agotado, es consumir drogas… pero muchísimas…» (TCS + TDAH 7)
+
+«Tengo la sensación de que puedo perderme en mi cabeza, en mis pensamientos, lo que me hace perder la noción del tiempo a veces, y eso es lo que me impide pasar a la acción.» (TCS + TEA 3)
+
+«A estas alturas sé que mi mente procesa la información muy despacio, y que si quiero vivir una vida agradable y con sentido tendré que dejar de trabajar tan duro como antes y no debería querer seguir haciéndolo. Pero ese es un hueso duro de roer. (…) y para mí eso sigue siendo intenso y realmente me preocupa si algún día tendré novia. ¿Alguna vez llegaré a vivir con alguien? (…) Y a veces eso me pone muy triste (…). Me hace sentir solo.» (TCS + TEA 2)
+
+«Durante mucho tiempo deseé tener una relación, porque es lo normal. Sin embargo, supongo que el hecho de que sea lo normal no es una muy buena razón para tener una relación. (…) A veces he estado en la cama con una chica, y simplemente estoy ahí tumbado y no sé qué hacer, cómo actuar, qué es lo normal.» (TCS + TEA 4)
+
+## Ambigüedad del consumo de sustancias
+
+Se señaló que el consumo de sustancias cumplía una función clara para ambos grupos de pacientes: suprimía la maraña de pensamientos y emociones, la agitación y la melancolía. Para el grupo con TCS + TDAH, el consumo de sustancias servía para disminuir el nivel de hiperactividad, pero con frecuencia carecía también de límites: una botella de cerveza llevaba a beberse una caja entera. Para el grupo con TCS + TEA, se informó que el consumo de sustancias ayudaba a suprimir la maraña de pensamientos y emociones, les ayudaba a relajarse y a sobrellevar el día, y les permitía escapar de sentimientos de puro aburrimiento.
+
+«Darme un poco de paz, para que no se descontrole. Que mi cerebro deje de pensar, sobre todo. Que deje de seguir, y seguir, y seguir.» (TCS + TDAH 8)
+
+«Luego tuvimos hijos, y el estrés aumentó. (…) Bueno, empecé a beber, simplemente para inhibir los estímulos, para amortiguarlos. (…) eso me ayudaba a pasar la tarde. Era solo para sobrevivir, no por el alcohol.» (TCS + TEA 3)
+
+Al mismo tiempo, los pacientes de ambos grupos señalaron que el consumo de sustancias empeoraba sus síntomas y los problemas derivados de su TDAH o su TEA.
+
+«Sobre todo cuando tuve una recaída o volví a consumir, entonces noté que me desordenaba durante un largo periodo. (…) y ahí es cuando dejas que los impulsos te dominen.» (TCS + TDAH 11)
+
+«Tiene el efecto de que no funciono bien y apenas como (…) Todo empeora al consumir.» (TCS + TEA 10)
+
+La mayoría de los pacientes con TCS + TDAH declararon que dejar de consumir sustancias producía beneficios evidentes. Como consecuencia de abandonar el consumo, experimentaron una mejor salud física y mental. No obstante, indicaron que dejarlo era una lucha, porque todo aquello que el consumo de sustancias había reprimido salía a la superficie… y además con mayor intensidad. Asimismo, observaron que el consumo equilibrado o el consumo controlado con moderación era algo que no conseguían gestionar y que, por tanto, no constituía una opción.
+
+«No puedo contenerlo, simplemente lo hago. Fumo, bebo o esnifo, no hay freno alguno. No puedo ir y tomarme una cerveza; una cerveza se convierte en una caja.» (TCS + TDAH 6)
+
+Uno de los pacientes con TCS + TEA relató que le había resultado relativamente sencillo dejar de consumir y que ya no consumía, pero el resto del grupo con TCS + TEA informó que seguía consumiendo. Estos pacientes manifestaron también estar buscando la manera de lograr un tipo de consumo equilibrado, en su mayoría con orientación profesional.
+
+«… he decidido que no voy a dejar de beber por completo, porque noté que gran parte de mi vida social desaparecería y para mí eso no merece la pena, y no sé cómo se podría hacer sin el alcohol.» (TCS + TEA 2)
+
+## Estructura
+
+Ambos grupos indicaron que la estructura les hacía funcionar mejor en muchos ámbitos de la vida: actividades diarias, relaciones sociales, finanzas, salud física y sexualidad. Contar con actividades cotidianas, un trabajo y una familia les ayudaba además a estructurar sus vidas y les daba sentido. La estructura contribuía a salir de la pasividad y a controlar la impulsividad.
+
+«Pero si me dejas sentado en casa, entonces tienes otro alcohólico; eso no funciona. Para mí, esa es mi estructura, mi trabajo y todo eso.» (TCS + TDAH 5)
+
+«Una empresa de orientación laboral me ayuda a reintegrarme en el trabajo, y les dije que no quiero trabajar en un gran almacén ni con un jefe o compañeros que me alteren, porque eso saldrá mal. Y no quiero volver a mi antiguo estilo de vida, en el que simplemente tengo que fumarme un porro por la tarde.» (TCS + TEA 6)
+
+«He notado que cuando descuido las tareas domésticas también tengo más ruido, más pensamientos en la cabeza (…) así que estoy muy centrado en conseguir más disciplina con la limpieza de la casa.» (TCS + TEA 2)
+
+Ambos grupos señalaron además —tal como reflejan las citas anteriores y las siguientes— que el consumo de sustancias desorganizaba sus vidas. En un círculo vicioso, la falta de estructura contribuía al consumo de sustancias y el consumo de sustancias contribuía a una mayor falta de estructura.
+
+«Cuando no tengo un motivo para levantarme por la mañana (…) entonces tiendo a quedarme en la cama y tomármelo con calma. Me fumo un porro por la mañana y me vuelvo a dormir. Así que me di cuenta de que necesito estructura en mi vida.» (TCS + TDAH 3)
+
+«Me cuesta llenar mi tiempo —no tengo muchas aficiones—, aunque la estructura es muy importante. Llegó a pasar que me aburría tanto que pensaba: bebamos esta noche, así mañana me la paso durmiendo y ya tengo otra media jornada ocupada.» (TCS + TEA 5)
+
+Los pacientes del grupo con TCS + TDAH refirieron problemas frecuentes para estructurar efectivamente sus actividades. Mencionaron que sabían qué querían hacer, que disponían de las habilidades necesarias para mantener relaciones sociales o hacer planes y que creían poder manejar los asuntos con eficacia. Sin embargo, les costaba priorizar, mantener la concentración en la tarea que tenían entre manos y permanecer atentos no solo a sus propias necesidades, sino también a las de los demás. El resultado eran grandes dificultades para mantener una estructura, sostener relaciones y gestionar las finanzas.
+
+«Planifico mi tiempo con mucha imprecisión, y eso consume mucha energía, requiere mucho esfuerzo. (…) Sí, ese es el resultado. Me distraigo por los impulsos, y me distraigo con facilidad, y eso es lo que te hace dedicar tiempo a las cosas equivocadas.» (TCS + TDAH 11)
+
+«No sé qué hacer si alguien comparte sus emociones, eso me pone muy nervioso. Así que me voy. Tuve una relación con una mujer durante cuatro años, y cuando las cosas se torcieron me marché. No sé cómo manejar eso. No es lo mío.» (TCS + TDAH 5)
+
+«Muchas deudas, una vez 3000 euros (…) por mi impulsividad, claro. No por fumar hierba, no, simplemente compraba todo tipo de cosas.» (TCS + TDAH 10)
+
+Los pacientes con TCS + TEA también experimentaban problemas con la estructura, pero, en contraste con el grupo con TCS + TDAH, apenas sabían cómo emplear su tiempo libre, cómo iniciar una relación social y cómo ocuparse de otros asuntos, como sus finanzas o el hogar.
+
+«Que las cosas entren en una rutina, eso es lo que no logro reconocer. (…) Puede ocurrir que no consiga ponerme a trabajar o a hacer otras cosas durante medio día (…) las cosas parecen quedarse atascadas en mi cabeza, como la aguja en el surco de un disco, y no consigo salir de ahí.» (TCS + TEA 11)
+
+«Duplica la dificultad que ya tienes, hace que sea muy difícil evaluar las situaciones. Y las drogas te hacen pensar aún más… como… bueno… pasivo. Te vuelves aún más pasivo.» (TCS + TEA 6)
+
+Se informó que la idea de iniciar una relación social o de volverse socialmente activo hacía que la mayoría de los pacientes del grupo con TCS + TEA sintieran ansiedad e inseguridad. Declararon no poder integrarse fácilmente con los demás y recurrir a sustancias para lograrlo. El consumo de sustancias suprimía los sentimientos de inseguridad y de sobreestimulación o hipersensibilidad, les facilitaba sintonizar con las personas y las situaciones, y les ayudaba a concentrarse y reaccionar durante las interacciones.
+
+«Pero cuando tengo que sentarme ahí sobrio, eso realmente me pone de los nervios.» (TCS + TEA 5)
+
+«… [consumir alcohol] hace que sea más fácil poner las cosas en palabras, expresarlas más rápido, reaccionar con mayor rapidez.» (TCS + TEA 3)
+
+Varios pacientes del grupo con TCS + TEA señalaron también que carecían de una visión suficiente de sus finanzas, porque no tomaban la iniciativa y sentían que no eran capaces de llevar el control de sus cuentas.
+
+«Entregué voluntariamente los asuntos financieros y administrativos a un administrador. Antes eran actividades cotidianas a las que no llegaba. Por supuesto que veía el montón de facturas ahí tirado. Pero no, me daba demasiado miedo empezar con ellas.» (TCS + TEA 4)
+
+En conjunto, las entrevistas mostraron que los pacientes quedaban atrapados en un círculo vicioso de síntomas y consumo de sustancias en todos los ámbitos de la vida.
+
+## Discusión
+
+En relación con las consecuencias cotidianas del TCS con TDAH o TEA coexistentes, cabe concluir que los mecanismos subyacentes parecen diferir entre ambos grupos (es decir, impulsividad frente a pasividad), pero que las consecuencias en la vida diaria de presentar un trastorno dual son similares: ambos grupos quedan atrapados en un círculo vicioso de síntomas y consumo de sustancias. El ciclo es aproximadamente el mismo para los dos grupos: una maraña de pensamientos y emociones; un aumento de los síntomas (impulsividad o pasividad); una menor estructura; un mayor consumo de sustancias; y la aparición de pensamientos y emociones aún más enmarañados (véase la Figura 1). Para ambos grupos de pacientes, la maraña de pensamientos y emociones puede conducir directamente a la agitación y al consumo de sustancias, que inicialmente alivia los síntomas pero los exacerba más tarde: en el grupo con TCS + TDAH, el consumo de sustancias suele provocar un aumento de la impulsividad; en el grupo con TCS + TEA, el consumo de sustancias suele provocar un aumento de la pasividad. A largo plazo, el TCS incrementa los síntomas del TDAH o del TEA e interfiere en la autogestión.
+
+Figura 1. Círculo vicioso derivado del diagnóstico dual de TCS con TDAH o TEA.
+
+Ambos grupos funcionan mejor cuando existe una estructura suficiente. Sin embargo, el consumo de sustancias destruye la estructura, y esa falta de estructura puede conducir a un círculo vicioso de mayor consumo. El grupo con TCS + TDAH carece principalmente de inhibición de la impulsividad y, por tanto, presenta considerables dificultades para concentrarse y mantener la estructura. Esto generaba una situación de agitación y, en consecuencia, un mayor consumo de sustancias y una impulsividad acentuada, con una pérdida aún mayor de estructura y un incremento del abuso de sustancias como resultado. En contraste, el grupo con TCS + TEA tiene problemas de iniciativa, de gestión de las responsabilidades diarias y de instaurar y mantener una estructura. El resultado es pasividad y melancolía, que pueden llevar al consumo de sustancias como forma de afrontamiento (véase la Figura 1).
+
+En su revisión, Kushner y Mueser [19] describieron cuatro modelos que explican la elevada prevalencia de trastornos por consumo de sustancias y otros trastornos psiquiátricos comórbidos: el modelo del factor común, el modelo del abuso de sustancias secundario, el modelo de la psicopatología secundaria y el modelo bidireccional. El presente estudio contiene diversos ejemplos de procesos coherentes con cada uno de estos modelos: la impulsividad como factor común de vulnerabilidad, el abuso de sustancias para reducir la disforia o facilitar la participación social, el abuso de sustancias que conduce a conductas impulsivas o a la pasividad y, sobre todo, la presencia de círculos viciosos (bidireccionales) de aumento del abuso de sustancias y aumento de la psicopatología.
+
+## Afrontar el deterioro de las funciones ejecutivas
+
+Una posible clave para el tratamiento del TCS con TDAH o TEA coexistentes, y así romper el círculo vicioso de síntomas y consumo de sustancias, consiste en prestar atención a su funcionamiento cognitivo o las denominadas funciones ejecutivas (FE). Los problemas que resuelven las FE resultan esenciales para un adecuado funcionamiento social. Las FE son fundamentales para el buen funcionamiento en dos grandes dominios: la inhibición y la metacognición. La inhibición hace referencia a la capacidad del individuo para frenar actividades motoras, verbales, cognitivas y emocionales. La metacognición se refiere a la memoria de trabajo no verbal y verbal del individuo, las capacidades de planificación, las habilidades de resolución de problemas y la autorregulación emocional [16].
+
+En los pacientes dependientes del alcohol, la investigación muestra que casi todas las funciones ejecutivas están deterioradas [17-21]. En el caso de los pacientes de nuestro estudio —es decir, pacientes con diagnóstico dual de TDAH o TEA y TCS coexistente— podría producirse, por tanto, una acumulación de deterioros en las FE.
+
+Barkley [16] halló recientemente que los pacientes con TDAH presentan tanto un deterioro de la inhibición como un deterioro del funcionamiento metacognitivo (es decir, limitaciones tanto en la memoria de trabajo no verbal como en la verbal). Al no poder concentrarse ni recordar las cosas durante un periodo prolongado, los pacientes con TDAH pueden saltar de una tarea a otra sin retomarlas ni terminarlas, dejando tras de sí una serie de tareas inacabadas. Esto concuerda con lo que encontramos en el presente estudio en los pacientes con TCS + TDAH, quienes informaron ser impulsivos y tener problemas para concentrarse, mantener la atención y sostener la estructura en diversos ámbitos de sus vidas. Por tanto, el TCS puede empeorar los problemas de los pacientes con TDAH, lo que implica una acumulación de deterioros en las FE.
+
+El TEA también se asocia con deterioros tanto en la inhibición como en la metacognición [22,23]. Se ha demostrado que las personas con TEA presentan dificultades en la formación de intenciones (es decir, planificación del desempeño), en la iniciación de intenciones (es decir, cambio de tarea y control del tiempo) y en la ejecución (es decir, finalización de tareas, cambio de tarea, adherencia al plan y eficiencia). La flexibilidad permanece especialmente afectada a lo largo de todas las edades en el TEA, mientras que la memoria de trabajo, la iniciativa y la organización se vuelven cada vez más problemáticas con el paso del tiempo. En consecuencia, el TCS puede agravar los problemas de estos pacientes, lo que supone una acumulación de deterioros en las FE. Este patrón de hallazgos concuerda con lo que detectamos en el presente estudio en los pacientes con TCS + TEA, quienes informaron sentirse pasivos y experimentar dificultades con la estructura y con la organización de diversas áreas de sus vidas.
+
+## Implicaciones clínicas
+
+Los resultados de este estudio cualitativo mediante entrevistas muestran cómo el TCS genera un círculo vicioso de síntomas y consumo de sustancias en pacientes con diagnóstico dual de TCS y TDAH o TEA. Esta información también nos permitió comprender qué pueden hacer los clínicos para romper dicho círculo vicioso: a los pacientes con TCS + TDAH se les debe ayudar a abstenerse de actuar impulsivamente, y a los pacientes con TCS + TEA se les debe ayudar a pasar a la acción. Es necesario ayudar a los pacientes a crear y mantener una estructura en sus vidas, y para lograrlo hay que fortalecer sus habilidades de autogestión. Además, a los pacientes con TCS + TEA se les podría ofrecer inicialmente un consumo controlado de sustancias en ausencia de alternativas conductuales adecuadas para alcanzar un objetivo terapéutico. Por ejemplo, se puede ayudar a un paciente con TCS + TEA a participar en actividades sociales con un consumo reducido de alcohol (es decir, consumo controlado) y así dominar el repertorio conductual necesario para integrarse en dichas actividades [24].
+
+No obstante, los clínicos deben ser conscientes de que la reducción del consumo o la abstinencia total no siempre se traducen en una mejor planificación, una mayor estructura ni una mayor iniciativa. Los deterioros cognitivos derivados del TCS se suman a los deterioros cognitivos, a menudo crónicos, asociados al TDAH y al TEA, lo cual significa que reducir el consumo de sustancias puede ayudar, pero es muy improbable que restaure por completo el funcionamiento cognitivo de una persona con diagnóstico dual de TCS y TDAH o TEA. Por ello, el objetivo del tratamiento y la atención a estos pacientes debe ser maximizar su bienestar a largo plazo —según cómo lo defina el propio paciente—, ayudándoles a romper el círculo vicioso de síntomas y consumo de sustancias. En consecuencia, deben considerarse siempre el apoyo, el refuerzo de las habilidades disponibles y las alternativas viables para los deterioros cognitivos.
+
+## Fortalezas y limitaciones del presente estudio
+
+El hecho de que dos investigadores independientes realizaran las entrevistas aumenta la credibilidad y la fiabilidad [25]. El análisis de los datos fue llevado a cabo por ambos investigadores de forma independiente y la codificación final se basó en el consenso entre los dos. Se alcanzó la saturación de los datos al codificar las declaraciones seleccionadas de las transcripciones respecto a los temas de discusión, los temas principales y los puntos relevantes, lo que respalda la validez del estudio [26].
+
+El grupo de participantes que respondieron y el de quienes no respondieron fueron comparables en cuanto a la intensidad de la atención recibida, lo que sugiere que nuestra población de pacientes fue representativa. Una limitación del estudio fue que los investigadores no emplearon codificación cruzada a ciegas, lo que habría incrementado la fiabilidad. Otras posibles limitaciones fueron que el grupo con TCS + TEA incluyó únicamente hombres y que no se evaluaron otros trastornos de salud mental coexistentes aparte de TDAH y TCS o TEA y TCS.
+
+## Conclusiones
+
+En cuanto a las consecuencias cotidianas del TCS con TDAH o TEA coexistentes, cabe concluir que los mecanismos subyacentes parecen diferir entre los grupos (es decir, impulsividad frente a pasividad), pero que las consecuencias en la vida diaria de presentar un trastorno dual son las mismas: ambos grupos quedan atrapados en un círculo vicioso de síntomas y consumo de sustancias. Nuestros hallazgos muestran que la coexistencia del TCS con el TDAH o el TEA se asocia con deterioros en las FE y, por tanto, tiene consecuencias en el funcionamiento diario y en las interacciones sociales de los pacientes. Para ayudar a los pacientes a afrontar estos déficits cognitivos, el tratamiento y la atención deben orientarse hacia las áreas de gestión del tiempo, organización, resolución de problemas, autocontrol, motivación y regulación de las emociones [27]. Un protocolo integrado de terapia cognitivo-conductual [28], posiblemente en combinación con atomoxetina [29] o dosis altas de metilfenidato [30], parece prometedor para el tratamiento del TCS + TDAH. No obstante, se requiere más investigación en estas áreas. Hasta donde sabemos, el tratamiento del TCS + TEA coexistente aún no se ha estudiado. Teniendo en cuenta las consecuencias negativas para la vida cotidiana de los pacientes, es preciso investigar las posibilidades de tratamiento para este grupo de diagnóstico dual.
+
+Se necesita examinar en mayor profundidad las experiencias reales de los pacientes para ofrecer una base clara a su tratamiento. Por ejemplo, deberían estudiarse las experiencias de tratamiento y atención de las personas con TDAH o TEA y TCS coexistente, con el fin de conocer sus opiniones sobre qué contribuye a su recuperación y qué estrategias de afrontamiento deberían reforzarse y estimularse.

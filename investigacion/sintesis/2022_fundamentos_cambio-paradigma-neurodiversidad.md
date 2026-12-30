@@ -2,7 +2,7 @@
 
 ## Datos del Estudio
 - **Título original:** *Annual Research Review: Shifting from ‘normal science’ to neurodiversity in autism science*
-- **Autores y año:** (2021) — *Journal of Child Psychology and Psychiatry, and Allied Disciplines*
+- **Autores y año:** Elizabeth Pellicano y Jacquiline den Houting (2022) — *Journal of Child Psychology and Psychiatry, and Allied Disciplines*
 - **Fuente / DOI / Enlace:** DOI: `10.1111/jcpp.13534` | https://europepmc.org/article/PMC/PMC9298391 (Licencia: CC BY-NC 4.0)
 - **Archivo local:** `../estudios_descargados/2022_fundamentos_cambio-paradigma-neurodiversidad.txt`
 - **Categoría:** `Fundamentos`

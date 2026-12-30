@@ -1,0 +1,16 @@
+TÍTULO: Los pares neurotípicos muestran menor disposición a interactuar con personas autistas basándose en juicios rápidos de pocos segundos.
+AUTORES: Sasson NJ, Faso DJ, Nugent J, Lovell S, Kennedy DP, Grossman RB.
+REVISTA: Scientific Reports (2017)
+PMCID: PMC5286449 | DOI: 10.1038/srep40700
+LICENCIA: CC BY 4.0 (Registro estructurado de Europe PMC / Resumen ampliado)
+
+RESUMEN:
+Antecedentes: Históricamente se asumió que las dificultades sociales de las personas autistas se debían únicamente a sus propios déficits comunicativos. Sin embargo, toda interacción es bidireccional: los juicios instantáneos y las decisiones de acercamiento o rechazo de las personas neurotípicas también moldean el aislamiento social.
+Métodos: Tres estudios independientes realizados por tres grupos de investigación evaluaron las primeras impresiones de observadores neurotípicos (sin informarles en ningún momento del diagnóstico) ante fragmentos breves («thin slices» de 2 a 10 segundos) del comportamiento real de niños y adultos autistas comparados con controles neurotípicos emparejados en edad y CI:
+- Estudio 1: 40 adultos estímulo (20 TEA, 20 NT) evaluados por 214 universitarios en cinco modalidades: solo audio, solo vídeo, audiovisual, imagen estática y transcripción escrita del discurso (primeros 10 segundos).
+- Estudio 2: 28 adultos estímulo (12 TEA, 16 NT) grabados en primera persona durante una conversación informal; 10 fotogramas aleatorios por persona evaluados por 37 estudiantes. También se midió soledad percibida (UCLA Loneliness Scale).
+- Estudio 3: 14 chicos (7 TEA, 7 NT) en clips de 2–4 segundos contando historias emocionales, evaluados por 98 adultos y 33 adolescentes neurotípicos.
+Hallazgos principales:
+- Juicio negativo instantáneo en vídeo, audio y foto fija: En los tres estudios, las personas autistas recibieron peores valoraciones en simpatía, atractivo social y «torpeza» percibida (awkwardness; d = 2,96 en Estudio 1), acompañadas de menor disposición a conversar o entablar amistad. Estos juicios no mejoraron tras 10 exposiciones repetidas a imágenes de la misma persona (Estudio 2), y los adultos autistas reportaron mucha mayor soledad (54,5 frente a 40,2; d = 1,41; p = 0,0029).
+- El hallazgo decisivo — desaparece el sesgo al leer el texto: En la modalidad de transcripción escrita (sin voz ni imagen), no existieron diferencias significativas entre adultos autistas y neurotípicos (t(38) = 1,00; p = 0,32; d = 0,29). Tampoco hubo diferencias en inteligencia percibida (p = 0,38) ni en fiabilidad/confianza (p = 0,89).
+- Qué significa para familiares, amigos y sociedad: El rechazo inicial no surge de lo que la persona autista dice ni de su carácter moral, sino de un sesgo rápido del observador neurotípico ante señales no verbales distintas (prosodia, postura, expresión facial o mirada). Por eso los autores proponen educar y flexibilizar también al entorno neurotípico en lugar de exigir únicamente que la persona autista enmascare su forma de ser.

@@ -1,0 +1,12 @@
+TÍTULO: Ensayos controlados aleatorizados de medicamentos antidepresivos y ansiolíticos en personas con trastorno del espectro autista: revisión sistemática y metaanálisis.
+AUTORES: Deb S, Roy M, Lee R, Majid M, Limbu B, Santambrogio J, Roy A, Bertelli MO.
+REVISTA: BJPsych Open (2021)
+PMCID: PMC8503912 | DOI: 10.1192/bjo.2021.1003
+LICENCIA: CC BY 4.0 (Registro estructurado de Europe PMC / Resumen traducido)
+
+RESUMEN:
+Antecedentes: Aunque su uso está muy extendido, la evidencia actual sobre la eficacia de los medicamentos antidepresivos y ansiolíticos en personas con trastorno del espectro autista (TEA) es limitada y contradictoria.
+Objetivos: Realizar una revisión sistemática y un metaanálisis de ensayos controlados aleatorizados (ECA) que evalúen la efectividad de estos fármacos en personas con TEA.
+Métodos: Búsqueda en Cochrane Library, Medline, EMBASE, CINAHL, PsycINFO, ERIC, DARE y ClinicalTrials.gov, junto con revisión manual de 11 revistas especializadas. Evaluación de calidad con la herramienta Cochrane de riesgo de sesgo y la escala Jadad, y metaanálisis con modelo de efectos aleatorios.
+Resultados: Se incluyeron 15 ECA (13 sobre antidepresivos y 2 sobre ansiolíticos) con un total de 958 personas con TEA. Los resultados fueron contradictorios entre estudios, y los ensayos de mayor tamaño mostraron en su mayoría diferencias no significativas frente a placebo. El metaanálisis agrupado de las escalas Yale-Brown Obsessive Compulsive Scale y Clinical Global Impression Scale en nueve estudios (60 %) no halló diferencias estadísticamente significativas entre grupos en ninguna de las dos medidas. Los efectos adversos comunicados fueron leves y, en la mayoría de los ensayos, sin diferencias significativas entre grupos.
+Conclusiones: Dadas las limitaciones metodológicas de la mayoría de los estudios incluidos y los hallazgos contradictorios, resulta difícil extraer conclusiones definitivas sobre la eficacia de antidepresivos o ansiolíticos para los rasgos nucleares del TEA o sus conductas asociadas. Se necesitan ensayos aleatorizados amplios y metodológicamente sólidos.

@@ -1,0 +1,10 @@
+TÍTULO: Guías clínicas europeas para el síndrome de Tourette y otros trastornos de tics, versión 2.0. Parte III: tratamiento farmacológico.
+AUTORES: Roessner V, Eichele H, Stern JS, Skov L, Rizzo R, Debes NM, Nagy P, Cavanna AE, Termine C, Ganos C, Münchau A, Szejko N, Cath D, Müller-Vahl KR, Verdellen C, Hartmann A, Rothenberger A, Hoekstra PJ, Plessen KJ.
+REVISTA: European Child & Adolescent Psychiatry (2022)
+PMCID: PMC8940878 | DOI: 10.1007/s00787-021-01899-z
+LICENCIA: CC BY 4.0 (Registro estructurado de Europe PMC / Resumen traducido)
+
+RESUMEN:
+Contexto: Actualización de la Sociedad Europea para el Estudio del Síndrome de Tourette (ESSTS) sobre tratamiento farmacológico, basada en metaanálisis, ensayos aleatorizados doble ciego y una encuesta de preferencias entre expertos de la ESSTS.
+Recomendaciones principales: La primera preferencia debe darse a la psicoeducación y a las intervenciones conductuales, ya que refuerzan el control autorregulatorio y la autonomía del paciente. Cuando no resultan eficaces, accesibles o viables, se indica el tratamiento farmacológico solo o combinado con terapia conductual. La mayor evidencia respalda a los bloqueadores dopaminérgicos, preferiblemente aripiprazol por presentar un perfil de efectos adversos más favorable que otros antipsicóticos de primera y segunda generación. También pueden considerarse tiaprida, risperidona y, especialmente si coexiste TDAH, clonidina y guanfacina. En la encuesta de expertos ESSTS, el aripiprazol fue señalado como primera elección tanto en población infantil como adulta. En casos resistentes pueden valorarse opciones con evidencia más limitada o mayor riesgo extrapiramidal (pimozida, haloperidol, topiramato, compuestos derivados del cannabis o toxina botulínica).
+Conclusión: El tratamiento debe individualizarse según las necesidades y preferencias de la persona, las condiciones coocurrentes, la evidencia científica disponible y la normativa local.
