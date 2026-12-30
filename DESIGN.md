@@ -23,7 +23,7 @@ Dirección visual: **Minimalismo editorial con rotuladores clásicos 3D y cápsu
   - `TEA, calma y sueño`: `#1A4B9C` (azul cobalto, texto `#FFFFFF`, contraste 8,3:1)
   - `Tics, ansiedad y TOC`: `#63386F` (ciruela sereno, texto `#FFFFFF`, contraste 9,0:1)
 - **Carteles tipográficos por pieza (88 carteles — 12 rotuladores × 6 piezas + 4 cápsulas × 4 piezas):**
-  - Fondo plano complementario exacto a `180°` del color de cada página al `50 %` de opacidad (`--poster-comp-*`), esquinas rectas a `90°` (`--radius-none`), altura destacada (`320px` escritorio / `240px` móvil) con texto blanco `bold` alineado arriba, cita en primera persona entre comillas (`«...»`) en tamaño ligeramente menor debajo, revelado palabra por palabra respetando `prefers-reduced-motion: reduce`, y amplio espacio limpio inferior.
+  - Fondo plano complementario exacto a `180°` del color de cada página al `15 %` de opacidad (`--poster-comp-*`), esquinas rectas a `90°` (`--radius-none`), altura destacada (`320px` escritorio / `240px` móvil) con texto blanco `bold` alineado arriba, cita en primera persona entre comillas (`«...»`) en tamaño ligeramente menor debajo, revelado palabra por palabra respetando `prefers-reduced-motion: reduce`, y amplio espacio limpio inferior.
 
 ## 2. Cabecera y Navegación
 - En portada blanca la cabecera contiene **únicamente `Tenori_Nor`** alineado a la izquierda a tamaño protagonista (`--fs-wordmark: 2.1rem`, peso `800`, tracking `-0.03em`), sin controles a la derecha, filtros ni subtítulos.

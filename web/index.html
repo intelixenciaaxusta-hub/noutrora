@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141615'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=41">
+  <link rel="stylesheet" href="css/styles.css?v=46">
 </head>
 <body>
   <header class="site-header">
@@ -42,13 +42,14 @@
           <p class="stage-hint">Arrastra para girar 360° · Toca una pieza · Doble clic para montar o descomponer</p>
         </div>
 
+        <!-- Cabecera de sección y piezas (fila 1, columna derecha en escritorio) -->
+        <div class="info-head">
+          <span id="info-section-name" class="info-section-name" tabindex="-1"></span>
+          <nav id="part-nav" class="part-nav" aria-label="Componentes del rotulador"></nav>
+        </div>
+
         <!-- Columna derecha: Información vinculada a la pieza seleccionada del rotulador 3D -->
         <div class="info-column">
-          <div class="info-head">
-            <span id="info-section-name" class="info-section-name" tabindex="-1"></span>
-            <nav id="part-nav" class="part-nav" aria-label="Componentes del rotulador"></nav>
-          </div>
-
           <div id="section-scene-slot" class="section-scene-slot hidden"></div>
 
           <div id="part-info-body" class="part-info-body"></div>

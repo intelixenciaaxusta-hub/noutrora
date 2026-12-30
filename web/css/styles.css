@@ -739,11 +739,14 @@ body {
 .explorer-grid {
   display: grid;
   grid-template-columns: 5fr 7fr;
-  gap: var(--space-2xl);
+  column-gap: var(--space-2xl);
+  row-gap: var(--space-lg);
   align-items: start;
 }
 
 .stage-column {
+  grid-column: 1;
+  grid-row: 2;
   position: sticky;
   top: var(--sticky-top);
   min-width: 0;
@@ -751,6 +754,8 @@ body {
 }
 
 .info-column {
+  grid-column: 2;
+  grid-row: 2;
   min-width: 0;
   max-width: 100%;
 }
@@ -760,6 +765,8 @@ body {
   width: 100%;
   max-width: 100%;
   height: var(--stage-3d-h);
+  background-color: color-mix(in srgb, var(--poster-bg) 30%, transparent);
+  border-radius: var(--radius-none);
   overflow: hidden;
   touch-action: none;
   cursor: grab;
@@ -864,13 +871,17 @@ body {
 
 /* Columna derecha: Información de la pieza activa */
 .info-head {
+  grid-column: 2;
+  grid-row: 1;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-sm);
   padding-bottom: var(--space-sm);
   border-bottom: var(--border-w) solid var(--border);
-  margin-bottom: var(--space-lg);
+  margin-bottom: 0;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .info-section-name {
@@ -1075,8 +1086,8 @@ body {
 .diagram-sheet {
   margin: 0 0 var(--space-lg);
   padding: var(--space-md);
-  background-color: var(--panel-bg);
-  border: var(--border-w) solid var(--border);
+  background-color: color-mix(in srgb, var(--poster-bg) 15%, transparent);
+  border: none;
   border-radius: var(--radius-none);
 }
 
@@ -1141,7 +1152,7 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Cartel tipográfico completo (fondo complementario a 180° al 50 % + texto blanco bold) */
+/* Cartel tipográfico completo (fondo complementario a 180° al 15 % + texto blanco bold) */
 .scene-sheet {
   margin: 0 0 var(--space-lg);
   border-radius: var(--radius-none);
@@ -1149,7 +1160,7 @@ body {
 
 .scene-sheet-poster {
   padding: var(--space-lg);
-  background-color: color-mix(in srgb, var(--poster-bg) 50%, transparent);
+  background-color: color-mix(in srgb, var(--poster-bg) 15%, transparent);
   border: none;
   border-radius: var(--radius-none);
   display: flex;
@@ -1466,6 +1477,12 @@ body {
 @media (max-width: 1020px) {
   .explorer-grid {
     grid-template-columns: 1fr;
+  }
+  .info-head,
+  .stage-column,
+  .info-column {
+    grid-column: 1;
+    grid-row: auto;
   }
   .stage-column {
     position: static;
